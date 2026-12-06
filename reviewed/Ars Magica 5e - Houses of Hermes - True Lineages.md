@@ -110,6 +110,13 @@ These are noted only; the text is left as printed.
 - **Faerie Blood (p. 104):** printed as Minor, General; the Definitive Edition lists it as Minor, Supernatural.
 - **Lone Redcap (p. 106), Usurer (p. 109):** printed as Minor, Status; the Definitive Edition labels the type Social Status.
 
+### Inconsistencies with Other Books
+
+These are noted only; the text is left as printed.
+
+- **Grand Tribunal of 868 (p. 55):** the certamen ruling is said to be amended and reinstated "at the Grand Tribunal of 868 AD", after certamen "ceased to have any legal force for twenty years" following the Sundering of 848. Grand Tribunals meet every 33 years (this book mentions the Grand Tribunal of 832, so the next is 865), and *Sanctuary of Ice* and *The Lion and the Lily* both name a Grand Tribunal in 865. The date probably comes from 848 plus "twenty years"; the reinstatement fits the Grand Tribunal of 865, seventeen years after the Sundering.
+- **Who devised certamen (p. 112):** House Tremere's history says Tremere "aided Bonisagus in the creation of certamen", but p. 19 says Bonisagus is remembered "not for assisting Tremere in inventing certamen", and p. 110 lists Tremere as "developer of certamen", as does the Definitive Edition (chapter 2). The reading of pp. 19 and 110 is the consistent one: Tremere invented certamen, with Bonisagus's help.
+
 <!-- p. 1 --><a id="page-1"></a>
 
 <!-- p. 2 --><a id="page-2"></a>
