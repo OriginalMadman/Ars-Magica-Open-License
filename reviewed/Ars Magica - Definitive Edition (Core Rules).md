@@ -72,7 +72,7 @@ Atlas Games' errata page ([https://atlas-games.com/arsmagica/arm5errata](https:/
 
 ### Printed Errors Corrected
 
-Source: *DE markdown v1* = the issues list from previous markdown version; *forum* = Atlas Games forum, Errata for ArM5DE; *this edition* = found in the page-by-page check.
+Source: *DE markdown v1* = the issues list from previous markdown version; *forum* = Atlas Games forum, Errata for ArM5DE; *this edition* = found in the page-by-page check; *Swedish translation* = found while translating the book into Swedish.
 
 | Page | Original | Corrected | Source |
 | --- | --- | --- | --- |
@@ -101,6 +101,7 @@ Source: *DE markdown v1* = the issues list from previous markdown version; *foru
 | 118 | Folk Magic listed among the Flaws | removed (it is a Virtue) | DE markdown v1 (garin1000), forum |
 | 122 | Church Upbringing: or Theology | or Theology: Christian | forum |
 | 125 | Deficient Form: the actual value of the Technique, before halving | the actual value of the Form, before halving | forum |
+| 144 | Servant of the (Land): the Minor Personality Flaw: Prohibition | the Minor Supernatural Flaw: Prohibition (Prohibition is Minor, Supernatural, p. 142) | Swedish translation |
 | 164 | (a kind of (Organization) Lore)) | (a kind of (Organization) Lore) | DE markdown v1 |
 | 183 | Reptuation | Reputation | DE markdown v1 |
 | 199 | obedentiaries | obedientiaries | DE markdown v1 |
@@ -134,11 +135,14 @@ Source: *DE markdown v1* = the issues list from previous markdown version; *foru
 | 427 | 23–50 ton | 23–50 tons | DE markdown v1 |
 | 432 | Accomplished Flier, Fast Flier | Accomplished Flyer, Fast Flyer (the Qualities on pp. 438–439) | forum |
 | 432 | Non- combatant | Non-combatant | DE markdown v1 |
+| 432 | Courser Wound Penalties: –5 (16–21) | –5 (15–21) (the printed ranges skip 15) | Swedish translation |
 | 443 | Ignem Resistance (solar heat) 4 | Ignem Resistance 4 (solar heat) | forum |
 | 446 | Augury,varies | Augury, varies | DE markdown v1 |
 | 448 | a level of less then 40 | a level of less than 40 | this edition |
 | 455 | devastating if roused.. | devastating if roused. | DE markdown v1 |
 | 457, 465, 491, 492 | Divine Lore | Dominion Lore | forum |
+| 472 | Wolf Mount Wound Penalties: –3 (8–16) | –3 (9–16) (the printed ranges overlap at 8) | Swedish translation |
+| 488 | Demonic Steed Fatigue levels: OK, 0/0, /0/0, –2, –4 | OK, 0/0, 0/0, –2, –4 (a horse's OK, 0/0, –1/–1, –3, –5 with Enduring Constitution) | Swedish translation |
 | 528 | should probably be made reclassified or made more effective | should probably be reclassified or made more effective | forum |
 | 542 | shows the wound delt | shows the wound dealt | this edition |
 | 544 | 1 pawn of vis per per spell magnitude | 1 pawn of vis per spell magnitude | DE markdown v1 |
@@ -167,6 +171,8 @@ Source: *DE markdown v1* = the issues list from previous markdown version; *foru
 | Page | Original | Corrected | Source |
 | --- | --- | --- | --- |
 | 553 | Curse Of Circe (MuCo 30) … 334 | 335 | forum |
+| 557 | Gabriel, the Archangel of Prophecy … 455 | 489 | Swedish translation |
+| 557 | Ghostly Warder … 489 | 457 | this edition |
 | 558 | Arcane Lore (Ability) … 70 | Arcane Lore (Virtue) … 70 | DE markdown v1 |
 | 559 | Casting Tablet … 180 | 180, 263 (the rules are on p. 263) | DE markdown v1 |
 | 561 | Enchanting (Ability) (Ability) missing | added, 164 | DE markdown v1 |
@@ -212,7 +218,6 @@ These are printed as listed. They are rules or content questions with no ruling 
 - p. 358: "those have who gone straight to heaven".
 - p. 385: "at least equal to level of the Lab Text".
 - p. 395: "Polandrus fighting with his teeth".
-- p. 432: Courser Wound Penalties "–5 (16–21)" skips 15.
 - p. 435 and p. 441: the Wolf's characteristics differ between the bestiary entry and the Shapechangers example. Atlas staff acknowledged the discrepancy without a ruling. The p. 435 Wolf also has Hardy but lists Survival 3 and Athletics 5.
 - p. 446: "can only to a maximum of +3".
 - p. 454: "Chill Touch, 2 point".
@@ -7171,7 +7176,7 @@ You are a self-proclaimed member of the Seekers, a loose organization of competi
 
 #### Servant of the (Land)
 *Major, Story*<br>
-Some powerful magical creature has saved the character from death or granted a similar boon, and in return the character has been set a task. Possible tasks include: preaching a message, operating a lighthouse, or preventing hunting in a certain area. Usually the task is either difficult or time-consuming, and while it remains incomplete the character has the Minor Personality Flaw: Prohibition, but this does not count toward the character's total number of Virtues and Flaws. The Prohibition means that if the character does not spend at least one complete season every year working toward his assigned task, a curse afflicts him. Possible curses include: a magical compulsion to return to the land where the character must explain himself to his master, turning into an animal, or acquiring a Supernatural Flaw.
+Some powerful magical creature has saved the character from death or granted a similar boon, and in return the character has been set a task. Possible tasks include: preaching a message, operating a lighthouse, or preventing hunting in a certain area. Usually the task is either difficult or time-consuming, and while it remains incomplete the character has the Minor Supernatural Flaw: Prohibition, but this does not count toward the character's total number of Virtues and Flaws. The Prohibition means that if the character does not spend at least one complete season every year working toward his assigned task, a curse afflicts him. Possible curses include: a magical compulsion to return to the land where the character must explain himself to his master, turning into an animal, or acquiring a Supernatural Flaw.
 
 #### Sheltered Upbringing
 *Minor, Personality*<br>
@@ -19237,7 +19242,7 @@ Soak: +3
 
 Fatigue Levels: OK, 0/0, –1/–1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–7), –3 (8–14), –5 (16–21), Incapacitated (22–28), Dead (29+)
+Wound Penalties: –1 (1–7), –3 (8–14), –5 (15–21), Incapacitated (22–28), Dead (29+)
 
 Abilities: Athletics 4 (long-distance running), Awareness 3 (noises)
 
@@ -21490,7 +21495,7 @@ Combat:
 
 Soak: +7
 
-Wound Penalties: –1 (1–8), –3 (8–16), –5 (17–24), Incapacitated (25–32), Dead (33+)
+Wound Penalties: –1 (1–8), –3 (9–16), –5 (17–24), Incapacitated (25–32), Dead (33+)
 
 Pretenses: Athletics 5 (distance running), Awareness 3 (smell), Brawl 5 (teeth), Hunt 4 (track by smell), Survival 3 (winter)
 
@@ -22288,7 +22293,7 @@ Combat:
 
 Soak: +4
 
-Fatigue levels: OK, 0/0, /0/0, –2, –4, Unconscious
+Fatigue levels: OK, 0/0, 0/0, –2, –4, Unconscious
 
 Wound Penalties: –1 (1–8), –3 (9–16), –5 (17–24), Incapacitated (25–32)
 
@@ -25612,8 +25617,8 @@ p168–170 p391
 | Falcon (Falco) | Beast | — | — | [432](#falcon-falco) |
 | Fimus, Warrior Demon | Infernal | Terram | 10 | [484](#fimus-warrior-demon) |
 | Fire Elemental, A | Magic | Ignem | 15 | [456](#a-fire-elemental) |
-| Gabriel, the Archangel of Prophecy | Divine | Mentem | 100 | [455](#gabriel-the-archangel-of-prophecy) |
-| Ghostly Warder | Magic | Mentem | 10 | [489](#ghostly-warder) |
+| Gabriel, the Archangel of Prophecy | Divine | Mentem | 100 | [489](#gabriel-the-archangel-of-prophecy) |
+| Ghostly Warder | Magic | Mentem | 10 | [457](#ghostly-warder-1) |
 | Great Lezi | Faerie | Herbam | 40 | [473](#great-lezi) |
 | Gydryty-kom the Giant | Magic | Auram | 40 | [447](#gydryty-kom-the-giant) |
 | Hipta the Nurse | Magic | Animal | 15 | [447](#hipta-the-nurse) |
@@ -26458,7 +26463,7 @@ p168–170 p391
 | Keen Sense of Smell (Virtue) | [88](#keen-sense-of-smell) |
 | Keen Vision (Virtue) | [88](#keen-vision) |
 | Kick | [401](#brawling-weapons) |
-| Kinesis | [457](#ghostly-warder) |
+| Kinesis | [457](#ghostly-warder-1) |
 | Knife | [401](#brawling-weapons) |
 | Knight (Template) | [34](#the-knight) |
 | Knight (Virtue) | [88](#knight) |

@@ -433,7 +433,7 @@ Soak: +3
 
 Fatigue Levels: OK, 0/0, –1/–1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–7), –3 (8–14), –5 (16–21), Incapacitated (22–28), Dead (29+)
+Wound Penalties: –1 (1–7), –3 (8–14), –5 (15–21), Incapacitated (22–28), Dead (29+)
 
 Abilities: Athletics 4 (long-distance running), Awareness 3 (noises)
 
@@ -2686,7 +2686,7 @@ Combat:
 
 Soak: +7
 
-Wound Penalties: –1 (1–8), –3 (8–16), –5 (17–24), Incapacitated (25–32), Dead (33+)
+Wound Penalties: –1 (1–8), –3 (9–16), –5 (17–24), Incapacitated (25–32), Dead (33+)
 
 Pretenses: Athletics 5 (distance running), Awareness 3 (smell), Brawl 5 (teeth), Hunt 4 (track by smell), Survival 3 (winter)
 
@@ -3484,7 +3484,7 @@ Combat:
 
 Soak: +4
 
-Fatigue levels: OK, 0/0, /0/0, –2, –4, Unconscious
+Fatigue levels: OK, 0/0, 0/0, –2, –4, Unconscious
 
 Wound Penalties: –1 (1–8), –3 (9–16), –5 (17–24), Incapacitated (25–32)
 

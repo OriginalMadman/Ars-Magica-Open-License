@@ -1,5 +1,5 @@
 # Ars Magica Definitive Edition
-The extensively revised and expanded deluxe version of Ars Magica 5th Edition.
+The extensively revised and expanded deluxe version of Ars Magica 5th Edition, the Benchmark Roleplaying Game of Magicians and Covenants in 13th Century Mythic Europe.
 
 <!-- back cover -->
 
@@ -23,6 +23,8 @@ While this extracted text is complete and provided completely free under the Ope
 *[Completion state: Done. This is a new PDF extraction (v2) merged with the previous markdown version (v1), keeping all its manual fixes, headings and links, and re-checked page by page against the official PDF (January 2026 release): every page compared with its page image and word for word, with punctuation, against the PDF text. Text missing from the earlier extraction was restored, guideline tables and stat blocks were brought back to the printed wording, minus signs are en dashes as printed, and every printed page carries a page comment and anchor. All internal page references and references to other Ars Magica books are linked (other books by file name in this repository). Validated forum errata applied (see Issues from Original below). Remaining: full pass review by others; the character sheet, maps and art are not included.]*
 
 *For readability in Markdown, the Uppercase headings (originally in a font suitable for that) throughout have been replaced with Chicago Manual of Style Title Case headings (except headings denoting spell LEVEL sections)*
+
+*Obsidian users: links use GitHub-style anchors (`#heading-name`, `#page-N`), which Obsidian does not follow on its own. This is a known limitation with no good solution for vanilla Obsidian. You can install the community plugin [GFM Heading Links](https://community.obsidian.md/plugins/gfm-heading-links) to make the internal links and page links work.*
 
 *Based on the material for Ars Magica, ©1993–2024,  licensed by Trident, Inc. d/b/a Atlas Games®, under [Creative Commons Attribution-ShareAlike 4.0 International license 4.0](https://creativecommons.org/licenses/by-sa/4.0/) ("CC-BY-SA 4.0"). Order of Hermes, Tremere, Doissetep, and Grimgroth are trademarks of Paradox Interactive AB and are used with permission.*
 
@@ -60,8 +62,6 @@ While this extracted text is complete and provided completely free under the Ope
 
 *Page numbers: every printed page is marked with an HTML comment `<!-- p. N -->` and an anchor, so `#page-N` jumps to printed page N (for example [page 222](<Ars Magica DE - 07. Hermetic Magic.md#page-222>)). Page references in the text link to the named section where one matches, otherwise to the page.*
 
-*Obsidian users: links use GitHub-style anchors (`#heading-name`, `#page-N`), which Obsidian does not follow on its own. This is a known limitation with no good solution for vanilla Obsidian. You can install the community plugin [GFM Heading Links](https://community.obsidian.md/plugins/gfm-heading-links) to make the internal links and page links work.*
-
 ## Issues from Original
 
 The following corrections have been applied to the text of this markdown version. They combine the community issues list kept by OriginalMadman, the reports in the Atlas Games forum thread "Errata for ArM5DE" ([https://forum.atlas-games.com/t/errata-for-arm5de/177565](https://forum.atlas-games.com/t/errata-for-arm5de/177565)) and related threads, and the errors found when this edition was re-checked page by page against the PDF. Errors from the earlier text extraction (misread letters such as "Safe Narbor", "no eves" or "Oreatures", dropped words, merged lines) were also corrected; they are not printed errors and are not listed. Page numbers are printed pages.
@@ -72,7 +72,7 @@ Atlas Games' errata page ([https://atlas-games.com/arsmagica/arm5errata](https:/
 
 ### Printed Errors Corrected
 
-Source: *DE markdown v1* = the issues list from previous markdown version; *forum* = Atlas Games forum, Errata for ArM5DE; *this edition* = found in the page-by-page check.
+Source: *DE markdown v1* = the issues list from previous markdown version; *forum* = Atlas Games forum, Errata for ArM5DE; *this edition* = found in the page-by-page check; *Swedish translation* = found while translating the book into Swedish.
 
 | Page | Original | Corrected | Source |
 | --- | --- | --- | --- |
@@ -101,6 +101,7 @@ Source: *DE markdown v1* = the issues list from previous markdown version; *foru
 | 118 | Folk Magic listed among the Flaws | removed (it is a Virtue) | DE markdown v1 (garin1000), forum |
 | 122 | Church Upbringing: or Theology | or Theology: Christian | forum |
 | 125 | Deficient Form: the actual value of the Technique, before halving | the actual value of the Form, before halving | forum |
+| 144 | Servant of the (Land): the Minor Personality Flaw: Prohibition | the Minor Supernatural Flaw: Prohibition (Prohibition is Minor, Supernatural, p. 142) | Swedish translation |
 | 164 | (a kind of (Organization) Lore)) | (a kind of (Organization) Lore) | DE markdown v1 |
 | 183 | Reptuation | Reputation | DE markdown v1 |
 | 199 | obedentiaries | obedientiaries | DE markdown v1 |
@@ -134,11 +135,14 @@ Source: *DE markdown v1* = the issues list from previous markdown version; *foru
 | 427 | 23–50 ton | 23–50 tons | DE markdown v1 |
 | 432 | Accomplished Flier, Fast Flier | Accomplished Flyer, Fast Flyer (the Qualities on pp. 438–439) | forum |
 | 432 | Non- combatant | Non-combatant | DE markdown v1 |
+| 432 | Courser Wound Penalties: –5 (16–21) | –5 (15–21) (the printed ranges skip 15) | Swedish translation |
 | 443 | Ignem Resistance (solar heat) 4 | Ignem Resistance 4 (solar heat) | forum |
 | 446 | Augury,varies | Augury, varies | DE markdown v1 |
 | 448 | a level of less then 40 | a level of less than 40 | this edition |
 | 455 | devastating if roused.. | devastating if roused. | DE markdown v1 |
 | 457, 465, 491, 492 | Divine Lore | Dominion Lore | forum |
+| 472 | Wolf Mount Wound Penalties: –3 (8–16) | –3 (9–16) (the printed ranges overlap at 8) | Swedish translation |
+| 488 | Demonic Steed Fatigue levels: OK, 0/0, /0/0, –2, –4 | OK, 0/0, 0/0, –2, –4 (a horse's OK, 0/0, –1/–1, –3, –5 with Enduring Constitution) | Swedish translation |
 | 528 | should probably be made reclassified or made more effective | should probably be reclassified or made more effective | forum |
 | 542 | shows the wound delt | shows the wound dealt | this edition |
 | 544 | 1 pawn of vis per per spell magnitude | 1 pawn of vis per spell magnitude | DE markdown v1 |
@@ -167,6 +171,8 @@ Source: *DE markdown v1* = the issues list from previous markdown version; *foru
 | Page | Original | Corrected | Source |
 | --- | --- | --- | --- |
 | 553 | Curse Of Circe (MuCo 30) … 334 | 335 | forum |
+| 557 | Gabriel, the Archangel of Prophecy … 455 | 489 | Swedish translation |
+| 557 | Ghostly Warder … 489 | 457 | this edition |
 | 558 | Arcane Lore (Ability) … 70 | Arcane Lore (Virtue) … 70 | DE markdown v1 |
 | 559 | Casting Tablet … 180 | 180, 263 (the rules are on p. 263) | DE markdown v1 |
 | 561 | Enchanting (Ability) (Ability) missing | added, 164 | DE markdown v1 |
@@ -212,7 +218,6 @@ These are printed as listed. They are rules or content questions with no ruling 
 - p. 358: "those have who gone straight to heaven".
 - p. 385: "at least equal to level of the Lab Text".
 - p. 395: "Polandrus fighting with his teeth".
-- p. 432: Courser Wound Penalties "–5 (16–21)" skips 15.
 - p. 435 and p. 441: the Wolf's characteristics differ between the bestiary entry and the Shapechangers example. Atlas staff acknowledged the discrepancy without a ruling. The p. 435 Wolf also has Hardy but lists Survival 3 and Athletics 5.
 - p. 446: "can only to a maximum of +3".
 - p. 454: "Chill Touch, 2 point".

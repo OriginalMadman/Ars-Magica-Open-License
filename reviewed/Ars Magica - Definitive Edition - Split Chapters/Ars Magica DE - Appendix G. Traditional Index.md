@@ -805,7 +805,7 @@
 | Keen Sense of Smell (Virtue) | [88](<Ars Magica DE - 04. Virtues and Flaws.md#keen-sense-of-smell>) |
 | Keen Vision (Virtue) | [88](<Ars Magica DE - 04. Virtues and Flaws.md#keen-vision>) |
 | Kick | [401](<Ars Magica DE - 11. Obstacles.md#brawling-weapons>) |
-| Kinesis | [457](<Ars Magica DE - 04. Virtues and Flaws.md#ghostly-warder>) |
+| Kinesis | [457](<Ars Magica DE - 13. Bestiary.md#ghostly-warder>) |
 | Knife | [401](<Ars Magica DE - 11. Obstacles.md#brawling-weapons>) |
 | Knight (Template) | [34](<Ars Magica DE - 03. Characters.md#the-knight>) |
 | Knight (Virtue) | [88](<Ars Magica DE - 04. Virtues and Flaws.md#knight>) |
