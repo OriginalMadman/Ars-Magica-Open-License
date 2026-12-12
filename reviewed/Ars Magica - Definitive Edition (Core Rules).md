@@ -216,6 +216,8 @@ These are printed as listed. They are rules or content questions with no ruling 
 - p. 324: Push of the Gentle Wave "D: Conc T: Ind"; p. 357: Call to Slumber "R: Voice D: Mom" (missing commas).
 - p. 328: Fog of Confusion is correct at Base 2, but its design line does not show the one-magnitude reduction for changing a single property of air.
 - p. 358: "those have who gone straight to heaven".
+- p. 362: *Arguable:* the Rego Terram guidelines for hurling a projectile come from *Houses of Hermes: Societates* (p. 38), where they follow the sentence "When Rego Terram spells are used to throw stones, the damage inflicted is limited by the level of the spell." That sentence was not carried over, so the guidelines no longer say that the damage is a limit set by the level. Reported on the Ars Magica Discord by callen.
+- p. 368: *Arguable:* in the box Muto Vim Spells & Enchanted Devices, the paragraph on an ally activating the item ends by repeating the Intelligence + Concentration roll against Ease Factor 9 from the paragraph before. The rules on p. 368 ask for that roll only when one magus casts both spells; for another magus’s spell they require co-operation or fast-casting. It looks like a copying slip, carried over from *Hermetic Projects* (p. 100). Reported on the Ars Magica Discord by Dr. Sobek.
 - p. 385: "at least equal to level of the Lab Text".
 - p. 395: "Polandrus fighting with his teeth".
 - p. 435 and p. 441: the Wolf's characteristics differ between the bestiary entry and the Shapechangers example. Atlas staff acknowledged the discrepancy without a ruling. The p. 435 Wolf also has Hardy but lists Survival 3 and Athletics 5.

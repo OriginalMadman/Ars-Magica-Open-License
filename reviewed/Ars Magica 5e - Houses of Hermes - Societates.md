@@ -109,6 +109,12 @@ Noted only; the text is left as printed.
 - **Beloved Rival (p. 94):** printed as a Minor Story Flaw; the Definitive Edition reclassified it as a Minor or Major Story Flaw.
 - **Flawed Powers (p. 107):** printed as a Minor Hermetic Flaw; the Definitive Edition classes it as a Minor Supernatural Flaw.
 
+### Noted, Not Changed
+
+These are printed as listed: rules or calculation questions with no official ruling.
+
+- *Arguable:* **The Unbidden Task (p. 70):** the spell "creates a simple prospective memory", which suggests Creo Mentem, but it is MuMe 25. Reported on the Ars Magica Discord by Arkhaic.
+
 <!-- p. 1 --><a id="page-1"></a>
 
 <!-- p. 2 --><a id="page-2"></a>

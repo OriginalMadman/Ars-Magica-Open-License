@@ -101,6 +101,12 @@ These are noted only; the text is left as printed.
 - **Eleanor of Aquitaine (p. 61):** “through her reached England and France” left as printed, since the intended wording is unclear.
 - **Back cover (p. 143):** the blurb’s “This books contains” is not part of this markdown version.
 
+### Noted, Not Changed
+
+These are printed as listed: rules or calculation questions with no official ruling.
+
+- *Arguable:* **Games (p. 45):** "Games of chance are based upon the Ability Carouse, games of skill upon the Ability Concentration", yet chess, a game of skill, says "the Carouse Ability may allow a win". Reported on the Ars Magica Discord by callen.
+
 <!-- p. 1 --><a id="page-1"></a>
 
 <!-- p. 2 --><a id="page-2"></a>

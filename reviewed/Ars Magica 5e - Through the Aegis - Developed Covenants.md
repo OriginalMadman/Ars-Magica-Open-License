@@ -78,6 +78,7 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 
 ### Noted, Not Changed
 
+- **The Invisible Predator (p. 43):** the calculation "(Base 4, Sun +2, Spectacle +4, +1 requisite)" includes a +1 requisite that is not counted in the level of 30 (with it the spell would be level 35), and the description names no requisite Form. Reported on the Ars Magica Discord by Arkhaic.
 - **Julia of Tremere (p. 141):** *Gossip of the Marketplace* is listed at level 25 in her Spells Known but at level 20 in her New Spells; left as printed.
 
 <!-- p. 1 --><a id="page-1"></a>

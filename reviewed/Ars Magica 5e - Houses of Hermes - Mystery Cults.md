@@ -100,6 +100,12 @@ Noted only; the text is left as printed.
 | 137 | Struck by Lightening | Struck by Lightning |
 | 138 | decription | description |
 
+### Noted, Not Changed
+
+These are printed as listed: rules or calculation questions with no official ruling.
+
+- *Arguable:* **Cult Lores (pp. 38, 88, 117):** House Bjornaer Lore is "the (Organization) Lore of House Bjornaer", and Organization Lores are General Abilities, but it is headed "(Arcane)". House Merinita Lore’s specialties end "(Arcane)", and Verditius Cult Lore "is an Arcane Ability". *The Mysteries (Revised)* and the Definitive Edition treat cult lores as General Abilities. Reported on the Ars Magica Discord by callen.
+
 <!-- p. 1 --><a id="page-1"></a>
 
 <!-- p. 2 --><a id="page-2"></a>

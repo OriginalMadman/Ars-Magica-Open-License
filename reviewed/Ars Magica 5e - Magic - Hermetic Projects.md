@@ -76,6 +76,13 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 115 | tangental | tangential |
 | 135 | mantaining | maintaining |
 
+### Noted, Not Changed
+
+These are printed as listed: rules or calculation questions with no official ruling.
+
+- *Arguable:* **Sulfurous Membrane (p. 84):** the +1 Corpus requisite raises the level from 5 to 10. Comparable spells that change the air a target breathes (*Lungs of the Fish*, *Curse of the Desert*, *Parching Wind*) treat Corpus as a casting requisite at most, with no extra magnitude. Reported on the Ars Magica Discord by callen.
+- *Arguable:* **Muto Vim Spells and Enchanted Devices (p. 100):** the paragraph on an ally activating the item ends by repeating the Intelligence + Concentration roll against Ease Factor 9 from the paragraph before. The core rules ask for that roll only when one magus casts both spells; for another magus’s spell they require co-operation or fast-casting. It looks like a copying slip. The same box is in the Definitive Edition, p. 368. Reported on the Ars Magica Discord by Dr. Sobek.
+
 <!-- p. 1 --><a id="page-1"></a>
 
 <!-- p. 2 --><a id="page-2"></a>

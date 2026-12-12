@@ -108,6 +108,12 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 104, 137, 138 | Herbem | Herbam |
 | 123 | Pe,r | Per, |
 
+### Noted, Not Changed
+
+These are printed as listed: rules or calculation questions with no official ruling.
+
+- **Hugh (pp. 46–49):** the official errata made *The Wizard’s Parry* R: Voice, but Hugh has Short-Ranged Magic, which halves Casting Totals when he is not touching the target. His *Wizard’s Parry* totals (+34, +35 and +40) are neither marked "S" nor halved like his other ranged spells, so they are still wrong after the errata. Reported on the Ars Magica Discord by Arkhaic.
+
 <!-- p. 1 --><a id="page-1"></a>
 
 <!-- p. 2 --><a id="page-2"></a>

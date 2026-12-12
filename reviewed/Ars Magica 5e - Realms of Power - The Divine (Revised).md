@@ -105,6 +105,12 @@ These are noted only; the text is left as printed.
 
 Underlined letters in Arabic pronunciations are rendered with `<ins>` (underline).
 
+### Noted, Not Changed
+
+These are printed as listed: rules or calculation questions with no official ruling.
+
+- *Arguable:* **Kabbalist (p. 139):** Mythic Companions get a free Minor Virtue (p. 66), but "This leaves the kabbalist with 10 points of Virtues remaining" counts as if they did not; with it there are 11. The suggested fix is to make Educated (Hebrew), which all kabbalists must take, the free Virtue. The zahid (p. 117, "ten points of Virtues remaining") follows the same count. Reported on the Ars Magica Discord by ErikT; the zahid is added in this edition.
+
 <!-- p. 1 --><a id="page-1"></a>
 
 <!-- p. 2 --><a id="page-2"></a>

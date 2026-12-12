@@ -125,6 +125,13 @@ These are noted only; the text is left as printed.
 - Monocaudus (p. 63): “Personal Power (Human Form)” is printed twice in his Magical Qualities; the first entry is removed.
 - Noted only, left as printed: *Subsume the Apparent Dominion* is given as ReVi 40 on p. 24 but ReVi 50 in its spell entry; Monocaudus’ Wound Penalties (Man) read “Incapacitated (19-14)” (p. 63); both griffon hatchlings’ Wound Penalties read “–3 (7–2)” (pp. 136–137); Fax’s *Flight of the Hummingbird* (p. 67) has D: Conc but is costed “+2 Sun”; *Realms of Power: Magic* is cited as “[pages 81-81](#page-81)” (p. 126); the calculations of *Dominance Over the Infernal* (p. 18, “Base, +1 Touch”) and *Maintaining the Unstable Conjuration* (p. 30, “Base, +2 Ring”) omit the base level; “Cadis Lore” (p. 34) is kept as printed.
 
+### Noted, Not Changed
+
+These are printed as listed: rules or calculation questions with no official ruling.
+
+- **Unveil the Subsumed (Realm) (p. 35):** calculated from Base 20, but the guideline on p. 17 puts "Detect the presence of a subsumed aura" at level 2; with the same modifiers that gives InVi 24, not 54. The limit to apparent auras of level 3 or less is not in the guideline. Reported on the Ars Magica Discord by Arkhaic.
+- **The Flight Disk (p. 123):** the calculation adds "+1 affects stone", but the Definitive Edition’s Rego Terram guidelines (p. 362) add the stone magnitude only for controlling the material, not when it is "simply being moved from one place to another" (as in *Unseen Arm*). Without it the effect would be level 28, not 33. Reported on the Ars Magica Discord by callen.
+
 <!-- p. 1 --><a id="page-1"></a>
 
 <!-- p. 2 --><a id="page-2"></a>
