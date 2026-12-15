@@ -46,6 +46,7 @@ EDIT: YR7 of that project is now helping with this and the plan is to convert fr
 
 **Shameless Plug:** If you are here for Ars Magica content, you're very likely to appreciate my other project - [The Ars Magica Chronology](https://forum.atlas-games.com/t/the-ars-magica-chronology-project-200-pages-timeline-of-the-order-and-the-history-of-magic/171381) <br/>
 UPDATE: It's also been made available as markdown in the [**/3rd-party**](/3rd-party/) folder here.
+
 **UPDATE 2:** Much improved THIRD EDITION of this project, [**Historia Magica Arcana, now released on DriveThruRPG**](https://www.drivethrurpg.com/en/product/601462/historia-magica-arcana-the-secret-history-of-magic-and-the-magi-of-hermes?affiliate_id=849925) in PDF, Softcover and Hardover. 432 pages of the Secret History of Magic and the Order of Hermes.
 <br/>
 
