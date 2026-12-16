@@ -35,8 +35,11 @@ The overview maps are printed at A4 landscape, 11.7 × 8.2 in (PNG 7014 × 4910 
 | `Mythic-Europe-tribunals-{style}` | The same, but in Iberia only the covenants of the 3rd-edition *Tribunals of Hermes: Iberia* (the 27 found only in *Finis Terrae* are left off). |
 
 On the Tribunal overviews:
-- A **square** marks a city and a **ringed dot** a covenant.
-- Covenant names in **bold** are domus magnae, the seats of the Houses.
+- A **filled square** marks a city and a **ringed dot** a covenant.
+- A **hollow square with a dot**, its name in **bold**, is a domus magna, the seat of a House.
+- A covenant outside its own Tribunal has that Tribunal after or under its name, for example *Heorot (Rhine)*.
+  Sinus Wodinis, cut off from the Order, is marked *(estranged)*.
+- Three Lakes and Thousand Caves lie north of the map. An arrow at the top edge points to each, with its distance.
 - Chapter houses, embassies and hermits are not shown.
 - Land in no Tribunal is hatched, or very light grey on the colour map.
 
@@ -55,3 +58,9 @@ On the Tribunal overviews:
 
 To credit: *Map of Mythic Europe by OriginalMadman, CC BY-SA 4.0. Based on the material for Ars Magica, ©1993–2024,
 licensed by Trident, Inc. d/b/a Atlas Games®, under CC BY-SA 4.0.*
+
+## WodeWright
+
+These maps are made by OriginalMadman of WodeWright: https://wodewright.com
+
+Find our products on DriveThruRPG: https://www.drivethrurpg.com/en/publisher/36991/wodewright?affiliate_id=849925
