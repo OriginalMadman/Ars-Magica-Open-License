@@ -78,4 +78,4 @@ https://www.drivethrurpg.com/en/publisher/408/atlas-games/category/37452/ars-mag
 <br/>
 
 *Based on the material for Ars Magica, ©1993–2024, licensed by Trident, Inc. d/b/a Atlas Games®, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)*<br/>
-Made by 2026 OriginalMadman of [WodeWright](https://wodewright.com), find our products on [**DriveThruRPG**](https://www.drivethrurpg.com/en/publisher/36991/wodewright?affiliate_id=849925) and [**Amazon**](https://link.amazon/B0cejAVr8)
+Made by OriginalMadman of [WodeWright](https://wodewright.com), find our products on [**DriveThruRPG**](https://www.drivethrurpg.com/en/publisher/36991/wodewright?affiliate_id=849925) and [**Amazon**](https://link.amazon/B0cejAVr8)
