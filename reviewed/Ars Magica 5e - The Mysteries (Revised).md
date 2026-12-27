@@ -4006,7 +4006,7 @@ To successfully target a spell at Line range, the magus must accurately calculat
 
 **Ease Factor = Distance Level** (minimum 9)
 
-**Die Roll + Intelligence + Artes Liberales (Arithmetic) vs. Ease Factor**
+**Die Roll + Intelligence + Artes Liberales (Geometry) vs. Ease Factor**
 
 **Time Taken = (Ease Factor / 3) Rounds** (round up)
 
