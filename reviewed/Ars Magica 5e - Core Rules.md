@@ -371,6 +371,12 @@ The Spells Index has been corrected to match the spell descriptions.
 | 228 | Curse of the Ravenous Swarm (CrAn 45) | Curse of the Ravenous Swarm (CrAn 50), as on p. 117 | this edition |
 | 229 | Poisoning the Will (PeMe 60) | Poisoning the Will (PeMe 65), as on p. 151 | this edition |
 
+### Noted, Not Changed
+
+These are printed as listed: rules or calculation questions with no official ruling.
+
+- *Arguable:* **The Shadow of Human Life (p. 144):** CrIm 40 with "+6 Mentem requisite, for a very elaborate effect". With a requisite that adds an effect, "the base Arts and level for the spell are those for the highest-level effect it has" (p. 114), so Mentem could be the main Form, and most requisites of this kind add only one magnitude. The +6 also covers the very elaborate effect, though, and how much of it is Mentem is not stated. The Glamour spell *Doppelganger* (*Magi of Hermes*, p. 124) adds only +1 for the same "limited freedom and simulated intellect". Reported on the Ars Magica Discord by Arkhaic.
+
 <!-- p. 1 --><a id="page-1"></a>
 
 <!-- p. 2 --><a id="page-2"></a>

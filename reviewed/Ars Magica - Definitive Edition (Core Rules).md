@@ -264,6 +264,7 @@ These are printed as listed. They are rules or content questions with no ruling 
 - p. 313: "level of difficulty-the higher the level" (hyphen for a dash).
 - p. 324: Push of the Gentle Wave "D: Conc T: Ind"; p. 357: Call to Slumber "R: Voice D: Mom" (missing commas).
 - p. 328: Fog of Confusion is correct at Base 2, but its design line does not show the one-magnitude reduction for changing a single property of air.
+- p. 349: *Arguable:* The Shadow of Human Life is CrIm 40 with "+6 Mentem requisite, for a very elaborate effect". With a requisite that adds an effect, "the base Arts and level for the spell are those for the highest-level effect it has" (p. 311), so Mentem could be the main Form, and most requisites of this kind add only one magnitude. The +6 also covers the very elaborate effect, though, and how much of it is Mentem is not stated. The Glamour spell *Doppelganger* (*Magi of Hermes*, p. 124) adds only +1 for the same "limited freedom and simulated intellect". Reported on the Ars Magica Discord by Arkhaic.
 - p. 358: "those have who gone straight to heaven".
 - p. 360: Dream of the Mind That Sits is level 50 with a Creo requisite. It comes from *Houses of Hermes: True Lineages* (p. 74), where the official errata deleted the requisite and lowered the level to 45; the errata was not carried over. Reported on the Atlas Games forum by mad_irishman.
 - p. 362: *Arguable:* the Rego Terram guidelines for hurling a projectile come from *Houses of Hermes: Societates* (p. 38), where they follow the sentence "When Rego Terram spells are used to throw stones, the damage inflicted is limited by the level of the spell." That sentence was not carried over, so the guidelines no longer say that the damage is a limit set by the level. Reported on the Ars Magica Discord by callen.
@@ -273,7 +274,7 @@ These are printed as listed. They are rules or content questions with no ruling 
 - p. 435 and p. 441: the Wolf's characteristics differ between the bestiary entry and the Shapechangers example. Atlas staff acknowledged the discrepancy without a ruling. The p. 435 Wolf also has Hardy but lists Survival 3 and Athletics 5.
 - p. 446: "can only to a maximum of +3".
 - p. 446: "Discorporation, varies, 1 point" gives two costs (probably 1 point). (Swedish translation)
-- p. 454: "Chill Touch, 2 point".
+- pp. 453, 454: Chill Touch costs 2 points (p. 454 prints "2 point"), but the official errata for *Realms of Power: Magic* (p. 137) made it 1 point.
 - p. 488: "Ferocity Score: 1 (3 points)" is what the Ferocity Virtue gives (p. 80); the other animals in this book print it as Confidence Score. (Swedish translation)
 - pp. 490–492: the angels have generic "Theology".
 - p. 524: "enforce a myriad rules" is correct as printed (David Chart).

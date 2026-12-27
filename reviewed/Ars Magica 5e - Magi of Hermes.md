@@ -121,6 +121,7 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 These are printed as listed: rules or calculation questions with no official ruling.
 
 - **Hugh (pp. 46–49):** the official errata made *The Wizard’s Parry* R: Voice, but Hugh has Short-Ranged Magic, which halves Casting Totals when he is not touching the target. His *Wizard’s Parry* totals (+34, +35 and +40) are neither marked "S" nor halved like his other ranged spells, so they are still wrong after the errata. Reported on the Ars Magica Discord by Arkhaic.
+- *Arguable:* **Image of the Lady (p. 124):** CrIm(Me) 40 with "+6 Mentem requisite, for a very elaborate effect", the same calculation as *The Shadow of Human Life* in the core rules. With a requisite that adds an effect, "the base Arts and level for the spell are those for the highest-level effect it has" (ArM5 p. 114), so Mentem could be the main Form, and most requisites of this kind add only one magnitude. The +6 also covers the very elaborate effect, though, and how much of it is Mentem is not stated. The Glamour spell *Doppelganger* (*Magi of Hermes*, p. 124) adds only +1 for the same "limited freedom and simulated intellect". Reported on the Ars Magica Discord by Arkhaic.
 
 <!-- p. 1 --><a id="page-1"></a>
 

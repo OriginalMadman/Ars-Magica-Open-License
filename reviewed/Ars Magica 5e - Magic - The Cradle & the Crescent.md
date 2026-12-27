@@ -86,6 +86,7 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 - p. 56: "Some members of the Suhhar this spell" is missing a verb; left as printed.
 - p. 99: "Once the mobed are is of evil" is garbled and the intended wording is unclear; left as printed.
 - **p. 130:** Ighraq al-Siq is Size +5, but his Wound Penalties (–1 (1–7) … Dead (29+)) are those of Size +2.
+- *Arguable:* **Mounted bows (pp. 180–181):** the Mongol Trooper and Mongol Spirit Shaman add the +3 for being mounted to the Attack of their composite bows (+16, +12). *Lords of Men* ([p. 126](<Ars Magica 5e - Lords of Men.md#page-126>), [p. 127](<Ars Magica 5e - Lords of Men.md#page-127>)) says the mounted Attack bonus applies to melee attacks only; the Defense bonus still applies. The core rules (ArM5 p. 174, Definitive Edition p. 397) make no such distinction. By *Lords of Men* the mounted bow Attacks would be +13 and +9, as on foot. Reported on the Ars Magica Discord by callen.
 
 <!-- p. 1 --><a id="page-1"></a>
 

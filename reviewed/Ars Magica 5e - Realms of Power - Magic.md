@@ -102,7 +102,6 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 89 | 1 points (*Eidolon*) | 1 point |
 | 96 | 0 points , Init | 0 points, Init |
 | 98 | hinder the them | hinder them |
-| 137 | 2 point (*Chill Touch*, character guide) | 2 points |
 | 138 | octohedral | octahedral |
 | 142 | Appearance:. (Bull) | Appearance: |
 | 142 | Soak: -2 (Falcon, hyphen) | Soak: –2 |
@@ -115,6 +114,8 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | --- | --- | --- | --- |
 | 35, 86, 143 | Aeolus, Barcas and Courser: Wound Penalties –5 (16–21) (15 is skipped) | –5 (15–21); Barcas’s “Incapacitated (22+), Dead (29+)” should be Incapacitated (22–28) | this edition |
 | 59 | Cockerel of Virtue (Size –3): Wound Penalties –1 (1–3), –3 (3–4) | –1 (1–2) | this edition |
+| 137 | A Water Elemental: *Drown*, Init +0 | Init –6 (Qik – 2, with Qik –4) | this edition |
+| 137 | A Water Elemental: *Chill Touch*, 2 point | 1 point, as in the official errata for the power and by the Greater Power rule (p. 38) | this edition |
 
 ### Definitive Edition Differences
 
@@ -123,6 +124,12 @@ Noted only; the text is left as printed.
 - **Master of (Form) Creatures (p. 46):** the v1 markdown noted that the Definitive Edition reclassified it as a Supernatural Virtue; this printing already gives it as Minor, Supernatural, the same as the Definitive Edition.
 - **Warped Senses (p. 50):** printed as a Minor Personality Flaw; the Definitive Edition reclassified it as a Minor General Flaw.
 - **Inoffensive to (Beings) (p. 45) and Offensive to (Beings) (p. 50):** printed as Minor, General; the Definitive Edition classes them as General and Hermetic.
+
+### Noted, Not Changed
+
+These are printed as listed: slips whose correction is not certain.
+
+- **A Water Elemental (p. 137):** Per –2, but the table on p. 134 says water elementals have no negative scores in Str, Sta, Cun and Per. Which score should be negative instead is not clear.
 
 <!-- p. 1 --><a id="page-1"></a>
 
@@ -7919,10 +7926,10 @@ Abilities: Athletics 2 (when hunting), Brawl 3 (bludgeon), Hunt 3+3 (river banks
 
 Powers:
 
-*Drown*, 0 points, Init +0, Aquam:<br>
+*Drown*, 0 points, Init –6, Aquam:<br>
 see text for details.
 
-*Chill Touch*, 2 points, Init 0, Ignem:<br>
+*Chill Touch*, 1 point, Init 0, Ignem:<br>
 see above for details.
 
 *Crafter of Water*, 1 – 3 points, Init –4 – Might Cost, Aquam:<br>

@@ -85,6 +85,12 @@ These are noted only; the text is left as printed.
 - Mixed hyphens and en dashes in wound ranges have been unified to en dashes where the mix was a clear slip (pp. 86, 119, 120).
 - Missing or stray spaces fixed: “Attack+19” and “Attack+3” (pp. 86, 88), “Lore4” (p. 118), “ReMe15” (p. 128), “D:Sun” (p. 129), “hour.Freeze” (p. 105), “Base 12 , Ring +6” (p. 59), and “Base 12,: Diameter+3” (p. 61, now “Base 12, Diameter +3”).
 
+### Noted, Not Changed
+
+These are printed as listed: rules questions with no official ruling.
+
+- *Arguable:* **Mounted bow (p. 21):** Klymene adds a mounted bonus of +2 to the Attack of her Scythian bow (+8). *Lords of Men* ([p. 126](<Ars Magica 5e - Lords of Men.md#page-126>), [p. 127](<Ars Magica 5e - Lords of Men.md#page-127>)) says the mounted Attack bonus applies to melee attacks only; the Defense bonus still applies. The core rules (ArM5 p. 174, Definitive Edition p. 397) make no such distinction. By *Lords of Men* the mounted bow Attack would be +6, as on foot.
+
 <!-- p. 1 --><a id="page-1"></a>
 
 <!-- p. 2 --><a id="page-2"></a>

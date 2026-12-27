@@ -112,6 +112,7 @@ Noted only; the text is left as printed.
 These are printed as listed: rules or calculation questions with no official ruling.
 
 - *Arguable:* **Cult Lores (pp. 38, 88, 117):** House Bjornaer Lore is "the (Organization) Lore of House Bjornaer", and Organization Lores are General Abilities, but it is headed "(Arcane)". House Merinita Lore’s specialties end "(Arcane)", and Verditius Cult Lore "is an Arcane Ability". *The Mysteries (Revised)* and the Definitive Edition treat cult lores as General Abilities. Reported on the Ars Magica Discord by callen.
+- **The Empowered Faerie (p. 96):** "she can increase the number of Might Points a power costs to activate in the same way, if she wishes to increase her Penetration Total" is backwards: Penetration is Might Score – (5 x Might Point cost) + Penetration Bonus, so a higher cost lowers it. Suggested reading: "Decreasing the number of Might Points a power costs to activate also increases her Penetration Total." Reported on the Ars Magica Discord by callen.
 
 <!-- p. 1 --><a id="page-1"></a>
 

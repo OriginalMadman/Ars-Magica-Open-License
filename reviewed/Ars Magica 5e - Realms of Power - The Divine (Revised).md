@@ -118,6 +118,7 @@ Underlined letters in Arabic pronunciations are rendered with `<ins>` (underline
 These are printed as listed: rules or calculation questions with no official ruling.
 
 - *Arguable:* **Kabbalist (p. 139):** Mythic Companions get a free Minor Virtue (p. 66), but "This leaves the kabbalist with 10 points of Virtues remaining" counts as if they did not; with it there are 11. The suggested fix is to make Educated (Hebrew), which all kabbalists must take, the free Virtue. The zahid (p. 117, "ten points of Virtues remaining") follows the same count. Reported on the Ars Magica Discord by ErikT; the zahid is added in this edition.
+- *Arguable:* **Mounted bows (pp. 118–119):** the Mamluk Soldier and Mamluk Emir add the +3 for being mounted to the Attack of their short bows (+13, +12). *Lords of Men* ([p. 126](<Ars Magica 5e - Lords of Men.md#page-126>), [p. 127](<Ars Magica 5e - Lords of Men.md#page-127>)) says the mounted Attack bonus applies to melee attacks only; the Defense bonus still applies. The core rules (ArM5 p. 174, Definitive Edition p. 397) make no such distinction. By *Lords of Men* the mounted bow Attacks would be +10 and +9, as on foot.
 
 <!-- p. 1 --><a id="page-1"></a>
 

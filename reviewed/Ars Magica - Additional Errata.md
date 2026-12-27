@@ -54,6 +54,7 @@ Book: [Ars Magica - Definitive Edition (Core Rules)](<Ars Magica - Definitive Ed
 | [325](<Ars Magica - Definitive Edition (Core Rules).md#page-325>) | Creo Auram guidelines: the last bullets are set under Level 25 | They are general notes for all levels | earlier community markdown | Corrected |
 | [328](<Ars Magica - Definitive Edition (Core Rules).md#page-328>) | Fog of Confusion: the design line omits the one-magnitude reduction for changing a single property of air | The level (Base 2) is correct | this edition | Noted |
 | [339](<Ars Magica - Definitive Edition (Core Rules).md#page-339>) | The LEVEL 20 heading is missing before *Bridge of Wood*, so it reads as a lower-level spell | Heading restored | earlier community markdown (Jason Tondro) | Corrected |
+| [349](<Ars Magica - Definitive Edition (Core Rules).md#page-349>) | *Arguable:* *The Shadow of Human Life* (CrIm 40) adds "+6 Mentem requisite, for a very elaborate effect" | The base Arts should be those of the highest-level effect, so Mentem could be the main Form; most such requisites add only +1. How much of the +6 is Mentem is not stated | Ars Magica Discord (Arkhaic) | Noted |
 | [360](<Ars Magica - Definitive Edition (Core Rules).md#page-360>) | *Dream of the Mind That Sits* is InTe 50 with a Creo requisite | The official errata for *Houses of Hermes: True Lineages* (p. 74) deleted the requisite and lowered the level to 45; it was not carried over | Atlas forum (mad_irishman) | Noted |
 | [362](<Ars Magica - Definitive Edition (Core Rules).md#page-362>) | *Arguable:* the Rego Terram projectile guidelines lost the sentence from *Houses of Hermes: Societates* (p. 38) saying the damage is limited by the level of the spell |  | Ars Magica Discord (callen) | Noted |
 | [362](<Ars Magica - Definitive Edition (Core Rules).md#page-362>), [370](<Ars Magica - Definitive Edition (Core Rules).md#page-370>) | Ward against Faeries of the Mountain and Wizard's Vigil have no design line | (Base effect) and (Base effect, +2 Sun) | Swedish translation | Corrected |
@@ -65,6 +66,7 @@ Book: [Ars Magica - Definitive Edition (Core Rules)](<Ars Magica - Definitive Ed
 | [435](<Ars Magica - Definitive Edition (Core Rules).md#page-435>), [441](<Ars Magica - Definitive Edition (Core Rules).md#page-441>) | The Wolf’s characteristics differ between the bestiary entry and the Shapechangers example; the p. 435 Wolf has Hardy but lists Survival 3 and Athletics 5 | Acknowledged by Atlas staff, no ruling | Atlas forum | Noted |
 | [446](<Ars Magica - Definitive Edition (Core Rules).md#page-446>) | "Discorporation, varies, 1 point" gives two costs (probably 1 point). |  | Swedish translation | Noted |
 | [448](<Ars Magica - Definitive Edition (Core Rules).md#page-448>) | Honos Wound Penalties: –5 (11–20), Incapacitated (21–25), Banished (26+) | –5 (11–15), Banished (16+) (Size 0; the other Daimons go straight to Banished) | Swedish translation | Corrected |
+| [453](<Ars Magica - Definitive Edition (Core Rules).md#page-453>), [454](<Ars Magica - Definitive Edition (Core Rules).md#page-454>) | *Chill Touch* costs 2 points | 1 point in the official errata for *Realms of Power: Magic* (p. 137) | this edition | Noted |
 | [454](<Ars Magica - Definitive Edition (Core Rules).md#page-454>) | A Water Elemental: Drown, Init +0 | Init –6 (Qik – 2, p. 453; Qik –4) | Swedish translation | Corrected |
 | [468](<Ars Magica - Definitive Edition (Core Rules).md#page-468>) | Faerie Knight (Size +1) Wound Penalties: Incapacitated (19–25), Dead (26+) | Incapacitated (19–24), Dead (25+) | Swedish translation | Corrected |
 | [472](<Ars Magica - Definitive Edition (Core Rules).md#page-472>) | Wolf Mount Wound Penalties "–3 (8–16)" overlap the –1 range | "–3 (9–16)" | Swedish translation | Corrected |
@@ -100,6 +102,7 @@ Book: [Ars Magica 5e - Core Rules](<Ars Magica 5e - Core Rules.md>)
 | [114](<Ars Magica 5e - Core Rules.md#page-114>) | A sense of smell "can be avoided by staying upwind of the sensor" | Downwind | this edition | Corrected |
 | [117](<Ars Magica 5e - Core Rules.md#page-117>) | *The Falcon’s Hood* (PeAn 20) | PeAn 25, as in the spell description | this edition | Corrected |
 | [118](<Ars Magica 5e - Core Rules.md#page-118>) | *Transformation of the Ravenous Beast to the Torpid Toad* (MuAn 30) | MuAn 25, as in the spell description (p. 119) | this edition | Corrected |
+| [144](<Ars Magica 5e - Core Rules.md#page-144>) | *Arguable:* *The Shadow of Human Life* (CrIm 40) adds "+6 Mentem requisite, for a very elaborate effect" | The base Arts should be those of the highest-level effect, so Mentem could be the main Form; most such requisites add only +1. How much of the +6 is Mentem is not stated | Ars Magica Discord (Arkhaic) | Noted |
 | [160](<Ars Magica 5e - Core Rules.md#page-160>) | *Masking the Odor of Magic*: "twice the level of this spell – 5" | Twice (the level of this spell – 5), as the example (20 for a level 15 version) needs | this edition | Corrected |
 | [228](<Ars Magica 5e - Core Rules.md#page-228>) | Spells Index: wrong levels for *Blunt the Viper’s Fangs* (15), *The Cloudless Sky Returned* (30), *Curse of the Haunted Forest* (55) and *Curse of the Ravenous Swarm* (45) | Levels 20, 45, 60 and 50, as in the spell descriptions (pp. 119, 128, 137, 117) | this edition | Index corrected |
 | [229](<Ars Magica 5e - Core Rules.md#page-229>) | Spells Index: *Poisoning the Will* at level 60 | Level 65, as in the spell description (p. 151) | this edition | Index corrected |
@@ -213,6 +216,7 @@ Book: [Ars Magica 5e - Houses of Hermes - Mystery Cults](<Ars Magica 5e - Houses
 | --- | --- | --- | --- | --- |
 | [4](<Ars Magica 5e - Houses of Hermes - Mystery Cults.md#page-4>) | Introduction: the Initiation succeeds if the total "is higher than the target level", and the Script may be varied if it "does not exceed" it | The same page also says “equals or exceeds”, as does the Definitive Edition | this edition | Corrected |
 | [38](<Ars Magica 5e - Houses of Hermes - Mystery Cults.md#page-38>) | *Arguable:* House Bjornaer Lore is called an (Organization) Lore, a General Ability, but headed "(Arcane)"; Merinita Lore (p. 88) and Verditius Cult Lore (p. 117) are also called Arcane | *The Mysteries (Revised)* and the Definitive Edition treat cult lores as General Abilities | Ars Magica Discord (callen) | Noted |
+| [96](<Ars Magica 5e - Houses of Hermes - Mystery Cults.md#page-96>) | The Empowered Faerie: raising a power’s Might Point cost is said to increase the Penetration Total | It lowers it; probably meant: lowering the cost also increases the Penetration Total | Ars Magica Discord (callen) | Noted |
 | [101](<Ars Magica 5e - Houses of Hermes - Mystery Cults.md#page-101>) | *Breath of the Open Sky* (ReAu 40) | CrAu 40 | this edition | Corrected |
 
 ## Houses of Hermes: Societates
@@ -287,6 +291,7 @@ Book: [Ars Magica 5e - Magi of Hermes](<Ars Magica 5e - Magi of Hermes.md>)
 | [46](<Ars Magica 5e - Magi of Hermes.md#page-46>) | Hugh (pp. 46–49): *The Wizard’s Parry* is R: Voice after the official errata, but his totals (+34, +35, +40) are not halved for Short-Ranged Magic | Should be marked "S" and halved like his other ranged spells | Ars Magica Discord (Arkhaic) | Noted |
 | [47](<Ars Magica 5e - Magi of Hermes.md#page-47>) | Bathild: Wound Penalties –5 (16–21) (15 is skipped) | –5 (15–21) | this edition | Corrected |
 | [63](<Ars Magica 5e - Magi of Hermes.md#page-63>), [64](<Ars Magica 5e - Magi of Hermes.md#page-64>) | Lambert: *Confusion of the Numbed Will* (PeMe 15) | ReMe 15, as for Persephone (p. 88) | this edition | Corrected |
+| [124](<Ars Magica 5e - Magi of Hermes.md#page-124>) | *Arguable:* *Image of the Lady* (CrIm(Me) 40) adds "+6 Mentem requisite, for a very elaborate effect", like *The Shadow of Human Life* | The base Arts should be those of the highest-level effect, so Mentem could be the main Form; most such requisites add only +1. How much of the +6 is Mentem is not stated | Ars Magica Discord (Arkhaic) | Noted |
 
 ## Ancient Magic
 
@@ -295,6 +300,7 @@ Book: [Ars Magica 5e - Magic - Ancient Magic](<Ars Magica 5e - Magic - Ancient M
 | Page | Error | Correction or Note | Source | Status |
 | --- | --- | --- | --- | --- |
 | [15](<Ars Magica 5e - Magic - Ancient Magic.md#page-15>), [16](<Ars Magica 5e - Magic - Ancient Magic.md#page-16>), [17](<Ars Magica 5e - Magic - Ancient Magic.md#page-17>), [19](<Ars Magica 5e - Magic - Ancient Magic.md#page-19>), [26](<Ars Magica 5e - Magic - Ancient Magic.md#page-26>) | Wound Penalties “Incapacitated (20+)” after –5 (11–15) skip 16–19: Mongol Trooper, Orlock, Mongol Spirit Shaman, Guardians of Eden, Cain | Incapacitated (16–20) in the core rules; the Guardians are also Size +2 with the ranges of Size 0 | this edition | Noted |
+| [15](<Ars Magica 5e - Magic - Ancient Magic.md#page-15>), [16](<Ars Magica 5e - Magic - Ancient Magic.md#page-16>), [17](<Ars Magica 5e - Magic - Ancient Magic.md#page-17>) | *Arguable:* Mongol Trooper, Orlock and Mongol Spirit Shaman add the mounted +3 to the Attack of their bows (+16, +14, +12) | *Lords of Men* (pp. 126–127) gives the mounted Attack bonus to melee attacks only; the core rules make no distinction. By *Lords of Men*: +13, +11, +9 | Ars Magica Discord (ErikT) | Noted |
 | [129](<Ars Magica 5e - Magic - Ancient Magic.md#page-129>) | Queen Brimo Trimorphos: Wound Penalties –3 (2–10) | –3 (6–10) | this edition | Corrected |
 
 ## Apprentices
@@ -329,6 +335,7 @@ Book: [Ars Magica 5e - Magic - Rival Magic](<Ars Magica 5e - Magic - Rival Magic
 
 | Page | Error | Correction or Note | Source | Status |
 | --- | --- | --- | --- | --- |
+| [21](<Ars Magica 5e - Magic - Rival Magic.md#page-21>) | *Arguable:* Klymene adds a mounted +2 to the Attack of her Scythian bow (+8) | *Lords of Men* (pp. 126–127) gives the mounted Attack bonus to melee attacks only; the core rules make no distinction. By *Lords of Men*: +6 | this edition | Noted |
 | [86](<Ars Magica 5e - Magic - Rival Magic.md#page-86>) | Valkyrie (Wolf): Wound Penalties –3 (8–16) | –3 (9–16) | this edition | Corrected |
 | [117](<Ars Magica 5e - Magic - Rival Magic.md#page-117>) | Soqotran Giant Gecko: Wound Penalties –2 (7–12) | –3 (7–12) | this edition | Corrected |
 | [122](<Ars Magica 5e - Magic - Rival Magic.md#page-122>) | Small Olibanum Serpent: Wound Penalties Incapacitated (11–12) | Incapacitated (10–12) | this edition | Corrected |
@@ -343,6 +350,7 @@ Book: [Ars Magica 5e - Magic - The Cradle & the Crescent](<Ars Magica 5e - Magic
 | [130](<Ars Magica 5e - Magic - The Cradle & the Crescent.md#page-130>) | Ighraq al-Siq is Size +5, but his Wound Penalties (–1 (1–7) … Dead (29+)) are those of Size +2 |  | this edition | Noted |
 | [179](<Ars Magica 5e - Magic - The Cradle & the Crescent.md#page-179>) | Steppe Pony: Wound Penalties Incapacitated (18–24) | Incapacitated (19–24) | this edition | Corrected |
 | [180](<Ars Magica 5e - Magic - The Cradle & the Crescent.md#page-180>), [181](<Ars Magica 5e - Magic - The Cradle & the Crescent.md#page-181>) | Mongol Trooper and Mongol Spirit Shaman: Wound Penalties Incapacitated (16–19), Dead (20+) | Incapacitated (16–20), Dead (21+) | this edition | Corrected |
+| [180](<Ars Magica 5e - Magic - The Cradle & the Crescent.md#page-180>), [181](<Ars Magica 5e - Magic - The Cradle & the Crescent.md#page-181>) | *Arguable:* Mongol Trooper and Mongol Spirit Shaman add the mounted +3 to the Attack of their bows (+16, +12) | *Lords of Men* (pp. 126–127) gives the mounted Attack bonus to melee attacks only; the core rules make no distinction. By *Lords of Men*: +13, +9 | Ars Magica Discord (callen) | Noted |
 
 ## Mundane Beasts
 
@@ -385,6 +393,9 @@ Book: [Ars Magica 5e - Realms of Power - Magic](<Ars Magica 5e - Realms of Power
 | [35](<Ars Magica 5e - Realms of Power - Magic.md#page-35>), [86](<Ars Magica 5e - Realms of Power - Magic.md#page-86>), [143](<Ars Magica 5e - Realms of Power - Magic.md#page-143>) | Aeolus, Barcas and Courser: Wound Penalties –5 (16–21) (15 is skipped) | –5 (15–21); Barcas’s “Incapacitated (22+), Dead (29+)” should be Incapacitated (22–28) | this edition | Corrected |
 | [59](<Ars Magica 5e - Realms of Power - Magic.md#page-59>) | Cockerel of Virtue (Size –3): Wound Penalties –1 (1–3), –3 (3–4) | –1 (1–2) | this edition | Corrected |
 | [87](<Ars Magica 5e - Realms of Power - Magic.md#page-87>) | Wound Penalties –5 (19–28), Incapacitated (28–26) | –5 (19–27), Incapacitated (28–36) | this edition | Corrected |
+| [137](<Ars Magica 5e - Realms of Power - Magic.md#page-137>) | A Water Elemental: *Drown*, Init +0 | Init –6 (Qik – 2, with Qik –4) | this edition | Corrected |
+| [137](<Ars Magica 5e - Realms of Power - Magic.md#page-137>) | A Water Elemental: *Chill Touch* costs 2 points | 1 point, as in the official errata for the power | this edition | Corrected |
+| [137](<Ars Magica 5e - Realms of Power - Magic.md#page-137>) | A Water Elemental: Per –2 | Water elementals have no negative Str, Sta, Cun or Per (p. 134) | this edition | Noted |
 
 ## Realms of Power: The Divine
 
@@ -395,6 +406,7 @@ Book: [Ars Magica 5e - Realms of Power - The Divine (Revised)](<Ars Magica 5e - 
 | [17](<Ars Magica 5e - Realms of Power - The Divine (Revised).md#page-17>) | Chalkydri: Wound Penalties Incapacitated (30–40) | Incapacitated (31–40) | this edition | Corrected |
 | [31](<Ars Magica 5e - Realms of Power - The Divine (Revised).md#page-31>) | St. Michael: Wound Penalties Incapacitated (25–31) | Incapacitated (25–30) | this edition | Corrected |
 | [33](<Ars Magica 5e - Realms of Power - The Divine (Revised).md#page-33>) | Samuil: Wound Penalties –1 (1–6), –3 (7–11), –3 (12–16), Incapacitated (17–21) | The second –3 should be –5, and the ranges do not match any one Size | this edition | Corrected |
+| [118](<Ars Magica 5e - Realms of Power - The Divine (Revised).md#page-118>), [119](<Ars Magica 5e - Realms of Power - The Divine (Revised).md#page-119>) | *Arguable:* the Mamluk Soldier and Mamluk Emir add the mounted +3 to the Attack of their short bows (+13, +12) | *Lords of Men* (pp. 126–127) gives the mounted Attack bonus to melee attacks only; the core rules make no distinction. By *Lords of Men*: +10, +9 | this edition | Noted |
 | [139](<Ars Magica 5e - Realms of Power - The Divine (Revised).md#page-139>) | *Arguable:* the kabbalist is left "10 points of Virtues", ignoring the Mythic Companion’s free Minor Virtue (p. 66); the zahid (p. 117) is counted the same way | 11 points; the suggestion is to make Educated (Hebrew) the free Virtue | Ars Magica Discord (ErikT); zahid this edition | Noted |
 
 ## Realms of Power: The Infernal
