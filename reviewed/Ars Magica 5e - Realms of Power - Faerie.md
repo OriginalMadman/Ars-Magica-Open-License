@@ -87,6 +87,15 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 138 | *The Illiad* | *The Iliad* |
 | 144 | *Russian Wonter Tales* | *Russian Wonder Tales* |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 49, 78, 91, 93 | Size +1 Wound Penalties in the Size table (p. 49), the Minor Knight, the Selkie King and the Great Lezi: Incapacitated (19–25), Dead (26+) | Incapacitated (19–24), Dead (25+) | this edition |
+| 76, 80 | Centaurs and Wolf Mount: Wound Penalties –3 (8–16) (overlaps the –1 range) | –3 (9–16) | this edition |
+| 98 | Giants of Size +3: Wound Penalties –3 (7–16), –5 (8–24) | –3 (9–16), –5 (17–24) | this edition |
+| 99 | Dragons of Size +8: Wound Penalties Incapacitated (37–52) | Incapacitated (40–52) | this edition |
+
 ### Layout Notes
 
 - **Size table (pp. 49–50):** the printed table sets its columns in repeated side-by-side groups; here it is set as one table with a single header row.
@@ -98,6 +107,13 @@ These are noted only; the text is left as printed.
 - **Faerie Upbringing (p. 115):** printed as a General Flaw; corrected to Personality by the errata, which matches the Definitive Edition.
 - **Improved Characteristic (stat blocks, pp. 74, 83, 84, 96):** printed in the singular; the Definitive Edition names the Virtue Improved Characteristics.
 - **Non-combatant (p. 74):** the Definitive Edition spells the Flaw Noncombatant.
+
+### Noted, Not Changed
+
+These are printed as listed: slips whose correction is not certain.
+
+- **p. 68:** The Lamia is Size +1, but her Wound Penalties (–1 (1–8) … Dead (33+)) are those of Size +3.
+- **p. 74:** The Ghula is Size 0, but her Wound Penalties (–1 (1–4) … Dead (17+)) are those of Size –1.
 
 <!-- p. 1 --><a id="page-1"></a>
 
@@ -1987,7 +2003,7 @@ Players of humanoid characters select a size from the following options. Charact
 > | –2 | 2’9” – 3’9” | 22 – 46 lbs | child, sheep | –1 (1 – 3), –3 (4 – 6), –5 (7 – 9), Incapacitated (10 – 12), Dead (13+) |
 > | –1 | 3’9” – 4’9” | 46 –100 lbs | adolescent human, wolf | –1 (1 – 4), –3 (5 – 8), –5 (9 – 12), Incapacitated (13 – 16), Dead (17+) |
 > | 0 | 4’9” – 6’2” | 100 – 215 lbs | adult human, pig | –1 (1 – 5), –3 (6 – 10), –5 (11 – 15), Incapacitated (16 – 20), Dead (21+) |
-> | 1 | 6’2” – 8’ | 215 – 465 lbs | big human, pony | –1 (1 – 6), –3 (7 – 12), –5 (13 – 18), Incapacitated (19 – 25), Dead (26+) |
+> | 1 | 6’2” – 8’ | 215 – 465 lbs | big human, pony | –1 (1 – 6), –3 (7 – 12), –5 (13 – 18), Incapacitated (19 – 24), Dead (25+) |
 > | 2 | 8’ – 10’ | 465 – 1000 lbs | horse, bear, lion | –1 (1 – 7), –3 (8 – 14), –5 (15 – 21), Incapacitated (22 – 28), Dead (29+) |
 > | 3 | 10’ – 13’ | 1000 – 2150 lbs | aurochs, moose, warhorse | –1 (1 – 8), –3 (9 – 16), –5 (17 – 24), Incapacitated (25 – 32), Dead (33+) |
 > | 4 | 13’ – 17’ | 2150 – 4600 lbs | elephant | –1 (1 – 9), –3 (10 – 18), –5 (19 – 27), Incapacitated (28 – 36), Dead (37+) |
@@ -3694,7 +3710,7 @@ Powers:
 
 Soak: +8 (Leather scale armor)
 
-Wound Penalties: –1 (1–8), –3 (8–16), –5 (17–24), Incapacitated (25–32), Dead (33+)
+Wound Penalties: –1 (1–8), –3 (9–16), –5 (17–24), Incapacitated (25–32), Dead (33+)
 
 Abilities: Athletics 4 (long-distance running), Awareness 3 (noises), Bow or Thrown 5 (shortbow or javelin), Brawl 2 (kick), Carouse 2 (drinking), Chirurgy 2 (centaurs)\*, Craft (any) 2, Faerie Speech 4 (oratory), Hunt 1 (humans), Single Weapon 5 (club or lance), Survival (grassland) 2
 
@@ -3805,7 +3821,7 @@ Soak: +9\*
 
 Faerie metal scale, made of glamor using the Shift Human Shapes Power.
 
-Wound Penalties: –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (19–25), Dead (26+)
+Wound Penalties: –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (19–24), Dead (25+)
 
 Pretenses: Awareness 1 (enemies), Brawl 3\* (knights), Carouse 3 (feasts), Charm 1 (ladies), Etiquette 3 (chivalrous combat), Faerie Speech 5 (boasting), Hunt 2 (humans), Leadership 2 (guards), Ride 3 (horses), Single Weapon 4\* (varies).
 
@@ -3959,7 +3975,7 @@ Combat:
 
 Soak: +7
 
-Wound Penalties: –1 (1–8), –3 (8–16), –5 (17–24), Incapacitated (25–32), Dead (33+)
+Wound Penalties: –1 (1–8), –3 (9–16), –5 (17–24), Incapacitated (25–32), Dead (33+)
 
 Abilities: Athletics 5 (distance running), Awareness 3 (smell), Brawl 5 (teeth), Hunt 4 (track by smell), Survival 3 (winter)
 
@@ -4780,7 +4796,7 @@ Combat:
 
 Soak: +1 or +6
 
-Wound Penalties: –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (19–25), Dead (26+)
+Wound Penalties: –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (19–24), Dead (25+)
 
 Pretenses: Brawl 3 (bite), Athletics 3 (acrobatic turns), Awareness 3 (fisherfolk), Faerie Speech 5, Hunt 3 (fish), Swim 5 (pursuit)
 
@@ -4913,7 +4929,7 @@ Wound Penalties:<br>
 *For Size –5:* –3 (1), –5 (2), Incapacitated (3), Dead (4+)<br>
 *For Size –3:* –1 (1–2), –3 (3–4), –5 (5–6), Incapacitated (7–8), Dead (9+)<br>
 *For Size 0:* –1 (1–4), –3 (5–8), –5 (9–12), Incapacitated (13–16), Dead (17+)<br>
-*For Size +1:* –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (19–25), Dead (26+)<br>
+*For Size +1:* –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (19–24), Dead (25+)<br>
 *For Size +3:* –1 (1–8), –3 (9–16), –5 (17–24), Incapacitated (25–32), Dead (33+)<br>
 *For Size +7:* –1 (1–12), –3 (13–24), –5 (25–36), Incapacitated (37–48), Dead (49+)
 
@@ -5284,7 +5300,7 @@ Soak: +3\*
 
 Wound Penalties
 
-- *Size +3:* –1 (1-8), –3 (7-16), –5 (8-24), Incapacitated (25-32), Dead (33+)
+- *Size +3:* –1 (1-8), –3 (9-16), –5 (17-24), Incapacitated (25-32), Dead (33+)
 - *Size +5:* –1 (1-10), –3 (11-20), –5 (21-30), Incapacitated (31–40), Dead (41+)
 - *Size +7:* –1 (1-12), –3 (13-24), –5 (25-36), Incapacitated (37-48), Dead (49+)
 
@@ -5375,7 +5391,7 @@ Wound Penalties:<br>
 *Size +2:* –1 (1–7), –3 (8–14), –5 (15–21), Incapacitated (22–28), Dead (29+)<br>
 *Size +4:* –1 (1–9), –3 (10–18), –5 (19–27), Incapacitated (28–36), Dead (37+)<br>
 *Size +6:* –1 (1–11), –3 (12–22), –5 (23–33), Incapacitated (34–44), Dead (45+)<br>
-*Size +8:* –1 (1–13), –3 (14–26), –5 (27–39), Incapacitated (37–52) Dead (53+)
+*Size +8:* –1 (1–13), –3 (14–26), –5 (27–39), Incapacitated (40–52) Dead (53+)
 
 Powers:
 

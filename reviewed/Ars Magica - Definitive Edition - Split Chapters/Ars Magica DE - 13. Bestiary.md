@@ -1047,7 +1047,7 @@ A caladrius will not absorb a terminal illness (its Lesser Immunity would not pr
 
 > ### Essential Traits
 >
-> Essential traits are possessed by some creatures affected by the Magic Realm, and indicate features of their being that are part of their essential nature. Magic cannot, therefore, make them act against those traits. They are indicated with an asterisk in the character statistics; for more details, see *Realms of Power: Magic*, [page 54](<Ars Magica DE - 03. Characters.md#page-54>).
+> Essential traits are possessed by some creatures affected by the Magic Realm, and indicate features of their being that are part of their essential nature. Magic cannot, therefore, make them act against those traits. They are indicated with an asterisk in the character statistics; for more details, see *Realms of Power: Magic*, [page 54](<../Ars Magica 5e - Realms of Power - Magic.md#page-54>).
 
 <!-- p. 444 --><a id="page-444"></a>
 
@@ -1253,7 +1253,7 @@ Combat:
 
 Soak: +14 (silver cuirass)
 
-Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–20), Incapacitated (21–25), Banished (26+)
+Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Banished (16+)
 
 Abilities: Athletics 4, Great Weapon (long spear) 6, Leadership 6, Teaching (leadership) 3
 
@@ -1381,7 +1381,7 @@ Elementals are not living, thus they cannot suffer wounds; instead, each blow se
 
 > ### A Digression into Physics
 >
-> The universe is made up of building blocks called atoms (from atomas, meaning "uncuttable"). There are four varieties of atoms, and each atom possesses two qualities that govern its nature: earth is cold and dry; water is cold and moist; air is hot and moist; and fire is hot and dry. The corpuscles of atoms are the basic building blocks of all matter, and have size, shape, and color. Corpuscles of earth are cubes, those of water are icosahedrons (shaped like a 20-sided die), air corpuscles are octahedrons (an eight-sided die), and fire corpuscles are tetrahedrons (a four-sided die or pyramid). The size of the corpuscles determine the type of matter that it forms. Small tetrahedral corpuscles make up the fine blue fire that gives the sky its color; whereas large smoky flames are made from the largest corpuscles of fire. Air that is thin and pure is formed from small octahedra; whereas mist is made from large, dense octahedra. Oil receives its thickness from its large corpuscles of water; but very fine atoms make up volatile liquids like spirit of wine. Rock is made of large and heavy corpuscles; whereas sand is made of much finer cubes.
+> The universe is made up of building blocks called atoms (from atomos, meaning "uncuttable"). There are four varieties of atoms, and each atom possesses two qualities that govern its nature: earth is cold and dry; water is cold and moist; air is hot and moist; and fire is hot and dry. The corpuscles of atoms are the basic building blocks of all matter, and have size, shape, and color. Corpuscles of earth are cubes, those of water are icosahedrons (shaped like a 20-sided die), air corpuscles are octahedrons (an eight-sided die), and fire corpuscles are tetrahedrons (a four-sided die or pyramid). The size of the corpuscles determine the type of matter that it forms. Small tetrahedral corpuscles make up the fine blue fire that gives the sky its color; whereas large smoky flames are made from the largest corpuscles of fire. Air that is thin and pure is formed from small octahedra; whereas mist is made from large, dense octahedra. Oil receives its thickness from its large corpuscles of water; but very fine atoms make up volatile liquids like spirit of wine. Rock is made of large and heavy corpuscles; whereas sand is made of much finer cubes.
 >
 > The moist quality causes a thing to adapt to its external conditions, whereas dryness causes a thing to define its own shape and bounds. As a consequence, moist things tend to be volatile and expansive, since they can fill spaces in their surroundings, whereas dry things are fixed and structured. Hotness causes matter to separate and seek those of its own kind, but coldness promotes mixing of matter and coagulation. The world is formed of four regions of elemental matter, with the self-defining dry elements forming the innermost layer of earth and the outermost layer of fire. The two cold elements sink to the center of the earth whereas the two hot ones seek to separate and rise, leaving the final order, from the center, as earth, water, air, and fire. Beyond the region of fire is the Lunar Sphere, which separates the material and the celestial realms. More details on this issue can be found in *Art & Academe*.
 
@@ -1533,7 +1533,7 @@ Abilities: Athletics 2 (when hunting), Brawl 3 (bludgeon), Hunt 3+3 (river banks
 
 Powers:
 
-*Drown*, 0 points, Init +0, Aquam:<br>
+*Drown*, 0 points, Init –6, Aquam:<br>
 see insert on previous page for details.
 
 *Chill Touch*, 2 point, Init 0, Ignem:<br>
@@ -1617,7 +1617,7 @@ Notes: A creature born of storms, it can be devastating if roused. Its Shapeshif
 
 ### Fire Elementals
 
-Fire elementals, or phlegethi (singular phlegethus, meaning "burners"), also go by a host of other names, such as ignigena (Latin for "fireborn"), vulcans, rolamandri, salamanders (not to be confused with the Beasts of Virtue), and aethnici (a term also used for fiery demons; see *Realms of Power: The Infernal*, [page 67](<Ars Magica DE - 04. Virtues and Flaws.md#page-67>)). They are uncommon on earth, for they can only rarefy from naturally occurring sources of flame — usually lightning strikes, but occasionally earth-fires, certain natural alchemical reactions, or the fire from the upper atmosphere. Feeding a naturally lit fire with fuel does not inhibit rarefication, and once formed, a fire elemental can consume normal fuel. A fire elemental is often short-lived, lasting as long as it has fuel, and prone to sudden movements of remarkable speed. Man's fascination for fire is often enhanced when viewing fire elementals, and they can easily beguile those who stare too deeply.
+Fire elementals, or phlegethi (singular phlegethus, meaning "burners"), also go by a host of other names, such as ignigena (Latin for "fireborn"), vulcans, rolamandri, salamanders (not to be confused with the Beasts of Virtue), and aethnici (a term also used for fiery demons; see *Realms of Power: The Infernal*, [page 67](<../Ars Magica 5e - Realms of Power - The Infernal.md#page-67>)). They are uncommon on earth, for they can only rarefy from naturally occurring sources of flame — usually lightning strikes, but occasionally earth-fires, certain natural alchemical reactions, or the fire from the upper atmosphere. Feeding a naturally lit fire with fuel does not inhibit rarefication, and once formed, a fire elemental can consume normal fuel. A fire elemental is often short-lived, lasting as long as it has fuel, and prone to sudden movements of remarkable speed. Man's fascination for fire is often enhanced when viewing fire elementals, and they can easily beguile those who stare too deeply.
 
 A phlegethus appears as a collection of flames that move contrary to nature. Each flame is actually a tetrahedron; sometimes these pyramids may be stretched long and thin, while at other times they may be low and flat. The motivations and instincts of a fire elemental are basic: they desire to burn, to consume cold and replace it with heat, and to escape confinement.
 
@@ -2413,7 +2413,7 @@ Soak: +9\*
 
 \* Faerie metal scale, made of glamor using the Shift Human Shapes Power.
 
-Wound Penalties: –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (19–25), Dead (26+)
+Wound Penalties: –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (19–24), Dead (25+)
 
 Pretenses: Awareness 1 (enemies), Brawl 3\* (knights), Carouse 3 (feasts), Charm 1 (ladies), Etiquette 3 (chivalrous combat), Faerie Speech 5 (boasting), Hunt 2 (humans), Leadership 2 (guards), Ride 3 (horses), Single Weapon 4\* (varies).
 
@@ -2636,7 +2636,7 @@ The wolf does have one weakness. He cannot enter holy ground, so a victim who ca
 
 ### Valkyrie
 
-Faerie Might: 20
+Faerie Might: 20 (Corpus)
 
 Characteristics: Int 0, Per 0, Pre 0, Com 0, Str 0, Sta 0, Dex +3, Qik +1
 
@@ -2771,7 +2771,7 @@ The Forest Lord is found in Slavic lands. He usually appears as a tall, pale, be
 > | ------------ | ----- | ----- | ----- | ------------- | ---- |
 > | –3 or lower  | 1–2   | 3–4   | 5–6   | 7–8           | 9+   |
 > | –1           | 1–4   | 5–8   | 9–12  | 13–16         | 17+  |
-> | +1           | 1–6   | 7–12  | 13–18 | 19–25         | 26+  |
+> | +1           | 1–6   | 7–12  | 13–18 | 19–24         | 25+  |
 > | +3           | 1–8   | 9–16  | 17–24 | 25–32         | 33+  |
 > | +7           | 1–12  | 13–24 | 25–36 | 37–48         | 49+  |
 > #### Great Lezi Variants
@@ -2907,7 +2907,7 @@ Demons may be summoned and compelled by Hermetic Magic, although the Oath of Her
 
 #### Demonic Weaknesses
 
-All demons are vulnerable to expressions of God's power, whether this is the sacraments of a faith, a prayer from a devout follower, or the relic of a saint. Relics, as supremely holy items, are anathema to demons, as described in the Realms chapter ([page 419](<Ars Magica DE - 12. Realms.md#page-419>)). A character who has a focus for her prayers (such as a rosary, a phylactery or so forth) and who successfully invokes God's aid to defeat a demon (see *Realms of Power: The Divine*, [page 41](<Ars Magica DE - 03. Characters.md#page-41>)) gains twice the usual bonus. Any object which is an intrinsic part of Divine worship, but not actually a relic in its own right (such as a Church bible, the Host, the scrolls of the Torah) is a Vulnerability (see below) of all demons.
+All demons are vulnerable to expressions of God's power, whether this is the sacraments of a faith, a prayer from a devout follower, or the relic of a saint. Relics, as supremely holy items, are anathema to demons, as described in the Realms chapter ([page 419](<Ars Magica DE - 12. Realms.md#page-419>)). A character who has a focus for her prayers (such as a rosary, a phylactery or so forth) and who successfully invokes God's aid to defeat a demon (see *Realms of Power: The Divine*, [page 41](<../Ars Magica 5e - Realms of Power - The Divine (Revised).md#page-41>)) gains twice the usual bonus. Any object which is an intrinsic part of Divine worship, but not actually a relic in its own right (such as a Church bible, the Host, the scrolls of the Torah) is a Vulnerability (see below) of all demons.
 
 <!-- p. 478 --><a id="page-478"></a>
 
@@ -3069,7 +3069,7 @@ Bartholomew can bless a particular commercial venture, so that chance favors it 
 *Project Curse*, 1 point, Init +0, Vim:<br>
 The inverse of Project Blessing, this effect makes everything that could go wrong, go wrong. It takes at most a month to drive someone to bankruptcy through this power. As for the blessing, the curse only lasts for one day at a time.
 
-*Coagulation*, 3 points, Init –1, Corpus
+*Coagulation*, 5 points, Init –1, Corpus
 
 *Obsession*, 1 to 3 points, Init –5, Vim: Avarice
 
@@ -3192,7 +3192,7 @@ Vis: 3 pawns of Mentem, in hair.
 
 Appearance: Bordelon appears as a stern-faced old woman, with hair tied back in such a tight bun that it distorts her face. Her small horns are hidden within this hair. Her skin is mottled with liver-spots, and she wears an austere gown which covers her cloven hooves and forked tail. She affects the demeanor of a stern governess. She carries a switch of willow bound with leather, which she wields with expert ability to inflict the most pain.
 
-Bordelon believes that meekness is a virtue, and that those who strive to better themselves are victims of pride. Her goal is to crush all ambition and prevent those whom she watches from committing the very sin of Satan himself. Bordelon chooses a child early on in his life, and becomes his personal tormentor (granting the Story Flaw Plagued by a Demon). The child soon learns that the demon's periodic appearances are more frequent whenever he tries to distinguish himself from his peers, so her victims tend to become withdrawn, unambitious and meek. Whenever her victim acts in a way that would grant a Confidence point due to increased self-worth, he can expect a visit from Bordelon to punish the presumption.
+Bordelon believes that meekness is a virtue, and that those who strive to better themselves are victims of pride. Her goal is to crush all ambition and prevent those whom she watches from committing the very sin of Satan himself. Bordelon chooses a child early on in his life, and becomes his personal tormentor (granting the Story Flaw Plagued by Supernatural Entity (demon)). The child soon learns that the demon's periodic appearances are more frequent whenever he tries to distinguish himself from his peers, so her victims tend to become withdrawn, unambitious and meek. Whenever her victim acts in a way that would grant a Confidence point due to increased self-worth, he can expect a visit from Bordelon to punish the presumption.
 
 <!-- p. 483 --><a id="page-483"></a>
 
@@ -3239,7 +3239,7 @@ Vis: 5 pawns of Auram vis prava, left behind as black sand when dispersed.
 
 Appearance: Usually manifests as a giant shapeless vortex of raging black sand using its Auram powers. To those with Second Sight, a giant humanoid shadow can be discerned within the sandstorm.
 
-This wild desert storm spirit, or buran, once plagued the small village of Yenghissar along the route to Khashgar, bringing devastation to the crops and herd animals every seven years. It is now bound by an Infernally-aligned sahir using the Goetic Art of Binding (see *Realms of Power: The Infernal*, [page 117](<Ars Magica DE - 04. Virtues and Flaws.md#page-117>)). A speechless, destructive force of fury incarnate, it rages to be released and constantly strives to create elemental havoc around the thoughtless sahir who has trapped it within his ancestral sword.
+This wild desert storm spirit, or buran, once plagued the small village of Yenghissar along the route to Khashgar, bringing devastation to the crops and herd animals every seven years. It is now bound by an Infernally-aligned sahir using the Goetic Art of Binding (see *Realms of Power: The Infernal*, [page 117](<../Ars Magica 5e - Realms of Power - The Infernal.md#page-117>)). A speechless, destructive force of fury incarnate, it rages to be released and constantly strives to create elemental havoc around the thoughtless sahir who has trapped it within his ancestral sword.
 
 Unlike many other corrupt jinn, the buran lacks the Coagulation and Obsession powers common to most demons and is an insubstantial spirit, unable to affect the physical world except through its magic. It is an example of an Infernal storm spirit likely to be found in the Taklamakan Desert, although much stronger and less powerful creatures also exist (see *The Cradle and the Crescent*, Chapter 9: On the Silk Road and Beyond...). Many travelers' tales tell of companions fallen behind who are tempted off the track by the illusions created by these demons.
 
@@ -3287,7 +3287,7 @@ Upon death, this demon's body explodes, sending shards of debris up to 20 paces 
 *Obsession*, 1 to 3 points, Init –5, Vim: Cowardice
 
 *Recalcitrance*, 0 points, Init constant, Vim:<br>
-Any attempt to control (but not destroy) the demon with any form of supernatural power (Magical, Divine or otherwise) treats the demon's Might as if it were one and a half times its actual Might, or otherwise has its Ease Factor increased by 50%. For example, a Circular Ward Against Demons of 30th level is needed to stop Fimus.
+Any attempt to control (but not destroy) the demon with any form of supernatural power (Magical, Divine or otherwise) treats the demon's Might as if it were one and a half times its actual Might, or otherwise has its Ease Factor increased by 50%. For example, a Circular Ward Against Demons of 15th level is needed to stop Fimus.
 
 Weakness: Abhorrent Material (Cinnamon)
 
@@ -3330,7 +3330,7 @@ Powers:
 *Change Form*, 0 points, Init +0, Corpus:<br>
 Michael can change his appearance to match that of any human being. The change includes clothes and other equipment, as necessary.
 
-*Coagulation*, 3 points, Init –1, Corpus
+*Coagulation*, 1 point, Init –1, Corpus
 
 *Obsession*, 1 to 3 points, Init –5, Vim: Sensitivity to Mockery
 
@@ -3392,7 +3392,7 @@ Makes the target person unnaturally calm about talking to a large wolf. It doesn
 *Dominate Wolves*, 0 points, Init +18, Animal:<br>
 Polandrus can establish absolute control over any wolf. The wolf doesn't like it, but Polandrus doesn't care. This power applies to mundane wolves, wolves with Might scores, and to characters who can naturally take the form of a wolf, including shapechangers, lycanthropes, skinchangers, and Bjornaer with wolf heartbeasts, but not including magi who change using spells. Once established, the domination lasts until Polandrus decides to drop it, the dominated wolf enters a Dominion aura of level 3 or higher, or someone dispels the power.
 
-*Coagulation*, 3 points, Init –1, Animal
+*Coagulation*, 2 points, Init –1, Animal
 
 *Obsession*, 1 to 3 points, Init –5, Vim: Secrecy
 
@@ -3829,4 +3829,4 @@ Appearance: A large man, with golden-tinged skin and burning-bright hair, dresse
 
 Seferiel is an angel with special responsibility for Hermetic magi. Most of the time, he seeks to draw them closer to God, but sometimes he acts as the instrument of God's vengeance against those who are particularly wicked. His attitude depends slightly on whether magic is inherently sinful in your saga; his suggested courses of action depend on this more strongly. However, either way he likes Hermetic magi, in general, and finds them fascinating people. He often pretends to be a magus in order to get to know people better, and find out what they are really like.
 
-Seferiel sometimes takes an interest in a particular magus, one whom he sees has great potential, and is a suitable antagonist for the Plagued by Angel Story Flaw. His divinely-appointed mission is, however, to the Order as a whole, and he travels across Europe to bring God's message to as many magi as possible.
+Seferiel sometimes takes an interest in a particular magus, one whom he sees has great potential, and is a suitable antagonist for the Plagued by Supernatural Entity (angel) Story Flaw. His divinely-appointed mission is, however, to the Order as a whole, and he travels across Europe to bring God's message to as many magi as possible.

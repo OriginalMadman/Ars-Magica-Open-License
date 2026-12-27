@@ -556,7 +556,7 @@ Warping Score: 0 (0)
 
 Confidence Score: 1 (3)
 
-Virtues and Flaws: Priest; Inspirational, Lesser Immunity (lightning), Relic, Sense Holiness and Unholiness, Social Contacts (minor clergy), Student of the Divine, Well-Traveled; Compassionate (Major), Plagued by Angel; Clumsy, Vow of Celibacy
+Virtues and Flaws: Priest; Inspirational, Lesser Immunity (lightning), Relic, Sense Holiness and Unholiness, Social Contacts (minor clergy), Student of the Divine, Well-Traveled; Compassionate (Major), Plagued by Supernatural Entity (angel); Clumsy, Vow of Celibacy
 
 Personality Traits: Compassionate +3, Pious +3, Loyal +2
 
@@ -1082,7 +1082,7 @@ Warping Score: 0 (0)
 
 Confidence Score: 1 (3)
 
-Virtues and Flaws: The Gift; Hermetic Magus; Strong Faerie Blood (Undine); Deft Imaginem, Faerie Magic\*, Free Study, Puissant Imaginem, Student of Faerie; Chaotic Magic, Plagued by Faerie; Faerie Upbringing
+Virtues and Flaws: The Gift; Hermetic Magus; Strong Faerie Blood (Undine); Deft Imaginem, Faerie Magic\*, Free Study, Puissant Imaginem, Student of Faerie; Chaotic Magic, Plagued by Supernatural Entity (faerie); Faerie Upbringing
 
 Personality Traits: Mercurial +3, Honest –2, Reliable –3
 
@@ -1325,12 +1325,12 @@ Much more information about playing child characters is provided in *Apprentices
 > 6. **Later Life.** 15 experience points per year (until apprenticeship for magi), spread between any Abilities the character can learn, based on the Virtues and Flaws he has. Characters with the Wealthy Major Virtue get 20 experience points per year, those with the Poor Major Flaw get 10.
 > 7. **Hermetic Magi Only: Apprenticeship.** Divide 240 experience points between Hermetic Arts and any non-Supernatural Abilities (or Supernatural Abilities, if the magus has the relevant Virtue). Take 120 levels of spells, of no higher level than Technique + Form + Intelligence + Magic Theory +3. Apply any relevant Virtues and Flaws when calculating this total.
 > 8. **Hermetic Magi Only (Optional):** Years after apprenticeship. Divide 30 points per year between experience points in Arts, experience points in Abilities, and levels of spells.
-> 8. **Personality.** Pick a few words to describe your character, and assign a number between +3 and –3 to each.
+> 9. **Personality.** Pick a few words to describe your character, and assign a number between +3 and –3 to each.
 >     - *Grogs* should all have a score in Loyal.
 >     - *Warriors* should all have a score in Brave.
-> 9. **Reputation.** If the character has a Virtue or Flaw granting a Reputation, decide on the reputation.
-> 10. **Companions and Magi Only:** Confidence. Your character starts with a Confidence Score of 1 and 3 Confidence Points, unless he has a Virtue or Flaw modifying this.
-> 11. **Equipment.** Give your character equipment he could reasonably have acquired and retained.
+> 10. **Reputation.** If the character has a Virtue or Flaw granting a Reputation, decide on the reputation.
+> 11. **Companions and Magi Only:** Confidence. Your character starts with a Confidence Score of 1 and 3 Confidence Points, unless he has a Virtue or Flaw modifying this.
+> 12. **Equipment.** Give your character equipment he could reasonably have acquired and retained.
 
 Once you have a concept, decide whether the character is a magus, companion, or grog. It is obvious if the character is a magus; he has The Gift and has been trained in Hermetic magic. Before creating a magus character, you should have an understanding of the magic rules. Without at least a basic grasp of the way that magic works, you may make choices that will weaken your initiate magus and curtail his potential for future development. It's probably best to use one of the templates for your first magus.
 
@@ -1745,7 +1745,7 @@ The following types of Mythic Companions cover all the supernatural realms. You 
 
 ### Devil Child
 
-Devil Children are the creations of particularly powerful demons, who create them for a specific task. They are tragic figures; potent with Hellish powers but doomed to live a short life being manipulated by their demonic parent. However, their souls do not belong to Hell despite their ancestry, and they have the free will to choose for good or evil. Created as weapons in the conflict between Heaven and Hell for the souls of mankind, Devil Children can be a powerful tool of evil, and a firm hand is kept on them by their demonic creator. However, they also have the potential to be a great tool of good if they seek redemption, and should they come to the attention of Heaven's forces, they may well be targeted for either salvation or destruction. This often results in the Plagued by an Angel or Supernatural Nuisance Story Flaws.
+Devil Children are the creations of particularly powerful demons, who create them for a specific task. They are tragic figures; potent with Hellish powers but doomed to live a short life being manipulated by their demonic parent. However, their souls do not belong to Hell despite their ancestry, and they have the free will to choose for good or evil. Created as weapons in the conflict between Heaven and Hell for the souls of mankind, Devil Children can be a powerful tool of evil, and a firm hand is kept on them by their demonic creator. However, they also have the potential to be a great tool of good if they seek redemption, and should they come to the attention of Heaven's forces, they may well be targeted for either salvation or destruction. This often results in the Plagued by Supernatural Entity (angel) or Supernatural Nuisance Story Flaws.
 
 *Note:* Devil Children are very powerful and are recommended for high-powered sagas or sagas with elder magi.
 

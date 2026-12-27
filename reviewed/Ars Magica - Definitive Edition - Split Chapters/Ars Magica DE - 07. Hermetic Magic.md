@@ -320,7 +320,7 @@ Hermetic magic cannot restore one's physical energy (Fatigue levels), nor can it
 
 #### The Limit of Experience
 
-Hermetic magic cannot create skills or knowledge in a person by manipulating their mind, nor can it transfer such things (Abilities, in game terms) from one person to another. This is widely believed to be a flaw in Hermetic theory, although a few magi have suggested that it is a flaw in their understanding of Abilities. Hermetic magic can create much simpler things of the same general type as Abilities, which would support the latter interpretation. (This is discussed in more detail in *Houses of Hermes: Societates*, [pages 68–69](<Ars Magica DE - 04. Virtues and Flaws.md#page-68>).)
+Hermetic magic cannot create skills or knowledge in a person by manipulating their mind, nor can it transfer such things (Abilities, in game terms) from one person to another. This is widely believed to be a flaw in Hermetic theory, although a few magi have suggested that it is a flaw in their understanding of Abilities. Hermetic magic can create much simpler things of the same general type as Abilities, which would support the latter interpretation. (This is discussed in more detail in *Houses of Hermes: Societates*, [pages 68–69](<../Ars Magica 5e - Houses of Hermes - Societates.md#page-68>).)
 
 #### The Limit of the Infernal
 
@@ -428,7 +428,7 @@ See the table to determine whether the spell succeeds or not, and how many Fatig
 | –1 to –5                    | Yes         | Two                 |
 | –6 to –10                   | Yes         | Three               |
 | –11 to –15                  | No          | Four                |
-| –16 or more                 | No          | Five                |
+| –16 or lower                | No          | Five                |
 
 <!-- p. 214 --><a id="page-214"></a>
 
@@ -1074,7 +1074,7 @@ In addition, the storyguide should pick one of the following effects:
 
 **Lost Knowledge:** Lose two experience points for every Warping Point gained in an Art, Magic Theory, or Enigmatic Wisdom. This cannot reduce the score below zero.
 
-**New Hermetic or Supernatural Flaw:** Minor (if between 7 and 10 Warping Points, inclusive) or major (if 10 Warping Points or above). The maga can only gain a Flaw if she gains at least seven Warping Points.
+**New Hermetic or Supernatural Flaw:** Minor (if between 7 and 10 Warping Points, inclusive) or major (if more than ten Warping Points). The maga can only gain a Flaw if she gains at least seven Warping Points.
 
 **Lost Spells:** The maga loses the knowledge of spells, chosen by the storyguide, with magnitudes totaling the number of Warping Points gained.
 
@@ -1193,7 +1193,7 @@ Subtract the defender's Resistance Total from the Weakening Total. For every fiv
 >
 > The next round remains evenly balanced, neither magus managing to weaken the other. In the following round, Carolus rolls a 9, for an Attack Total of 15, while Moratamis only manages a 4, for a Defense Total of 12. This gives Carolus a Weakening Total of 6, which Moratamis is just able to resist. Still, she feels it and a few stones boil up to her chest for a moment. She rolls a 7 for her attack, for an Attack Total of 6. Carolus rolls a 6, for a Defense Total of 11, and easily blocks the thrust.
 > 
-> In the next round, Carolus rolls a 10, for a total of 16, while Moratamis rolls a 0, but doesn't botch, for a Defense Total of 8. This gives Carolus a final advantage of 2 points, enough to clip a further Fatigue level from Moratamis. Now that she has a penalty of –5 to Attack and Defense, she decides that she cannot win, and concedes the contest so that Carolus cannot cast a spell on her. Carolus goes off feeling that he wriggled out of that one quite nicely, and Moratamis turns her attention to other matters.
+> In the next round, Carolus rolls a 10, for a total of 16, while Moratamis rolls a 0, but doesn't botch, for a Defense Total of 8. This gives Carolus a final advantage of 5 points, enough to clip a further Fatigue level from Moratamis. Now that she has a penalty of –5 to Attack and Defense, she decides that she cannot win, and concedes the contest so that Carolus cannot cast a spell on her. Carolus goes off feeling that he wriggled out of that one quite nicely, and Moratamis turns her attention to other matters.
 
 <!-- p. 233 --><a id="page-233"></a>
 
@@ -1401,7 +1401,7 @@ Three other durations have conditions that must be built into the spell when it 
 
 *If (Condition) (Duration):* This effect triggers if the target fulfills a specific condition. It has an additional Duration which determines how long the triggered spell lasts after it takes effect. To determine the level, you should add four magnitudes to the level calculated based on the Duration that the spell has when it takes effect, and it must be cast as a ritual spell. The spell expires without triggering if the caster passes into Twilight, even temporarily, if the caster dies, or if a year passes.
 
-In addition, this Mystery allows the Merinita's spells to have **recurring** effects—she designs the spell so that from then on it always triggers in response to an environmental or physical condition, increasing its level as described on the chart in the insert. The recurring spell must be cast as a ritual, and effects that require a ritual because of their unusual effects or non-Hermetic origins (not because of their level or spell parameters) cannot recur. For example, a ritual with Year duration can be made to recur, but a lasting effect like Chirurgeon's Healing Touch (CrCo20) or a unique effect like Breath of the Open Sky (ReAu40) cannot.
+In addition, this Mystery allows the Merinita's spells to have **recurring** effects—she designs the spell so that from then on it always triggers in response to an environmental or physical condition, increasing its level as described on the chart in the insert. The recurring spell must be cast as a ritual, and effects that require a ritual because of their unusual effects or non-Hermetic origins (not because of their level or spell parameters) cannot recur. For example, a ritual with Year duration can be made to recur, but a lasting effect like Chirurgeon's Healing Touch (CrCo20) or a unique effect like Breath of the Open Sky (CrAu40) cannot.
 
 Recurring spells may be given triggers, using the special (Condition) durations above. The cost for making them recur is based on how often they can be activated; if a daily-recurring effect is activated twice in one day, the second trigger will have no effect. Also, spells cannot stack; when a spell recurs, it cancels before starting again. This is not a noticeable interruption; as with an enchanted device, the transition usually appears constant.
 
@@ -1547,7 +1547,7 @@ In the thirteenth century, Gifted Nemthengacha have been systematically accepted
 
 #### Powers
 
-Like every Ex Miscellanea character, a magus of the Nemthengacha tradition receives a free Major non-Hermetic Virtue, a compulsory Major Flaw, and a free Minor Hermetic Virtue. The Major Non-Hermetic Virtue is Embitterment, a new Major Supernatural Ability. Embitterment is similar to Entrancement ([page 164](<Ars Magica DE - 05. Abilities.md#embitterment>)), but the effects are more specific and potent. Due to this focus, Nemthengacha find it difficult to control other emotions in a target's mind, which spills over into other aspects of Hermetic magic. Each has the Major Hermetic Flaw: Deficient Technique Rego. Since Embitterment depends solely on the Nemthenga's voice, his magic is less dependent on gestures than other Hermetic magi. He receives the Minor Hermetic Virtue: Subtle Magic, at no cost.
+Like every Ex Miscellanea character, a magus of the Nemthengacha tradition receives a free Major non-Hermetic Virtue, a compulsory Major Flaw, and a free Minor Hermetic Virtue. The Major Non-Hermetic Virtue is Embitterment, a new Major Supernatural Ability. Embitterment is similar to Entrancement ([page 164](<Ars Magica DE - 05. Abilities.md#entrancement>)), but the effects are more specific and potent. Due to this focus, Nemthengacha find it difficult to control other emotions in a target's mind, which spills over into other aspects of Hermetic magic. Each has the Major Hermetic Flaw: Deficient Technique Rego. Since Embitterment depends solely on the Nemthenga's voice, his magic is less dependent on gestures than other Hermetic magi. He receives the Minor Hermetic Virtue: Subtle Magic, at no cost.
 
 **Major Non-Hermetic Virtue:** Embitterment
 

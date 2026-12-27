@@ -103,6 +103,13 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 141 | such gates | such as gates |
 | 144 | her guts (after a full stop) | Her guts |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 56 | Bóinn: Wound Penalties –3 (8–13), –5 (14–21), Incapacitated (21–28) | –3 (8–14), –5 (15–21), Incapacitated (22–28) | this edition |
+| 66 | Indrechtach: the –5 Wound Penalty range is (1–15) | (11–15) | this edition |
+
 ### Definitive Edition Differences
 
 These are noted only; the text is left as printed.
@@ -118,10 +125,16 @@ These are noted only; the text is left as printed.
 - Stat boxes are set in the Definitive Edition layout and placed after the entity they describe.
 - Paragraphs split by page breaks, columns and inserts have been joined.
 - Punctuation and spacing slips corrected: “practice;:” (p. 24) to “practice:”; “of what..”” (p. 30) to “of what.””; “Imaginem, constant..” (p. 57) to “constant.”; the missing final period after “bent willow trees” (p. 53); “jest.”“But” (p. 84) spaced; “exercised:;accepting” (p. 113) to “exercised; accepting”; “Ríastradh .” (p. 120) and “Caílte ,” (p. 129) closed up; the missing final periods of Improved Initiative and Improved Attack (p. 120); “Init – 7” (p. 130), “Brave + 2” (p. 135), “Init + 13” and “Init + 9” (p. 137) and “Init + 7” (p. 138) closed up.
-- **Indrechtach (p. 66):** the stray period after “+16” at the end of the *Then I was the craftsman…* spell line is dropped, and “Punch;” is set as “Punch:” like the other combat lines. Left as printed: “Int +2 Per +1 (1)” (missing comma and an odd “(1)”), “Warping 3” (no colon), the wound range “(1–15)” (for 11–15), and the unbalanced closing quote in the spell name *It will be health to your flesh, and strength to your bones’*.
+- **Indrechtach (p. 66):** the stray period after “+16” at the end of the *Then I was the craftsman…* spell line is dropped, and “Punch;” is set as “Punch:” like the other combat lines. Left as printed: “Int +2 Per +1 (1)” (missing comma and an odd “(1)”), “Warping 3” (no colon), and the unbalanced closing quote in the spell name *It will be health to your flesh, and strength to your bones’*.
 - **Umor (p. 45):** “Season: Autumn (Apparent Age: 50)” is left as printed.
 - **The Fíorláir (p. 122):** its stat lines without final periods (Vis and the Power cost lines) are left as printed, as in the other stat boxes.
 - Left as printed: “Máel-tuili” and “Máeltuili” (p. 12), “Killarny” (pp. 73, 87), “de rigeur” (p. 115), “descendents”, and “Ríastradh only ends once the character falls loses consciousness” (p. 121).
+
+### Noted, Not Changed
+
+These are printed as listed: slips whose correction is not certain.
+
+- **p. 66:** Indrechtach: *The Severed Limb Made Whole* (MuCo 20). CrCo 25 in the core rules.
 
 <!-- p. 1 --><a id="page-1"></a>
 
@@ -2106,7 +2119,7 @@ Combat:
 
 Soak: 6
 
-Wound Penalties: –1 (1–7), –3 (8–13), –5 (14–21), Incapacitated (21–28), Dead (29+)
+Wound Penalties: –1 (1–7), –3 (8–14), –5 (15–21), Incapacitated (22–28), Dead (29+)
 
 Pretenses: Animal Ken 6 (cattle), Area Lore: Ireland 7 (Leinster), Awareness 1 (in water), Charm 3 (men apart from her husband), Guile 3 (about infidelity), Swim 10 (in rivers).
 
@@ -2509,7 +2522,7 @@ Soak: 1
 
 Fatigue Levels: OK, OK, –1, –3, –5, Unconscious
 
-Wound Penalties: (1–5) –1, (6–10) –3, (1–15) –5, (16–20) Incapacitated, (21+) Dead.
+Wound Penalties: (1–5) –1, (6–10) –3, (11–15) –5, (16–20) Incapacitated, (21+) Dead.
 
 Abilities: Area Lore: Ireland 2 (Leinster), Artes Liberales 2 (poetry), Charm 2 (bishops), Chirurgy 2 (tooth pulling), Civil and Canon Law 2 (Papal Bulls), Concentration 4 (prayer), Dominion Lore 3 (Irish saints), English 2 (Leinster), Finesse 1 (Herbam), Folk Ken 2 (manaim), Guile 2 (spotting lies), Holy Magic 5 (Intervention), Infernal Lore 2 (demonic temptations), Intervention 4 (Transcendence), Irish 5 (prayers), Latin 5 (ecclesiastical), Medicine 1 (fevers), Organization Lore: Church 3 (Céli Dé), Organization Lore: Order of Hermes 2 (Holy Magi), Parma Magica 1 (Vim), Purity 5 (9) (Intervention), Teach 5 (apprentices), Theology 3 (Holy Magic), Transcendence 2 (4) (Purity).
 

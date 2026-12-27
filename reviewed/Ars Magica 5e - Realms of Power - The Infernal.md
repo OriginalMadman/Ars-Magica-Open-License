@@ -86,12 +86,25 @@ Carried over from the previous community version and checked against the PDF.
 | 133 | made of up | made up of |
 | 140 | Abilties | Abilities |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 17, 54, 56, 57, 61, 88, 100 | "Plagued by a Demon", "Plagued by Demons" (p. 88) and "Plagued by an Angel" (p. 100) used as names of a Flaw; p. 88 also has "Susceptible to the Infernal" | Plagued by Supernatural Entity; Susceptibility to Infernal Power | this edition |
+| 75 | Thaphaboath: Wound Penalties Incapacitated (21–28) | Incapacitated (22–28) | this edition |
+
 ### Definitive Edition Differences
 
 These are noted only; the text is left as printed.
 
 - **Gender Shift (p. 85):** printed as Minor, Supernatural, Tainted; the Definitive Edition drops the Tainted qualifier.
 - **Tragic Life (p. 90):** printed as Major, Story; the Definitive Edition marks it Major, Story, Tainted.
+
+### Noted, Not Changed
+
+These are printed as listed: slips whose correction is not certain.
+
+- **p. 56:** Valefar is Size +3, but his Wound Penalties (–1 (1–7) … Incapacitated (22–28)) are those of Size +2.
 
 <!-- p. 1 --><a id="page-1"></a>
 
@@ -602,7 +615,7 @@ Warping is the response of any being to interaction with a supernatural realm. I
 
 **Warping Score of 5:** At this level of Warping, the character acquires a Minor Supernatural Virtue granted by the Infernal powers to their most devoted servants. This is typically one from the following list: Enticer of Multitudes, Infernal Protection, Gender Shift, Aptitude for (Sin), and Infernal Blessings (Minor).
 
-**Warping Score of 6+:** At this level of sin, Hell is keen on acquiring this evil soul for itself. Age Quickly is a common penalty, as is Enfeebled. Occasionally, a demon is sent to the character to ensure that he does not repent, resulting in Plagued by a Demon.
+**Warping Score of 6+:** At this level of sin, Hell is keen on acquiring this evil soul for itself. Age Quickly is a common penalty, as is Enfeebled. Occasionally, a demon is sent to the character to ensure that he does not repent, resulting in Plagued by Supernatural Entity (demon).
 
 <!-- p. 18 --><a id="page-18"></a>
 
@@ -2093,7 +2106,7 @@ Vis: 2 pawns of Vim, in wings
 
 Appearance: Clothed in a white robe and shining with white fire, Guazzo’s white-feathered wings are usually wrapped around his comely frame. He carries a sword of fire.
 
-Guazzo is an angel of punishment who targets an individual for his particular attention (that is, an unfortunate with the Plagued by a Demon Flaw). However, his victim is unaware of the Infernal status of his “guardian angel,” and has instead been told that he is destined for great things, so God has sent an angel to watch over him. Guazzo encourages his charge to do things that work towards his destiny (but which actually work towards a more dubious goal), while punishing him at every opportunity for any character flaws he might display. Guazzo is only appropriate for a character whose player is comfortable with the difference between player and character knowledge.
+Guazzo is an angel of punishment who targets an individual for his particular attention (that is, an unfortunate with the Plagued by Supernatural Entity (demon) Flaw). However, his victim is unaware of the Infernal status of his “guardian angel,” and has instead been told that he is destined for great things, so God has sent an angel to watch over him. Guazzo encourages his charge to do things that work towards his destiny (but which actually work towards a more dubious goal), while punishing him at every opportunity for any character flaws he might display. Guazzo is only appropriate for a character whose player is comfortable with the difference between player and character knowledge.
 
 > ### Famuli
 >
@@ -2376,7 +2389,7 @@ Vis: 2 pawns of Vim, in each of his two tongues
 
 Appearance: His true appearance is as a pointy-nosed man with a face on both sides of his head. One face flatters his victim, the other criticizes others. He wears the same clothes as his victim, but does not look quite as good in them. When clothed in his Apparition Power, only one of his faces can be seen at a time, but his neck spins to interchange between the two.
 
-Nitibus attaches himself to those who have a natural inclination towards criticism. He then encourages this vice at every opportunity, whispering into the ear of his victim to indicate any opportunities that he might have otherwise missed to put others down and belittle their efforts. Nitibus panders to the vanity of his chosen victim (who suffers from the Story Flaw Plagued by a Demon), always pointing out how much better he is than his peers.
+Nitibus attaches himself to those who have a natural inclination towards criticism. He then encourages this vice at every opportunity, whispering into the ear of his victim to indicate any opportunities that he might have otherwise missed to put others down and belittle their efforts. Nitibus panders to the vanity of his chosen victim (who suffers from the Story Flaw Plagued by Supernatural Entity (demon)), always pointing out how much better he is than his peers.
 
 #### Valefar, the Thief’s Demon
 
@@ -2440,7 +2453,7 @@ Diabolists have many uses for Valefar. His Powers assist conspiracy, and he is o
 >
 > Order: Tempters
 >
-> The shedim (singular shedeh) are the true tempters of mankind; one of them is assigned to every human being in direct opposition to that person’s guardian angel. However, most people are not aware of their shedeh; those who have the Major Story Flaw Plagued by a Demon may have shedim that they are consciously aware of, that they can see, and that actively try to cause them to stray from the path of good.
+> The shedim (singular shedeh) are the true tempters of mankind; one of them is assigned to every human being in direct opposition to that person’s guardian angel. However, most people are not aware of their shedeh; those who have the Major Story Flaw Plagued by Supernatural Entity (demon) may have shedim that they are consciously aware of, that they can see, and that actively try to cause them to stray from the path of good.
 >
 > The shedeh feeds from the *yezer ha-ra* (evil inclination), which is part of every person, and it is very difficult to shake off the influence of a shedeh, as it seems like an old friend. It may whisper to its target using its Envisioning Power, and such comments appear to come from the victim’s own head (and should be provided as advice from the storyguide with nary a mention of a demon).
 >
@@ -2772,7 +2785,7 @@ Vis: 3 pawns of Mentem, in hair
 
 Appearance: Bordelon appears as a stern-faced old woman, with hair tied back in such a tight bun that it distorts her face. Her small horns are hidden within this hair. Her skin is mottled with liver-spots, and she wears an austere gown which covers her cloven hooves and forked tail. She affects the demeanor of a stern governess. She carries a switch of willow bound with leather, which she wields with expert ability to inflict the most pain.
 
-Bordelon believes that meekness is a virtue, and that those who strive to better themselves are victims of pride. Her goal is to crush all ambition and prevent those whom she watches from committing the very sin of Satan himself. Bordelon chooses a child early on in his life and becomes his personal tormentor (granting the Story Flaw Plagued by a Demon). The child soon learns that the demon’s periodic appearances are more frequent whenever he tries to distinguish himself from his peers, so her victims tend to become withdrawn, unambitious, and meek. Whenever her victim acts in a way that would grant a Confidence Point due to increased self-worth, he can expect a visit from Bordelon to punish the presumption.
+Bordelon believes that meekness is a virtue, and that those who strive to better themselves are victims of pride. Her goal is to crush all ambition and prevent those whom she watches from committing the very sin of Satan himself. Bordelon chooses a child early on in his life and becomes his personal tormentor (granting the Story Flaw Plagued by Supernatural Entity (demon)). The child soon learns that the demon’s periodic appearances are more frequent whenever he tries to distinguish himself from his peers, so her victims tend to become withdrawn, unambitious, and meek. Whenever her victim acts in a way that would grant a Confidence Point due to increased self-worth, he can expect a visit from Bordelon to punish the presumption.
 
 > ### Enervators
 >
@@ -4066,7 +4079,7 @@ Soak: +10
 
 Fatigue Levels: OK, 0, 0, –1, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–7), –3 (8–14), –5 (15–21), Incapacitated (21–28)
+Wound Penalties: –1 (1–7), –3 (8–14), –5 (15–21), Incapacitated (22–28)
 
 Abilities: Athletics 3 (sprinting), Awareness 3 (prey), Brawl 5 (teeth), Great Weapon 5+2 (cudgel), Hunt 4 (men), Survival 5 (foraging), Swim 3 (against the current)
 
@@ -4750,7 +4763,7 @@ The character seeks to undermine religion whenever possible, and generally tries
 *Major, Story*<br>
 The Infernal realm has taken an interest in the character, but he does not know how or why. Perhaps one of his Powers is actually Infernal, or demons are plotting against him, or he is convinced that he is being stalked by something evil. He cannot discuss this openly for fear that he will be accused of infernalism, but must be always on his guard against the dark forces that he knows will come for him one day.
 
-The storyguide will use this Flaw to subtly work the Infernal realm into your character, leaving you unaware of the specifics. You might have one of the other Flaws in this chapter, or a combination of several Minor Flaws, or even a Flaw that changes periodically. The character could simply be Plagued by Demons or Susceptible to the Infernal. Through the course of the story you may eventually discover what his Flaw is, but until then you are only haunted with the knowledge that something about him is not right.
+The storyguide will use this Flaw to subtly work the Infernal realm into your character, leaving you unaware of the specifics. You might have one of the other Flaws in this chapter, or a combination of several Minor Flaws, or even a Flaw that changes periodically. The character could simply have Plagued by Supernatural Entity (demon) or Susceptibility to Infernal Power. Through the course of the story you may eventually discover what his Flaw is, but until then you are only haunted with the knowledge that something about him is not right.
 
 #### False Power
 
@@ -5269,7 +5282,7 @@ Demon-blooded humans make excellent storyguide characters, enemies with whom to 
 
 ### Mythic Companion: Devil Child
 
-Devil Children are the creations of particularly powerful demons, who create them for a specific task. They are tragic figures; potent with Hellish capabilities but doomed to live a short life being manipulated by their demonic parent. However, their souls do not belong to Hell despite their ancestry, and they have the free will to choose for good or evil. Created as weapons in the conflict between Heaven and Hell for the souls of mankind, Devil Children can be powerful tools of evil, and their demonic creators keep firms hands on them. However, Devil Children also have the potential to be great tools of good if they seek redemption, and should they come to the attention of Heaven’s forces, they may well be targeted for either salvation or destruction. This often results in the Plagued by an Angel or Supernatural Nuisance Story Flaws.
+Devil Children are the creations of particularly powerful demons, who create them for a specific task. They are tragic figures; potent with Hellish capabilities but doomed to live a short life being manipulated by their demonic parent. However, their souls do not belong to Hell despite their ancestry, and they have the free will to choose for good or evil. Created as weapons in the conflict between Heaven and Hell for the souls of mankind, Devil Children can be powerful tools of evil, and their demonic creators keep firms hands on them. However, Devil Children also have the potential to be great tools of good if they seek redemption, and should they come to the attention of Heaven’s forces, they may well be targeted for either salvation or destruction. This often results in the Plagued by Supernatural Entity (angel) or Supernatural Nuisance Story Flaws.
 
 Devil Children are very powerful and are recommended for high-powered sagas or sagas with elder magi. The Devil Child Virtue is taken in place of The Gift, so these characters cannot be magi, but, like other Mythic Companion characters, they take the place of a player’s magus in the saga. The Devil Child Virtue is a Free Virtue (like The Gift) which, like the Mythic Companion Virtues found in other **Ars Magica** sources, grants the player two points to spend on Virtues for every point that she spends on Flaws. It also grants a free Minor Virtue, allowing a maximum of 21 points of Virtues for 10 points of Flaws. However, the Devil Child Mythic Companion has a few compulsory choices for Virtues and Flaws.
 

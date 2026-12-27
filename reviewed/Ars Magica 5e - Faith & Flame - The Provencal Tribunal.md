@@ -75,6 +75,12 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 132 | grandaughter | granddaughter |
 | 142 | Depravation | Deprivation |
 
+### Noted, Not Changed
+
+These are printed as listed: slips whose correction is not certain.
+
+- **p. 71:** The Guide: *Coerce the Spirits of the Night* (ReMe 25). ReMe 20 in the core rules.
+
 <!-- p. 1 --><a id="page-1"></a>
 
 ## Credits

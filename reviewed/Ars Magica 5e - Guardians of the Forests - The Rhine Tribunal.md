@@ -113,13 +113,18 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 138 | with a effective score | with an effective score |
 | 141 | due to Durenmar’s influence (no full stop) | due to Durenmar’s influence. |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 106 | Virtue called "Deft Art (Herbam)" | Deft Form | this edition |
+
 ### Definitive Edition Differences
 
 These are noted only; the text is left as printed.
 
 - **Journeyman** (p. 20): a Free Social Status Virtue here; a Minor Social Status Virtue in the Definitive Edition.
 - **Magical Animal Companion** (pp. 106, 129): called **Magical (Being) Companion** (Minor Story Flaw) in the Definitive Edition.
-- **Deft Art (Herbam)** (p. 106): the Virtue is **Deft Form** in the Definitive Edition (and in ArM5).
 - **Self Confident** (p. 73) and **Short Lived Magic** (p. 106): hyphenated in the Definitive Edition (**Self-Confident**, **Short-Lived Magic**).
 - **Theology** (pp. 59, 96, 124) and **Theology: Jewish** (p. 133): the Definitive Edition splits the Ability into **Theology: Christian**, **Theology: Islam** and **Theology: Judaism**.
 
@@ -4143,7 +4148,7 @@ Warping Score: 0 (0)
 
 Confidence Score: 1 (3)
 
-Virtues and Flaws: The Gift; Journeyman; Flawless Magic; Deft Art (Herbam), Elder Gild Trained, Knight, Skilled Parens, Special Circumstances (When riding); Creative Block; Deleterious Circumstances (in city), Magical Animal Companion, Reckless, Short Lived Magic, Vow (Chivalry)
+Virtues and Flaws: The Gift; Journeyman; Flawless Magic; Deft Form (Herbam), Elder Gild Trained, Knight, Skilled Parens, Special Circumstances (When riding); Creative Block; Deleterious Circumstances (in city), Magical Animal Companion, Reckless, Short Lived Magic, Vow (Chivalry)
 
 Personality Traits: Brave +3, Honorable +3, Deep Thinker –2
 

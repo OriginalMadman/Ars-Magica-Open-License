@@ -52,6 +52,13 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 103 | tainted,. | tainted. |
 | 110 | AreaLore | Area Lore |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 96 | Abaissier: Wound Penalties –5 (15–22), Incapacitated (23–30), Dead (31+) | –5 (15–21), Incapacitated (22–28), Dead (29+) | this edition |
+| 101 | Malicia: Wound Penalties –5 (11–15), Incapacitated (15–20) | Incapacitated (16–20) | this edition |
+
 <!-- p. 1 --><a id="page-1"></a>
 
 <!-- p. 2 --><a id="page-2"></a>
@@ -3758,7 +3765,7 @@ Soak: +5
 
 Fatigue Levels: OK, 0, –1, –1, –3, –3, –5, Unconscious.
 
-Wound Penalties: +1\* (1–7), –3 (8–14), –5 (15–22), Incapacitated (23–30), Dead (31+).
+Wound Penalties: +1\* (1–7), –3 (8–14), –5 (15–21), Incapacitated (22–28), Dead (29+).
 
 \* Light wounds make Abaissier more dangerous, not less. He may deliberately harm himself each round, to gain these bonuses. This bonus cannot go higher than +5.
 
@@ -4076,7 +4083,7 @@ Soak: +1 or +3 when berserk
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (15–20), Dead (21+)
+Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
 
 Abilities: Awareness 4 (the weak), Brawl 5 (bite), Guile 6 (the weak)
 

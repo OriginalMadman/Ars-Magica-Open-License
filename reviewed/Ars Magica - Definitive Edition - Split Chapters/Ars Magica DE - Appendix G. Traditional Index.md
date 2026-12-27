@@ -117,7 +117,7 @@
 | &nbsp;&nbsp;Natural Weapons Table | [440](<Ars Magica DE - 13. Bestiary.md#natural-weapons-table>) |
 | &nbsp;&nbsp;Physical Characteristics | [437](<Ars Magica DE - 13. Bestiary.md#2-characteristics>) |
 | &nbsp;&nbsp;*see also [Animals](<Ars Magica DE - 13. Bestiary.md#mundane-beasts>)* |  |
-| Beasts of Virtue | [413](<Ars Magica DE - 02. The Order of Hermes.md#magical-creatures>) |
+| Beasts of Virtue | [413](<Ars Magica DE - 12. Realms.md#magical-creatures>) |
 | Bee King (Virtue) | [72](<Ars Magica DE - 04. Virtues and Flaws.md#bee-king>) |
 | Beholden (Hook) | [182](<Ars Magica DE - 06. Covenants.md#major-hooks>) |
 | Beloved Rival (Flaw) | [120](<Ars Magica DE - 04. Virtues and Flaws.md#beloved-rival>) |
@@ -747,7 +747,7 @@
 | &nbsp;&nbsp;Free Will | [478](<Ars Magica DE - 13. Bestiary.md#demons-and-free-will>) |
 | &nbsp;&nbsp;Horrifying Appearance | [487](<Ars Magica DE - 13. Bestiary.md#horrifying-appearance>) |
 | &nbsp;&nbsp;and Magic | [477](<Ars Magica DE - 13. Bestiary.md#demons-and-magic>) |
-| &nbsp;&nbsp;Powers | [475](<Ars Magica DE - 04. Virtues and Flaws.md#demonic-powers>) |
+| &nbsp;&nbsp;Powers | [475](<Ars Magica DE - 13. Bestiary.md#demonic-powers>) |
 | &nbsp;&nbsp;Religious Limitations | [478](<Ars Magica DE - 13. Bestiary.md#religious-limitations-on-demons>) |
 | &nbsp;&nbsp;Weaknesses | [477](<Ars Magica DE - 13. Bestiary.md#demonic-weaknesses>) |
 

@@ -342,6 +342,35 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 218 | futher | further |
 | 218 | made reclassified | reclassified |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 23, 27, 36, 198 | "Plagued by Angel" (pp. 23, 198), "Plagued by Faerie" (p. 27) and "Plagued by Demon" (p. 36) used as names of a Flaw | Plagued by Supernatural Entity, with the being in parentheses | this edition |
+| 26 | Jerbiton template: *Illusion of Cool Flames* (InIm 10) | PeIm 10 (p. 146 and the Spells Index) | this edition |
+| 33 | The Darius example spends "30 exp to raise Creo to 10" | From Creo 5 it costs 40; the rest of the example adds up with 40 | this edition |
+| 81 | Ritual casting table: –16 or more | –16 or lower | this edition |
+| 89 | New Mystical Flaw: major (if 10 Warping Points or above) | More than 10; 7 to 10 is Minor | this edition |
+| 91 | Certamen example: a final advantage of 2 points | 5 points (Carolus’s Intelligence 2 + Penetration 1 + Attack Advantage 8 = 11, – Resistance 6) | this edition |
+| 109 | Laboratory experimentation: an explosion (3) | An explosion (4), as in the table | this edition |
+| 114 | A sense of smell "can be avoided by staying upwind of the sensor" | Downwind | this edition |
+| 117 | *The Falcon’s Hood* (PeAn 20) | PeAn 25, as in the spell description | this edition |
+| 118 | *Transformation of the Ravenous Beast to the Torpid Toad* (MuAn 30) | MuAn 25, as in the spell description (p. 119) | this edition |
+| 160 | *Masking the Odor of Magic*: "twice the level of this spell – 5" | Twice (the level of this spell – 5), as the example (20 for a level 15 version) needs | this edition |
+
+### Index Corrections
+
+The Spells Index has been corrected to match the spell descriptions.
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 228 | Blunt the Viper’s Fangs (PeAn 15) | Blunt the Viper’s Fangs (PeAn 20), as on p. 119 | this edition |
+| 228 | Chamber of (Invisibility (PeIm 25) | Chamber of Invisibility (PeIm 25), as on p. 146 | this edition |
+| 228 | Cloudless Sky, The (Returned (PeAu 30) | Cloudless Sky Returned, The (PeAu 45), as on p. 128 | this edition |
+| 228 | Curse of the Haunted Forest (MuHe 55) | Curse of the Haunted Forest (MuHe 60), as on p. 137 | this edition |
+| 228 | Curse of the Ravenous Swarm (CrAn 45) | Curse of the Ravenous Swarm (CrAn 50), as on p. 117 | this edition |
+| 229 | Poisoning the Will (PeMe 60) | Poisoning the Will (PeMe 65), as on p. 151 | this edition |
+
 <!-- p. 1 --><a id="page-1"></a>
 
 <!-- p. 2 --><a id="page-2"></a>
@@ -1622,7 +1651,7 @@ Warping Score: 0 (0)
 
 Confidence Score: 1 (3)
 
-Virtues and Flaws: Priest; Inspirational, Lesser Immunity (lightning), Relic, Sense Holiness and Unholiness, Social Contacts (minor clergy), Student of the Divine, Well-Traveled; Compassionate (Major), Plagued by Angel; Clumsy, Vow of Celibacy
+Virtues and Flaws: Priest; Inspirational, Lesser Immunity (lightning), Relic, Sense Holiness and Unholiness, Social Contacts (minor clergy), Student of the Divine, Well-Traveled; Compassionate (Major), Plagued by Supernatural Entity (angel); Clumsy, Vow of Celibacy
 
 Personality Traits: Pious +3, Loyal +2, Helpful +1
 
@@ -2078,7 +2107,7 @@ Spells Known:
 - Aura of Ennobled Presence (MuIm 10/+16)
 - Notes of a Delightful Sound (MuIm 10/+16)
 - Disguise of the Transformed Image (MuIm 15/+16)
-- Illusion of Cool Flames (InIm 10/+6)
+- Illusion of Cool Flames (PeIm 10/+6)
 - Illusion of the Shifted Image (ReIm 10/+16)
 - Wizard’s Sidestep (ReIm 10/+16)
 
@@ -2148,7 +2177,7 @@ Warping Score: 0 (0)
 
 Confidence Score: 1 (3)
 
-Virtues and Flaws: The Gift; Hermetic Magus; Strong Faerie Blood (Undine); Deft Imaginem, Faerie Magic*, Free Study, Puissant Imaginem, Student of Faerie; Chaotic Magic, Plagued by Faerie; Faerie Upbringing
+Virtues and Flaws: The Gift; Hermetic Magus; Strong Faerie Blood (Undine); Deft Imaginem, Faerie Magic*, Free Study, Puissant Imaginem, Student of Faerie; Chaotic Magic, Plagued by Supernatural Entity (faerie); Faerie Upbringing
 
 Personality Traits: Mercurial +3, Honest –2, Reliable –3
 
@@ -2601,7 +2630,7 @@ Remember that you should also make aging rolls for the character each year from 
 
 ## Example: Darius of Flambeau
 
-*Darius will be out of apprenticeship when the saga starts, so Niall takes him further. For the eight years from 26 to 33, inclusive, he just lumps all the experience points together. This gives him 240 experience points to spend in various ways. First, he spends 25 exp raising Parma Magica to 3, as a magus-hunter needs decent Magic Resistance. Then he spends 5 exp on Great Weapon 1, and gives Darius a spear. Next, he spends 88 exp to raise Corpus to 13, which is a bit high for his age, but will balance out before he’s finished. He reasons that Darius wants to devise his own Longevity Ritual, and have a decent Penetration with PeCo spells. Next, he goes for a bit more versatility, spending 30 exp to raise Creo to 10, 60 exp to raise all of Aquam, Ignem, Imaginem, Mentem, Terram, Vim to 4, and 1 exp each on Rego and Intellego, for scores of 1 in each. That leaves him 20 exp, which he spends on a level 20 version of Rusted Decay of Ten-Score Years (PeTe 10, Target increased to Group = +2 Magnitudes). Again, he needs to pick a mastery ability for the spell.*
+*Darius will be out of apprenticeship when the saga starts, so Niall takes him further. For the eight years from 26 to 33, inclusive, he just lumps all the experience points together. This gives him 240 experience points to spend in various ways. First, he spends 25 exp raising Parma Magica to 3, as a magus-hunter needs decent Magic Resistance. Then he spends 5 exp on Great Weapon 1, and gives Darius a spear. Next, he spends 88 exp to raise Corpus to 13, which is a bit high for his age, but will balance out before he’s finished. He reasons that Darius wants to devise his own Longevity Ritual, and have a decent Penetration with PeCo spells. Next, he goes for a bit more versatility, spending 40 exp to raise Creo to 10, 60 exp to raise all of Aquam, Ignem, Imaginem, Mentem, Terram, Vim to 4, and 1 exp each on Rego and Intellego, for scores of 1 in each. That leaves him 20 exp, which he spends on a level 20 version of Rusted Decay of Ten-Score Years (PeTe 10, Target increased to Group = +2 Magnitudes). Again, he needs to pick a mastery ability for the spell.*
 
 *Niall then decides that Darius will spend the next year in the laboratory, so he gains no experience points in that year. See the Laboratory chapter for the details of these activities. Season 1: Opens spear haft (staff) for enchantment (8 pawns vis); Season 2: Attunes spear haft as a talisman; Season 3: Creates Longevity Ritual (7 pawns vis, Lab Total 35, for a +7 bonus against aging); Season 4: Instill the talisman with the effect “The Wound that Weeps” (PeCo 15), with 0 penetration and 50 uses per day. Open the talisman to the attunement “+4 Destroy things at a distance,” because a spear is still basically the shape of a staff.*
 
@@ -2745,7 +2774,7 @@ Virtues and Flaws are either Minor or Major. Virtues cost points, while Flaws gr
 
 Virtues provide a benefit to the character, pure and simple. Players rarely try to avoid getting the benefits they have paid for, so the main problem is making sure that they do not try to get benefits in areas they shouldn’t.
 
-Flaws come in two broad types. General Flaws hinder the character, Personality and Story Flaws enhance stories. General Flaws do not have to enhance stories, and Personality and Story Flaws do not have to hinder the character. If a General Flaw will not hinder a character, it is not a Flaw, and the character should not be allowed to take it. Similarly, if a Story or Personality Flaw will not enhance stories, a character should not be allowed to take it. Thus, if you do not want to involve demons in your saga, no character can take Plagued by Demon as a Flaw. Conversely, a player who takes a Story Flaw is saying that he wants his character to be involved in that sort of story, so he should make sure that that is true.
+Flaws come in two broad types. General Flaws hinder the character, Personality and Story Flaws enhance stories. General Flaws do not have to enhance stories, and Personality and Story Flaws do not have to hinder the character. If a General Flaw will not hinder a character, it is not a Flaw, and the character should not be allowed to take it. Similarly, if a Story or Personality Flaw will not enhance stories, a character should not be allowed to take it. Thus, if you do not want to involve demons in your saga, no character can take Plagued by Supernatural Entity (demon) as a Flaw. Conversely, a player who takes a Story Flaw is saying that he wants his character to be involved in that sort of story, so he should make sure that that is true.
 
 Note that Flaws are *not* “things you would not want to have were you the character.” They may be things you would very much like to have, but because they are a hindrance or a story hook, they still count as Flaws. This means that some characters may be extremely keen to keep their Flaws. Even more so, a game Flaw need not be a moral flaw, and a game Virtue need not be a moral virtue. Indeed, most moral virtues work well as Personality or Story Flaws, because they get the character involved in stories.
 
@@ -6175,7 +6204,7 @@ It takes only a few seconds to cast a Formulaic spell.
 > | –1 to –5 | Yes | Two |
 > | –6 to –10 | Yes | Three |
 > | –11 to –15 | No | Four |
-> | –16 or more | No | Five |
+> | –16 or lower | No | Five |
 
 ### Ritual Magic
 
@@ -6691,7 +6720,7 @@ In addition, the storyguide should pick one of the following effects:
 
 **Lost Knowledge:** Lose two experience points for every Warping Point gained in an Art, Magic Theory, or Enigmatic Wisdom. This cannot reduce the score below zero.
 
-**New Mystical Flaw:** Minor (if between 7 and 10 Warping Points, inclusive) or major (if 10 Warping Points or above). The maga can only gain a mystical Flaw if she gains at least seven Warping Points.
+**New Mystical Flaw:** Minor (if between 7 and 10 Warping Points, inclusive) or major (if more than 10 Warping Points). The maga can only gain a mystical Flaw if she gains at least seven Warping Points.
 
 **Lost Spells:** The maga loses the knowledge of spells, chosen by the storyguide, with magnitudes totaling the number of Warping Points gained.
 
@@ -6824,7 +6853,7 @@ Loss of concentration, however, does not necessarily mean that certamen is over 
 
 *The next round remains evenly balanced, neither magus managing to weaken the other. In the next round, Carolus rolls a 9, for an Attack Total of 15, while Moratamis only manages a 4, for a Defense Total of 12. This gives Carolus a Weakening Total of 6, which Moratamis is just able to resist. Still, she feels it, and a few stones boil up to her chest for a moment. She rolls a 7 for her attack, for an Attack Total of 6. Carolus rolls a 6, for a Defense Total of 11, and easily blocks the thrust.*
 
-*In the next round, Carolus rolls a 10, for a total of 16, while Moratamis rolls a 0, but doesn’t botch, for a Defense Total of 8. This gives Carolus a final advantage of 2 points, enough to clip a further Fatigue level from Moratamis. Now that she has a penalty of –5 to Attack and Defense, she decides that she cannot win, and concedes the contest so that Carolus cannot cast a spell on her. Carolus goes off feeling that he wriggled out of that one quite nicely, and Moratamis turns her attention to other matters.*
+*In the next round, Carolus rolls a 10, for a total of 16, while Moratamis rolls a 0, but doesn’t botch, for a Defense Total of 8. This gives Carolus a final advantage of 5 points, enough to clip a further Fatigue level from Moratamis. Now that she has a penalty of –5 to Attack and Defense, she decides that she cannot win, and concedes the contest so that Carolus cannot cast a spell on her. Carolus goes off feeling that he wriggled out of that one quite nicely, and Moratamis turns her attention to other matters.*
 
 ## Mysteries
 
@@ -7633,7 +7662,7 @@ When investigating an enchanted item by experimenting on it, you take risks not 
 | 11 | Modified effect |
 | 12+ | Roll twice more on this chart. |
 
-**Disaster:** You fail miserably. Consult the following table for the result, depending on the number of zeroes rolled on the botch dice. Suffer the effect for the number you roll and for all lower numbers, unless explicitly told otherwise. For example, an explosion (3) also destroys the creation and inflicts Warping Points on the magus.
+**Disaster:** You fail miserably. Consult the following table for the result, depending on the number of zeroes rolled on the botch dice. Suffer the effect for the number you roll and for all lower numbers, unless explicitly told otherwise. For example, an explosion (4) also destroys the creation and inflicts Warping Points on the magus.
 
 | Zeroes | Result |
 | --- | --- |
@@ -8142,7 +8171,7 @@ Intellego spells can grant magical senses to a person. These spells allow the re
 
 It is possible to grant magical senses to many people at once, but this requires Muto Mentem magic, with Intellego Form requisites.
 
-Each magical sense target grants the recipient information through one of his senses. This information is easily distinguished from mundane information coming through the same sense, but it is subject to the same limitations as the mundane sense. Thus, a magical sense that works with the sense of smell is very bad at giving direction, and can be avoided by staying upwind of the sensor, while a magical sense that works with vision is no good in the dark.
+Each magical sense target grants the recipient information through one of his senses. This information is easily distinguished from mundane information coming through the same sense, but it is subject to the same limitations as the mundane sense. Thus, a magical sense that works with the sense of smell is very bad at giving direction, and can be avoided by staying downwind of the sensor, while a magical sense that works with vision is no good in the dark.
 
 Magical senses must penetrate the Magic Resistance of creatures sensed, as well as the Magic Resistance (if any) of the person granted the sense. Thus, the Penetration of a magical sense should be recorded for future reference. The mundane sense through which the magical sense grants information does not need to penetrate Magic Resistance.
 
@@ -8280,7 +8309,7 @@ Note that even when you learn a spell from another magus, or from a lab text, yo
 
 Animal spells affect all natural living things that are not plants or humans, doing to animals what Mentem and Corpus spells do to people. Animal spells may affect any animal-like mind or body. They also affect things made with animal products, such as leather, bone, or wool.
 
-To tell if an Animal spell will affect the mind of a creature, determine from the animal’s Characteristics if it has Cunning or Intelligence. If the creature has Intelligence, a Mentem spell must be used. If it has Cunning, an Animal spell must be used. When a creature or person who has an Intelligence Characteristic is shapechanged, Animal spells that affect the mind are not effective. Instead, Mentem spells are needed. However, the body of such a being may be affected by Animal spells, including spells like *The Falcon’s Hood* (PeAn 20).
+To tell if an Animal spell will affect the mind of a creature, determine from the animal’s Characteristics if it has Cunning or Intelligence. If the creature has Intelligence, a Mentem spell must be used. If it has Cunning, an Animal spell must be used. When a creature or person who has an Intelligence Characteristic is shapechanged, Animal spells that affect the mind are not effective. Instead, Mentem spells are needed. However, the body of such a being may be affected by Animal spells, including spells like *The Falcon’s Hood* (PeAn 25).
 
 If a human body has animal parts (such as bat wings), those parts can be affected by Animal spells, even though the rest of the body is only affected by Corpus spells.
 
@@ -8469,7 +8498,7 @@ You sense the shapes and primary motivations of all animals above a certain size
 
 Animals granted new abilities, such as wings, will need a few minutes to get used to them. When transforming things, you can transform things that they are carrying with appropriate requisites. For example, you could transform a horse and its armor with a Terram requisite.
 
-Animals are not infinitely mutable, and using too many of these spells for too long on an animal can warp its natural constitution and even destroy it. Muto Corpus spells may be examined to get additional ideas and guidelines for Muto Animal Spells. Common sigils seen in Muto Animal spells involve animals being changed in some strange way. Beasts transformed by Julian of Flambeau, with *The Beast Remade* (MuAn 25), might have bright red hair in their new form, while toads created by Silva of Merinita, with *Transformation of the Ravenous Beast to the Torpid Toad* (MuAn 30), might have a comical coloration.
+Animals are not infinitely mutable, and using too many of these spells for too long on an animal can warp its natural constitution and even destroy it. Muto Corpus spells may be examined to get additional ideas and guidelines for Muto Animal Spells. Common sigils seen in Muto Animal spells involve animals being changed in some strange way. Beasts transformed by Julian of Flambeau, with *The Beast Remade* (MuAn 25), might have bright red hair in their new form, while toads created by Silva of Merinita, with *Transformation of the Ravenous Beast to the Torpid Toad* (MuAn 25), might have a comical coloration.
 
 MuAn botches often change the caster instead of the target, or change the target in a way very different from that intended.
 
@@ -11365,7 +11394,7 @@ Causes all sounds in a room, particularly music, to be especially clear and sono
 #### Level 15
 
 ##### Disguise of the Transformed Image
-CrIm 15<br>
+MuIm 15<br>
 R: Touch, D: Sun, T: Ind<br>
 Makes someone look, sound, feel, and smell different, though at least passably human.
 
@@ -11374,7 +11403,7 @@ Makes someone look, sound, feel, and smell different, though at least passably h
 #### Level 20
 
 ##### Image Phantom
-CrIm 20<br>
+MuIm 20<br>
 R: Touch, D: Sun, T: Ind<br>
 Any one thing, including a living thing, can be made to appear as if it were something else of approximately the same shape and size. The illusion cannot be cast on things that have a shape or size improper to the final appearance. If the target moves or is moved in such a way that the illusion is inappropriate, it looks very strange indeed.
 
@@ -12832,7 +12861,7 @@ You make a Hermetic magic item lose all its powers permanently if the level of t
 ##### Masking the Odor of Magic
 PeVi Gen<br>
 R: Touch, D: Sun, T: Ind<br>
-Prevents the detection of a magic spell, or of a magic power in an item or being, by InVi magic, unless the level of the InVi spell exceeds twice the level of this spell – 5 (for example, exceeds 20 for a level 15 version).
+Prevents the detection of a magic spell, or of a magic power in an item or being, by InVi magic, unless the level of the InVi spell exceeds twice (the level of this spell – 5) (for example, exceeds 20 for a level 15 version).
 
 (Base effect, +1 Touch, +2 Sun)
 
@@ -15228,7 +15257,7 @@ Appearance: A large man, with golden-tinged skin and burning-bright hair, dresse
 
 Seferiel is an angel with special responsibility for Hermetic magi. Most of the time, he seeks to draw them closer to God, but sometimes he acts as the instrument of God’s vengeance against those who are particularly wicked. His attitude depends slightly on whether magic is inherently sinful in your saga; his suggested courses of action depend on this more strongly. However, either way he likes Hermetic magi, in general, and finds them fascinating people. He often pretends to be a magus in order to get to know people better, and find out what they are really like.
 
-Seferiel sometimes takes an interest in a particular magus, one whom he sees has great potential, and is a suitable antagonist for the Plagued by Angel Story Flaw. His divinely appointed mission is, however, to the Order as a whole, and he travels across Europe to bring God’s message to as many magi as possible.
+Seferiel sometimes takes an interest in a particular magus, one whom he sees has great potential, and is a suitable antagonist for the Plagued by Supernatural Entity (angel) Story Flaw. His divinely appointed mission is, however, to the Order as a whole, and he travels across Europe to bring God’s message to as many magi as possible.
 
 <!-- p. 199 --><a id="page-199"></a>
 
@@ -16480,7 +16509,7 @@ Fifth Edition characters tend to advance slightly more slowly than Fourth Editio
 | Black Whisper | PeMe | 40 | [151](#page-151) |
 | Blade of the Virulent Flame | CrIg | 15 | [140](#page-140) |
 | Blessing of Childlike Bliss | PeMe | 25 | [151](#page-151) |
-| Blunt the Viper’s Fangs | PeAn | 15 | [119](#page-119) |
+| Blunt the Viper’s Fangs | PeAn | 20 | [119](#page-119) |
 | Bountiful Feast, The | CrHe | 35 | [135](#page-135) |
 | Break the Oncoming Wave | ReAq | 10 | [124](#page-124) |
 | Breath of the Open Sky | CrAu | 40 | [126](#page-126) |
@@ -16496,7 +16525,7 @@ Fifth Edition characters tend to advance slightly more slowly than Fourth Editio
 | Calm the Motion of the Heart | PeMe | 15 | [150](#page-150) |
 | Captive Voice, The | ReIm | 30 | [147](#page-147) |
 | Cascade of Rocks | PeTe | 40 | [155](#page-155) |
-| Chamber of (Invisibility | PeIm | 25 | [146](#page-146) |
+| Chamber of Invisibility | PeIm | 25 | [146](#page-146) |
 | Chamber of Spring Breezes | CrAu | 5 | [125](#page-125) |
 | Chaos of the Angry Waves | ReAq | 30 | [124](#page-124) |
 | Charge of the Angry Winds | CrAu | 15 | [125](#page-125) |
@@ -16513,7 +16542,7 @@ Fifth Edition characters tend to advance slightly more slowly than Fourth Editio
 | Cloak of Mist | MuCo | 40 | [131](#page-131) |
 | Cloak of the Duck’s Feathers | ReAq | 5 | [124](#page-124) |
 | Closing the Earth’s Gate | PeAq | 25 | [123](#page-123) |
-| Cloudless Sky, The (Returned | PeAu | 30 | [128](#page-128) |
+| Cloudless Sky Returned, The | PeAu | 45 | [128](#page-128) |
 | Clouds of Rain and Thunder | CrAu | 25 | [126](#page-126) |
 | Clouds of Summer Snow | CrAu | 25 | [126](#page-126) |
 | Clouds of Thunderous Might | ReAu | 30 | [128](#page-128) |
@@ -16535,9 +16564,9 @@ Fifth Edition characters tend to advance slightly more slowly than Fourth Editio
 | Crystal Dart, The | MuTe | 10 | [154](#page-154) |
 | Curse of Circe | MuCo | 30 | [131](#page-131) |
 | Curse of the Desert | PeAq | 25 | [123](#page-123) |
-| Curse of the Haunted Forest | MuHe | 55 | [137](#page-137) |
+| Curse of the Haunted Forest | MuHe | 60 | [137](#page-137) |
 | Curse of the Leprous Flesh | PeCo | 25 | [133](#page-133) |
-| Curse of the Ravenous Swarm | CrAn | 45 | [117](#page-117) |
+| Curse of the Ravenous Swarm | CrAn | 50 | [117](#page-117) |
 | Curse of the Rotted Wood | PeHe | 5 | [137](#page-137) |
 | Curse of the Unportended Plague | PeCo | 55 | [133](#page-133) |
 | Curse of the Unruly Tongue | ReCo | 5 | [134](#page-134) |
@@ -16675,7 +16704,7 @@ Fifth Edition characters tend to advance slightly more slowly than Fourth Editio
 | Pilum of Fire | CrIg | 20 | [140](#page-140) |
 | Pit of the Gaping Earth | PeTe | 15 | [155](#page-155) |
 | Plant’s Withering Bane | PeHe | 20 | [137](#page-137) |
-| Poisoning the Will | PeMe | 60 | [151](#page-151) |
+| Poisoning the Will | PeMe | 65 | [151](#page-151) |
 | Posing the Silent Question | InMe | 20 | [149](#page-149) |
 | Preternatural Growth and Shrinking | MuCo | 15 | [131](#page-131) |
 | Prison of Flames | MuIg | 20 | [142](#page-142) |

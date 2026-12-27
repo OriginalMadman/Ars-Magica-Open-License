@@ -100,6 +100,13 @@ Noted only; the text is left as printed.
 | 137 | Struck by Lightening | Struck by Lightning |
 | 138 | decription | description |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 4 | Introduction: the Initiation succeeds if the total "is higher than the target level", and the Script may be varied if it "does not exceed" it | The same page also says “equals or exceeds”, as does the Definitive Edition | this edition |
+| 101 | *Breath of the Open Sky* (ReAu 40) | CrAu 40 | this edition |
+
 ### Noted, Not Changed
 
 These are printed as listed: rules or calculation questions with no official ruling.
@@ -192,7 +199,7 @@ All of the Exoteric (that is, House) Mysteries are governed by a separate (House
 
 **Initiation Total = Presence + (House) Lore + Script bonus**
 
-The Initiation Total is based on the Mystagogue’s scores. There is no die roll; if the total is higher than the target level the Initiation succeeds. Initiation Scripts and their bonuses are described in the following chapters. The target for this total is the Initiation Target Level, which depends on the kind of Virtue to be initiated, Major or Minor:
+The Initiation Total is based on the Mystagogue’s scores. There is no die roll; if the total equals or exceeds the target level the Initiation succeeds. Initiation Scripts and their bonuses are described in the following chapters. The target for this total is the Initiation Target Level, which depends on the kind of Virtue to be initiated, Major or Minor:
 
 **To Initiate a Minor Virtue known by the Mystagogue: Target Level 15**
 
@@ -216,7 +223,7 @@ Only one past Ordeal counts towards a new Initiation, and there is a minimum Tar
 
 If the Initiation Total equals or exceeds the Target Level, then the Initiation succeeds automatically. No die roll is made — the Initiate need only be properly prepared, and skilled enough to succeed.
 
-If the Mystagogue’s Initiation Total does not exceed the Target Level, the Mystagogue may be able to vary and extend the Script, to make it more effective. If that is still not enough (for example, no Script exists) then the Mystagogue can experiment to attempt to discover a Script.
+If the Mystagogue’s Initiation Total is lower than the Target Level, the Mystagogue may be able to vary and extend the Script, to make it more effective. If that is still not enough (for example, no Script exists) then the Mystagogue can experiment to attempt to discover a Script.
 
 #### The Initiation Script
 
@@ -3994,7 +4001,7 @@ Three other durations have conditions that must be built into the spell when it 
 
 <!-- p. 101 --><a id="page-101"></a>
 
-In addition, this Mystery allows the Merinita’s spells to have **recurring** effects. Such spells are designed so that from their casting onward, they always trigger in response to an environmental or physical condition, increasing its level as described on the chart below. A recurring spell must be cast as a ritual, and effects that require a ritual because of their unusual effects or non-Hermetic origins (not because of their level or spell parameters) cannot recur. For example, a ritual with Year duration can be made to recur, but a lasting effect like *Chirurgeon’s Healing Touch* (CrCo20) or a unique effect like *Breath of the Open Sky* (ReAu40) cannot.
+In addition, this Mystery allows the Merinita’s spells to have **recurring** effects. Such spells are designed so that from their casting onward, they always trigger in response to an environmental or physical condition, increasing its level as described on the chart below. A recurring spell must be cast as a ritual, and effects that require a ritual because of their unusual effects or non-Hermetic origins (not because of their level or spell parameters) cannot recur. For example, a ritual with Year duration can be made to recur, but a lasting effect like *Chirurgeon’s Healing Touch* (CrCo20) or a unique effect like *Breath of the Open Sky* (CrAu40) cannot.
 
 Recurring spells may be given triggers, using the special (Condition) durations above. The cost for making them recur is based on how often they can be activated; if a daily-recurring effect is activated twice in one day, the second trigger has no effect. Also, spells cannot stack; when a spell recurs, it cancels before starting again. This is not a noticeable interruption; as with an enchanted device, the transition usually appears constant.
 

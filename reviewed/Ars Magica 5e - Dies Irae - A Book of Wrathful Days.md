@@ -116,6 +116,12 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 143 | world that that which | world than that which |
 | 144 | knowledgable | knowledgeable |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 73 | Magnus Norn (Size +2): Wound Penalties –3 (8–15), –5 (16–23), Incapacitated (24–31), Dead (32+) | –3 (8–14), –5 (15–21), Incapacitated (22–28), Dead (29+) | this edition |
+
 ### Definitive Edition Differences
 
 These are noted only; the text is left as printed.
@@ -3428,7 +3434,7 @@ Soak: +15 (anyone inflicts damage on Magnus with a bite, claw, or fist, the atta
 
 Fatigue Levels: OK, 0, 0, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–7), –3 (8–15), –5 (16–23), Incapacitated (24–31), Dead (32+)
+Wound Penalties: –1 (1–7), –3 (8–14), –5 (15–21), Incapacitated (22–28), Dead (29+)
 
 Abilities: Area Lore: Baltic Sea 3 (Coasts), Awareness 3 (eavesdroppers), Bow 2 (longbow), Brawl 4 (Fist), Charm 4 (first impressions), Concentration 3 (spell concentration), Craft: Brew 4 (Mead), East Norse 5 (conversation), Finesse 4 (lightning), Folk Ken 3 (peasants), Low German 4 (conversation), Guile 4+2 (putting listener at ease), Hunt 2 (covering tracks), Intrigue 3 (manipulating), Jotun 2 (deference), Magic Lore 1 (heipt), Muspelli Lore 3 +2 (initiation), Penetration 2 (Entrancement), Single Weapon 2 (axe)
 

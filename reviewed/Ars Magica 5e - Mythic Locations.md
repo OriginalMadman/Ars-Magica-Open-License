@@ -124,6 +124,14 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 144 | It maybe that | It may be that |
 | 144 | lead by | led by |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 13 | Minerva Sulis: the second Wound Penalty is –2 | –3 | this edition |
+| 30 | Dindyméné: Wound Penalties Incapacitated (31–40), Dead (50+) | Dead (41+) | this edition |
+| 98 | The Godhead: Wound Penalties “–3 (9–12)”, the second –3 | –5 (9–12) | this edition |
+
 ### Definitive Edition Differences
 
 These are noted only; the text is left as printed.
@@ -135,9 +143,15 @@ These are noted only; the text is left as printed.
 ### Layout and Other Notes
 
 - The stray closing quotation mark at the end of Mark Shirley’s biography (p. 2, “…Purgatory... yet.”) is removed, as in the v1 markdown.
-- Notes only, text as printed: The Godhead’s Wound Penalties (p. 98) print “–3 (9–12)” twice where the third level would normally be –5; Minerva Sulis’ Appearance (p. 13) calls her “Sulis Minerva”, against the stat box title.
+- Notes only, text as printed: Minerva Sulis’ Appearance (p. 13) calls her “Sulis Minerva”, against the stat box title.
 - Framed stat boxes are set unquoted in the Definitive Edition stat-block layout and moved to the section of the entity they describe.
 - Hidden “Chapter Header” and “Chapter Number” template strings in the PDF text layer are omitted.
+
+### Noted, Not Changed
+
+These are printed as listed: slips whose correction is not certain.
+
+- **p. 109:** Walter the Book Merchant is Size 0, but his Wound Penalties are –1 (1–5), –3 (5–8), –5 (9–12), Incapacitated (13–16), Dead (17+). The first range fits Size 0 and the rest Size –1.
 
 <!-- p. 1 --><a id="page-1"></a>
 
@@ -626,7 +640,7 @@ Combat: Prefers to fight using her powers.
 
 Soak: +2
 
-Wound Penalties: –1 (1–5), –2 (6–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
+Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
 
 Pretenses: Area Lore: Bath 2 (history), Awareness 3 (mystical events in her realm), Bargain 2 (worshipers), Brawl 1 (escaping), Charm 6 (wise men), Concentration 3 (while fulfilling curses), Faerie Speech 6, Finesse 6 (Curses), Folk Ken 6 (people of Bath), Guile 7 (her enemies), Intrigue 7 (aiding mortals), Penetration 6 (when fulfilling curses), Swim 9 (baths)
 
@@ -1253,7 +1267,7 @@ Combat:
 
 Soak: +17
 
-Wound Penalties: –1 (1–10), –3 (11–20), –5 (21–30), Incapacitated (31–40), Dead (50+)
+Wound Penalties: –1 (1–10), –3 (11–20), –5 (21–30), Incapacitated (31–40), Dead (41+)
 
 Abilities: Animal Ken 5 (lions), Area Lore: Anatolia 5 (animals), Area Lore: Bear Island 5 (animals), Area Lore: Greece 5 (worship sites), Athletics 1 (running), Awareness 6 (lions), Brawl 7 (bludgeon), Concentration 4 (Terram powers), Faerie Lore 3 (Daktyls), Folk Ken 4 (pregnant women), Great Weapon 6 (cudgel), Greek 5 (homemaker terms), Magic Lore 6 (history of the titans), Penetration 5 (Auram), Summon Animals 9 (lions)
 
@@ -4350,7 +4364,7 @@ Soak: +10
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–4), –3 (5–8), –3 (9–12), Incapacitated (13–16), Dead (17+)
+Wound Penalties: –1 (1–4), –3 (5–8), –5 (9–12), Incapacitated (13–16), Dead (17+)
 
 Abilities: Awareness 3 (the Gift), Brawl 5 (bite), Bargain 7 (pacts), Code of Hermes 3 (infernalism), Guile 5 (Mercurians), Intrigue 5 (infernal)
 

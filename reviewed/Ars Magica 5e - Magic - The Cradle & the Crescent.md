@@ -73,10 +73,19 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 175 | a extremely | an extremely |
 | 186 | tend replace | tend to replace |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 32, 47 | "Plagued by Spirit" (p. 32) and "Plagued by Jinni" (p. 47) used as names of a Flaw | Plagued by Supernatural Entity, with the being in parentheses | this edition |
+| 179 | Steppe Pony: Wound Penalties Incapacitated (18–24) | Incapacitated (19–24) | this edition |
+| 180, 181 | Mongol Trooper and Mongol Spirit Shaman: Wound Penalties Incapacitated (16–19), Dead (20+) | Incapacitated (16–20), Dead (21+) | this edition |
+
 ### Noted, Not Changed
 
 - p. 56: "Some members of the Suhhar this spell" is missing a verb; left as printed.
 - p. 99: "Once the mobed are is of evil" is garbled and the intended wording is unclear; left as printed.
+- **p. 130:** Ighraq al-Siq is Size +5, but his Wound Penalties (–1 (1–7) … Dead (29+)) are those of Size +2.
 
 <!-- p. 1 --><a id="page-1"></a>
 
@@ -960,7 +969,7 @@ Many sahirs are Educated (see Introduction, Chapter 1) or have Arcane Lore or th
 
 Like other characters unaffiliated with a Hermetic covenant, sahirs must spend time every year working to support themselves (this includes their yearly obligation to the Suhhar). For most sahirs, this takes two seasons every year. Characters with the Wealthy Virtue lose only one season a year, and those with the Poor Flaw are free only one season each year. The difference between these two extremes is especially noticeable during character creation; a rich sahir will be many magnitudes more powerful than a poor sahir — nearly all of the greatest sahirs in the history of the Suhhar Sulayman have been wealthy and privileged.
 
-Some sahirs have a long-term mutually beneficial arrangement with a minor spirit, which is best represented by the (Realm) Spirit Companion Flaw. It is not uncommon for young sahirs to have abused or angered spirits before they joined the Suhhar, giving them the Plagued by Spirit or Supernatural Nuisance Flaws.
+Some sahirs have a long-term mutually beneficial arrangement with a minor spirit, which is best represented by the (Realm) Spirit Companion Flaw. It is not uncommon for young sahirs to have abused or angered spirits before they joined the Suhhar, giving them the Plagued by Supernatural Entity (spirit) or Supernatural Nuisance Flaws.
 
 #### Experience
 
@@ -1612,7 +1621,7 @@ After the jinni arrives, the sahir must bargain with it to gain its services. Th
 
 The Ease Factor has bargaining modifiers, which depend on what the sahir is asking from the jinni and what he offers. Aiding the sahir with his magic for a day is a single task, which reduces the Ease Factor by 6 (–3 for “Service to last one day” and –3 for “Terms constitute a single task”).
 
-A failed Bargaining Total results in a failure to make a bargain, and the jinni is not compelled to remain. A botch results in the sahir offending the jinni and temporarily acquiring either Supernatural Nuisance Flaw (for a weak jinni) or Plagued by Jinni (for a moderate or powerful jinni), which lasts for at least a month.
+A failed Bargaining Total results in a failure to make a bargain, and the jinni is not compelled to remain. A botch results in the sahir offending the jinni and temporarily acquiring either Supernatural Nuisance Flaw (for a weak jinni) or Plagued by Supernatural Entity (jinni) (for a moderate or powerful jinni), which lasts for at least a month.
 
 > ### Non-Magic Sihr
 >
@@ -7372,7 +7381,7 @@ Soak: +4
 
 Fatigue Levels: OK, 0/0, –1/–1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (18–24), Dead (25+)
+Wound Penalties: –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (19–24), Dead (25+)
 
 Abilities: Athletics 4 (long-distance running), Survival 3 (steppe)
 
@@ -7413,7 +7422,7 @@ Soak: +4 (armor and Stamina)
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16-19), Dead (20+)
+Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
 
 Abilities: Animal Handling 3 (horses), Area Lore: Mythic Steppe 3 (geography), Area Lore: Persia 2 (geography), Area Lore: Transoxanian 2 (geography), Athletics 3 (running), Awareness 2 (in combat), Bargain 2 (livestock), Bows 5+2 (composite), Brawl 3 (dagger), Craft Bows 3, Hunt 3 (tracking), Mongolian 5 (military communication), Ride 3+2 (battle), Single Weapon 5 (saber), Survival 3 (steppe)
 
@@ -7462,7 +7471,7 @@ Soak: +4 (armor and Stamina)
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16–19), Dead (20+)
+Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
 
 Abilities: Animal Handling 3 (horses), Area Lore: Mythic Steppe 3 (geography), Area Lore: Persia 2 (geography), Area Lore: Transoxanian 2 (geography), , Athletics 3 (running), Awareness 3 (in combat), Bargain 3 (spirits), Bows 5 (composite), Craft Bows 2 (composite), Brawl 2 (dagger), Faerie Lore 2 (spirits), Guile 2 (elaborate lies), Hunt 2 (tracking), Infernal Lore 3 (spirits), Leadership 2 (battlefield), Magic Lore 3 (spirits), Mongolian 5 (negotiations), Penetration 4 (spirits), Persian 3 (negotiations), Ride 3+2 (in battle), Single Weapon 3 (saber), Survival (steppe) 3.
 

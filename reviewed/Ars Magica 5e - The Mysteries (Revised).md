@@ -113,6 +113,13 @@ These come from the earlier v1 markdown and were checked against the PDF.
 | 138 | storms and lighting | storms and lightning |
 | 139 | less then 40 | less than 40 |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 13 | The Initiation succeeds if the total "is higher than the required target level" | Page 18 says “equals or exceeds”, as does the Definitive Edition | this edition |
+| 138, 139 | Lasa Vegoia and Honos: Wound Penalties –5 (11–20), Incapacitated (21–25) | –5 (11–15), Incapacitated (16+) (the Definitive Edition has been corrected in the same way for Honos) | this edition |
+
 ### Definitive Edition Differences
 
 These are noted only; the text is left as printed.
@@ -539,7 +546,7 @@ In order to be Initiated into a new Mystery Virtue, the Initiate needs at least 
 
 **Initiation Total: Presence + (Mystery Cult) Lore + Script Bonus**
 
-There is no die roll; if the total is higher than the required target level the Initiation succeeds — all that is required is for the Mystagogue to be properly prepared, and skilled enough to succeed. Initiation Scripts and their bonuses are described in this chapter, Initiation Scripts. The Target Level depends on the kind of Virtue to be Initiated, Major or Minor:
+There is no die roll; if the total equals or exceeds the required target level the Initiation succeeds — all that is required is for the Mystagogue to be properly prepared, and skilled enough to succeed. Initiation Scripts and their bonuses are described in this chapter, Initiation Scripts. The Target Level depends on the kind of Virtue to be Initiated, Major or Minor:
 
 <!-- p. 14 --><a id="page-14"></a>
 
@@ -5763,7 +5770,7 @@ Combat:
 
 Soak: +2
 
-Wound Penalties: –1 (1-5), –3 (6-10), –5 (11-20), Incapacitated (21-25)
+Wound Penalties: –1 (1-5), –3 (6-10), –5 (11-15), Incapacitated (16+)
 
 Abilities: Art of Memory 10, Augury 20, Magic Lore 10, Teaching 12
 
@@ -5828,7 +5835,7 @@ Combat:
 
 Soak: +14 (silver cuirass)
 
-Wound Penalties: –1 (1-5), –3 (6-10), –5 (11-20), Incapacitated (21-25)
+Wound Penalties: –1 (1-5), –3 (6-10), –5 (11-15), Incapacitated (16+)
 
 Abilities: Athletics 4, Great Weapon (long spear) 6, Leadership 6, Teaching (leadership) 3
 

@@ -92,6 +92,14 @@ Noted only, left as printed:
 - “Nebuchadnezzer” (p. 122) is the only spelling of the name in the book.
 - Saint is abbreviated as St and St.
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 17 | Chalkydri: Wound Penalties Incapacitated (30–40) | Incapacitated (31–40) | this edition |
+| 31 | St. Michael: Wound Penalties Incapacitated (25–31) | Incapacitated (25–30) | this edition |
+| 33 | Samuil: Wound Penalties –1 (1–6), –3 (7–11), –3 (12–16), Incapacitated (17–21) | The second –3 should be –5, and the ranges do not match any one Size | this edition |
+
 ### Definitive Edition Differences
 
 These are noted only; the text is left as printed.
@@ -803,7 +811,7 @@ Soak: +5
 
 Fatigue Levels: OK, 0, 0, 0, –1, –1, –3, –3, –5, Unconscious
 
-Wound Penalties: –1 (1-10), –3 (11-20), –5 (21-30), Incapacitated (30-40)
+Wound Penalties: –1 (1-10), –3 (11-20), –5 (21-30), Incapacitated (31-40)
 
 Abilities: Athletics 7 (flight), Awareness 5 (sight), Brawl 5 (bite), Dominion Lore 3 (divine creatures), Hunt 5 (sunlight)
 
@@ -1695,7 +1703,7 @@ Soak: +25
 
 Fatigue Levels: OK, 0/0/0, –1/–1, –3, –5, Unconscious
 
-Wound Penalties: 0 (1-6), –1 (7-12), –3 (13-18), –5 (19-24), Incapacitated (25-31)
+Wound Penalties: 0 (1-6), –1 (7-12), –3 (13-18), –5 (19-24), Incapacitated (25-30)
 
 Abilities: Animal Ken 10 (lions), Ars Notoria 15 (wisdom), Awareness 12 (war), Church Lore 10 (saints), Concentration 10 (in combat), Dominion Lore 20 (angels), Entrancement 10 (sinners), Great Weapon 15 (Long Spear), Infernal Lore 15 (Hell), Leadership 14 (war), Magic Lore 10 (magic in combat), Penetration 10 (Infernal beings), Philosophiae 15 (moral), Single Weapon 20 (Great Sword), Teach 10 (combat), Theology 15 (angelic duties), Thrown Weapon 12 (Long Spear)
 
@@ -1944,7 +1952,7 @@ Soak: +12 (from holy raiment, otherwise +0)
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1-6), –3 (7-11), –3 (12-16), Incapacitated (17-21)
+Wound Penalties: –1 (1-6), –3 (7-12), –5 (13-18), Incapacitated (19-24)
 
 Abilities: Awareness 5 (travel), Brawl 4 (fists), Dominion Lore 9 (the Seven Heavens), Etiquette 5 (Divine regiones), Theology (Books of Enoch) 8
 

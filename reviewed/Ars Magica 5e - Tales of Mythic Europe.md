@@ -65,6 +65,19 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 163 | characters worst | character’s worst |
 | 166 | This options | This option |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 67, 129 | Faerie Knight and Chieftain’s Bodyguards: Wound Penalties Incapacitated (19–25), Dead (26+) | Incapacitated (19–24), Dead (25+) | this edition |
+| 130 | The Chieftain: Wound Penalties Incapacitated (22–29), Dead (30+) | Incapacitated (22–28), Dead (29+) | this edition |
+
+### Noted, Not Changed
+
+These are printed as listed: slips whose correction is not certain.
+
+- **p. 97:** Asmorn: *Aura of Rightful Authority* (ReMe 10). ReMe 20 in the core rules.
+
 <!-- p. 1 --><a id="page-1"></a>
 
 <!-- p. 2 --><a id="page-2"></a>
@@ -2693,7 +2706,7 @@ Soak: +9\*
 
 \* Faerie metal scale, made of glamour using the Shift Human Shapes Power.
 
-Wound Penalties: –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (19–25), Dead (26+)
+Wound Penalties: –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (19–24), Dead (25+)
 
 Pretenses: Awareness 1 (enemies), Brawl 7 (knights), Carouse 3 (feasts), Charm 1 (ladies), Etiquette 3 (chivalrous combat), Faerie Speech 5 (boasting), Hunt 2 (humans), Leadership 2 (guards), Ride 3 (horses), Single Weapon 8 (long sword).
 
@@ -5014,7 +5027,7 @@ Combat:
 
 Soak: +6 (chain mail shirts or fuller leather armor)
 
-Wound Penalties: –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (19–25), Dead (26+)
+Wound Penalties: –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (19–24), Dead (25+)
 
 Pretenses: Athletics (rowing) 3, Awareness 2 (treasure), Brawl 3 (dagger), Carouse 5 (in the Viking way), Faerie Speech 5, Hunt (humans) 2, Profession (Sailing) 3, Ride (horse) 2, Swim 2 (underwater), Single Weapon (chose one from combat table) or Great Weapon (Pole Axe) 6+2.
 
@@ -5095,7 +5108,7 @@ Combat:\*
 
 Soak: +9 (metal scale armor, covered in furs).
 
-Wound Penalties: –1 (1–7), –3 (8–14), –5 (15–21), Incapacitated (22–29), Dead (30+)
+Wound Penalties: –1 (1–7), –3 (8–14), –5 (15–21), Incapacitated (22–28), Dead (29+)
 
 Pretenses:, Awareness 2 (treasure), Carouse 5 (in the Viking way), Faerie Speech 5, Hunt (humans) 2, Leadership 8 (Vikings) 5, Profession: Captain (navigation) 5, Ride (horse) 2, Single Weapon (long sword) 8, Swim 2 (underwater)
 

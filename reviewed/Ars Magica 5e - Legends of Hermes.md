@@ -111,6 +111,17 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 139 | Conciatta Founds | Conciatta founds |
 | 139 | *The Appliction of Vim to the Supenatural Humors* | *The Application of Vim to the Supernatural Humors* |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 24 | *Subsume the Apparent Dominion* given as ReVi 40 | ReVi 50 in the spell’s own entry | this edition |
+| 42 | Hyena: Wound Penalties Incapacitated (13–16), Dead (21+) | Dead (17+) | this edition |
+| 44 | Scorpion Swarm: Wound Penalties Incapacitated (19–24), Dead (21+) | Dead (25+) | this edition |
+| 63 | Monocaudus (Man): Wound Penalties Incapacitated (19–14) | Incapacitated (19–24) | this edition |
+| 134, 137 | Adult griffons: the third Wound Penalty is –4 | –5 | this edition |
+| 136, 137 | Both griffon hatchlings: Wound Penalties –3 (7–2) | –3 (7–12) | this edition |
+
 ### Definitive Edition Differences
 
 These are noted only; the text is left as printed.
@@ -123,7 +134,7 @@ These are noted only; the text is left as printed.
 - Stat boxes are placed in the Definitive Edition layout, after their entity’s narrative, rather than where the printed page sets them.
 - A hidden “Insert text here” placeholder in the text layer of the Mandragora box (p. 85) is omitted.
 - Monocaudus (p. 63): “Personal Power (Human Form)” is printed twice in his Magical Qualities; the first entry is removed.
-- Noted only, left as printed: *Subsume the Apparent Dominion* is given as ReVi 40 on p. 24 but ReVi 50 in its spell entry; Monocaudus’ Wound Penalties (Man) read “Incapacitated (19-14)” (p. 63); both griffon hatchlings’ Wound Penalties read “–3 (7–2)” (pp. 136–137); Fax’s *Flight of the Hummingbird* (p. 67) has D: Conc but is costed “+2 Sun”; *Realms of Power: Magic* is cited as “[pages 81-81](#page-81)” (p. 126); the calculations of *Dominance Over the Infernal* (p. 18, “Base, +1 Touch”) and *Maintaining the Unstable Conjuration* (p. 30, “Base, +2 Ring”) omit the base level; “Cadis Lore” (p. 34) is kept as printed.
+- Noted only, left as printed: Fax’s *Flight of the Hummingbird* (p. 67) has D: Conc but is costed “+2 Sun”; *Realms of Power: Magic* is cited as “[pages 81-81](#page-81)” (p. 126); the calculations of *Dominance Over the Infernal* (p. 18, “Base, +1 Touch”) and *Maintaining the Unstable Conjuration* (p. 30, “Base, +2 Ring”) omit the base level; “Cadis Lore” (p. 34) is kept as printed.
 
 ### Noted, Not Changed
 
@@ -871,7 +882,7 @@ The cellar beneath the warehouse is currently used as a storeroom and is filled 
 
 The cellar walls have been plastered over and, though whitewashed, are grubby with age. Here and there the plaster has flaked off, exposing an earlier fresco. A search of the cellar reveals some peculiarly Hermetic words. Reyes knows nothing of the design. It has been covered for as long as he has owned the property.
 
-The concealed design is actually a casting tablet, in the form of a fresco painted by Currito, for one of Conciatta’s rituals, *Subsume the Apparent Dominion*, ReVi 40 (Ritual). The Hermetic text is entwined with images of the city under Cordoban rule. But the casting tablet is both purposefully incomplete and also damaged.
+The concealed design is actually a casting tablet, in the form of a fresco painted by Currito, for one of Conciatta’s rituals, *Subsume the Apparent Dominion*, ReVi 50 (Ritual). The Hermetic text is entwined with images of the city under Cordoban rule. But the casting tablet is both purposefully incomplete and also damaged.
 
 <!-- p. 25 --><a id="page-25"></a>
 
@@ -1726,7 +1737,7 @@ Soak: +4
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–4), –3 (5–8), –5 (9–12), Incapacitated (13–16), Dead (21+)
+Wound Penalties: –1 (1–4), –3 (5–8), –5 (9–12), Incapacitated (13–16), Dead (17+)
 
 Abilities: Arabic 5 (taunts), Athletics 5 (distance running), Awareness 3 (smell), Brawl 5 (Bite), Hunt 4 (track by smell), Narixa Caves Lore 3 (regiones), Survival 3 (Narixa caves)
 
@@ -1846,7 +1857,7 @@ Soak: +0
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (19–24), Dead (21+)
+Wound Penalties: –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (19–24), Dead (25+)
 
 Abilities: Area Lore: Narixa Caves 4 (regiones), Athletics (running) 5, Awareness 2 (prey), Brawl 4 (sting), Hunt 4 (rodents), Stealth 4 (stalking prey), Survival 3 (caves)
 
@@ -2700,7 +2711,7 @@ Soak: +10
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties (Man): –1 (1-6), –3 (7-12), –5 (13-18), Incapacitated (19-14)
+Wound Penalties (Man): –1 (1-6), –3 (7-12), –5 (13-18), Incapacitated (19-24)
 
 Wound Penalties (Serpent): –1 (1-7), –3 (8-14), –5 (15-21), Incapacitated (22-28)
 
@@ -5556,7 +5567,7 @@ Soak: +11
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–8), –3 (9–16), –4 (17–24), Incapacitated (25–32), Dead (33+)
+Wound Penalties: –1 (1–8), –3 (9–16), –5 (17–24), Incapacitated (25–32), Dead (33+)
 
 Abilities: Animal Handling 5 (griffons), Area Lore 5 (home territory), Area Lore 3 (gold rich territory), Athletics 7+2 (flight), Awareness 5 (prey), Brawl 8 (claws), Hunt 4 (horses), Second Sight 5 (Illusions), Survival 5 (home terrain).
 
@@ -5638,7 +5649,7 @@ Soak: +1
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–6), –3 (7–2), –5 (13–18), Incapacitated (19–24), Dead (25+)
+Wound Penalties: –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (19–24), Dead (25+)
 
 Abilities: Area Lore 3 (home territory), Athletics 3+2 (flight), Awareness 4 (prey), Brawl 2 (claws), Hunt 2 (horses), Second Sight 1 (Illusions), Survival 3 (home terrain).
 
@@ -5687,7 +5698,7 @@ Soak: +15
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–8), –3 (9–16), –4 (17–24), Incapacitated (25–32), Dead (33+)
+Wound Penalties: –1 (1–8), –3 (9–16), –5 (17–24), Incapacitated (25–32), Dead (33+)
 
 Abilities: Animal Handling 5 (griffons), Area Lore 5 (home territory), Area Lore 3 (gold rich territory), Athletics 7 (running), Awareness 5 (prey), Brawl 8+2\* (horns), Hunt 4 (horses), Second Sight 5 (Illusions), Survival 5 (home terrain).
 
@@ -5764,7 +5775,7 @@ Soak: +3
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–6), –3 (7–2), –5 (13–18), Incapacitated (19–24), Dead (25+)
+Wound Penalties: –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (19–24), Dead (25+)
 
 Abilities: Area Lore 3 (home territory), Athletics 3 (running), Awareness 4 (prey), Brawl 2+2 (claws), Hunt 2 (horses), Second Sight 1 (Illusions), Survival 3 (home terrain).
 

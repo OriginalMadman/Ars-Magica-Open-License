@@ -109,6 +109,13 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 143 | the the palfrey | the palfrey |
 | 144 | are weak (no full stop, Wolf) | are weak. |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 35, 86, 143 | Aeolus, Barcas and Courser: Wound Penalties –5 (16–21) (15 is skipped) | –5 (15–21); Barcas’s “Incapacitated (22+), Dead (29+)” should be Incapacitated (22–28) | this edition |
+| 59 | Cockerel of Virtue (Size –3): Wound Penalties –1 (1–3), –3 (3–4) | –1 (1–2) | this edition |
+
 ### Definitive Edition Differences
 
 Noted only; the text is left as printed.
@@ -1600,7 +1607,7 @@ Combat:
 
 Soak: +3
 
-Wound Penalties: –1 (1–7), –3 (8–14), –5 (16–21), Incapacitated (22–28), Dead (29+)
+Wound Penalties: –1 (1–7), –3 (8–14), –5 (15–21), Incapacitated (22–28), Dead (29+)
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
@@ -3080,7 +3087,7 @@ Soak: 0
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–3), –3 (3–4), –5 (5–6), Incapacitated (7–8), Dead (9+)
+Wound Penalties: –1 (1–2), –3 (3–4), –5 (5–6), Incapacitated (7–8), Dead (9+)
 
 Abilities: Athletics 1 (balancing), Awareness 3 (invisible spirits), Brawl 3 (spurs), Music 3 (crowing), Penetration 4 (Mentem effects), Sense Holiness and Unholiness 3 (invisible spirits)
 
@@ -5035,7 +5042,7 @@ Combat:
 
 Soak: +9
 
-Wound Penalties: –1 (1–7), –3 (8–14), –5 (16–21), Incapacitated (22+), Dead (29+)
+Wound Penalties: –1 (1–7), –3 (8–14), –5 (15–21), Incapacitated (22–28), Dead (29+)
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
@@ -8396,7 +8403,7 @@ Soak: +3
 
 Fatigue Levels: OK, 0/0, –1/–1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–7), –3 (8–14), –5 (16–21), Incapacitated (22–28), Dead (29+)
+Wound Penalties: –1 (1–7), –3 (8–14), –5 (15–21), Incapacitated (22–28), Dead (29+)
 
 Abilities: Athletics 4 (long-distance running), Awareness 3 (noises)
 

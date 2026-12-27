@@ -651,13 +651,13 @@ You are able to feel the presence of good and evil. A Perception + Sense Holines
 
 #### Sense Passions\*
 
-The character can sense the personality and desires of an intelligent being by recognizing and identifying the different shades of tarnish on its soul. A Perception + Sense Passions roll against an Ease Factor of 9 lets her sense the most powerful emotion currently being experienced by the person, and a roll against an Ease Factor of 15 allows her to identify the character's most dominant Personality Trait. The effect must penetrate the target's Magic Resistance if it has any kind of supernatural protection, and since this is a Supernatural Ability, it is affected by auras.
+The character can sense the personality and desires of an intelligent being by recognizing and identifying the different shades of tarnish on its soul. A Perception + Sense Passions roll against an Ease Factor of 9 lets her sense the most powerful emotion currently being experienced by the person, and a roll against an Ease Factor of 15 allows her to identify the person's most dominant Personality Trait. The effect must penetrate the target's Magic Resistance if it has any kind of supernatural protection, and since this is a Supernatural Ability, it is affected by auras.
 
 **SENSE PASSIONS: Stress Die + Perception + Sense Passions + Aura**
 
 Through careful examination, the character can also recognize passions in people within the general area, allowing her to hone in on the most powerful source of emotion within sight, usually the character with the highest (or lowest) Personality Trait. This requires a 12 or better on the Sense Passions roll.
 
-The character can also tell when an aura has a tarnish (see *Realms of Power: The Infernal*, [page 13](<Ars Magica DE - 02. The Order of Hermes.md#page-13>)) or temper (see *Realms of Power: The Divine Revised Edition*, [page 38](<Ars Magica DE - 03. Characters.md#page-38>)) and its type or types by overcoming an Ease Factor of 6.
+The character can also tell when an aura has a tarnish (see *Realms of Power: The Infernal*, [page 13](<../Ars Magica 5e - Realms of Power - The Infernal.md#page-13>)) or temper (see *Realms of Power: The Divine Revised Edition*, [page 38](<../Ars Magica 5e - Realms of Power - The Divine (Revised).md#page-38>)) and its type or types by overcoming an Ease Factor of 6.
 
 By sensing passions, the character can often recognize incorporeal spirits. You may treat Sense Passions as Second Sight when attempting to recognize the presence of invisible or bodiless beings. However, this does not allow her to see through illusions, even illusions of strong emotions, and she cannot actually see the spirits, merely sense their proximity.
 
@@ -706,7 +706,7 @@ This is the Islamic equivalent of Theology: Christian. The major sources for Isl
 *Specialties:* the Qur'an, debates, history, prophets. (Academic)
 
 #### Theology: Judaism\*
-This is the Jewish equivalent of Theology: Christian. The major sources for Jewish theology are the Torah, the Nevi'im, and the Kutuvim.<br>
+This is the Jewish equivalent of Theology: Christian. The major sources for Jewish theology are the Torah, the Nevi'im, and the Ketuvim.<br>
 *Specialties:* the Torah, creation, history, prophecies (Academic)
 
 #### Thrown Weapon

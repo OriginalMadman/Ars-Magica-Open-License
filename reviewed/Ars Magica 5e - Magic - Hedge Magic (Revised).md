@@ -75,6 +75,13 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 125 | Viktar Magic (heading) | Vitkar Magic |
 | 131 | and and | and |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 100 | "Plagued by Angel" used as the name of a Flaw | Plagued by Supernatural Entity (angel) | this edition |
+| 119 | Arno: Wound Penalties –1, –2, –3 | –1, –3, –5 | this edition |
+
 ### Definitive Edition Differences
 
 These are noted only; the text is left as printed.
@@ -5297,7 +5304,7 @@ Warping Score: 0
 
 Confidence Score: 1 (3)
 
-Virtues and Flaws: Priest, Mathematicus of Bologna; Strong Amulet Magic, Tueor; Magicam, Relic, Salutem, Sense Holiness and Unholiness, Social Contacts (minor clergy), Student of the Divine, Well-Traveled; Compassionate, Intervention Prone, Plagued by Angel; Incompatible Hedge Arts (Vulnero & Salutem), Fragile Constitution, No Magic Defenses, Short-Lived Magic, Short-Ranged Magic, Social Handicap (sickly), Vow (celibacy), Warped Magic, Weak Magic
+Virtues and Flaws: Priest, Mathematicus of Bologna; Strong Amulet Magic, Tueor; Magicam, Relic, Salutem, Sense Holiness and Unholiness, Social Contacts (minor clergy), Student of the Divine, Well-Traveled; Compassionate, Intervention Prone, Plagued by Supernatural Entity (angel); Incompatible Hedge Arts (Vulnero & Salutem), Fragile Constitution, No Magic Defenses, Short-Lived Magic, Short-Ranged Magic, Social Handicap (sickly), Vow (celibacy), Warped Magic, Weak Magic
 
 Personality Traits: Kind +3, Curious +2, Shy +1, Brave –1
 
@@ -6145,7 +6152,7 @@ Soak: +8
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–5), –2 (6–10), –3 (11–15), Incapacitated (16–20), Dead (21+)
+Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
 
 Abilities: Awareness 2 (battlefield), Athletics 1 (running), Bargain 1 (domestic goods), Brawl 1 (supernatural foes), Carouse 1 (Saturdays), Craft: Smith 5 (agricultural tools), Folk Ken 2 (festivals), Home Village Lore 3 (supernatural dangers), Second Sight\* 3 (ghosts), Sense Holiness and Unholiness 3 (infernal witches), Single Weapon 5 (club), Speak Italian 5 (commoners)
 

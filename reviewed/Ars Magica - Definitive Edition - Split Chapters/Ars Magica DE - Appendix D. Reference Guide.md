@@ -285,7 +285,7 @@ All combat rolls use stress dice.
   - c. Subtract them to find Attack Advantage. If it's...
     - i. 0 or less, the attack missed. Move on to step 3.
     - ii. 1 or greater, calculate your Damage Total and target's Soak Total.
-  - e. Subtract them, then refer to the Damage Table. Find target's size, then your result on that row. That column's header shows the wound dealt.
+  - d. Subtract them, then refer to the Damage Table. Find target's size, then your result on that row. That column's header shows the wound dealt.
 3. Repeat step 2 for the next highest initiative if they attack.
 4. Once all parties have acted once, return to step 2 for the first party again. Initiative is not re-rolled.
 
@@ -512,7 +512,7 @@ If you're making up a new spell …
 | –1 to –5 | Yes | 2 |
 | –6 to –10 | Yes | 3 |
 | –11 to –15 | No | 4 |
-| –16 or more | No | 5 |
+| –16 or lower | No | 5 |
 
 #### Words and Gestures
 
@@ -565,7 +565,7 @@ If you're making up a new spell …
 
 *p84, p219–220*
 
-**HERMETIC PENETRATION TOTAL:** Casting Total + Penetration Bonus – Spell Level + Aura Modifier
+**HERMETIC PENETRATION TOTAL:** Casting Total + Penetration Bonus – Spell Level
 
 **CREATURE POWER PENETRATION TOTAL:** Might Score – (5 x Might Point cost of the power) + Penetration Bonus + Aura Modifier
 
@@ -922,7 +922,7 @@ FAMILIAR BONDING COST: 1 pawn vis per five levels or fraction of the binding Lab
 - Use standard teaching rules.
 - At least 1 season per year, must extend Parma Magica to cover the apprentice.
 - Opening the Arts takes 1 season, must have a score of 5 or higher in every Art or the apprentice gains a Deficiency in the Art.
-- If the apprentice has a Supernatural Ability, must have Intellego Vim Lab Total at least 5 × score in the Ability, minimum 10 for a Minor Virtue, 30 for Major (10 for a Minor Virtue with no Ability, 10 for a Major). For multiple abilities, add all the scores together. If Lab Total is at least double this level, the ability may be retained or converted into a Hermetic Virtue; otherwise, it is lost.
+- If the apprentice has a Supernatural Ability, must have Intellego Vim Lab Total at least 5 × score in the Ability, minimum 10 for a Minor Virtue, 30 for Major (10 for a Minor Virtue with no Ability, 30 for a Major). For multiple abilities, add all the scores together. If Lab Total is at least double this level, the ability may be retained or converted into a Hermetic Virtue; otherwise, it is lost.
 
 #### Teaching Hermetic Virtues
 
@@ -1030,7 +1030,7 @@ Linked trigger: +3 levels
 | 11    | Modified effect                |
 | 12+   | Roll twice more on this chart. |
 
-**Disaster:** You fail miserably. Consult the following table for the result, depending on the number of zeroes rolled on the botch dice. Suffer the effect for the number you roll and for all lower numbers, unless explicitly told otherwise. For example, an explosion (3) also destroys the creation and inflicts Warping Points on the magus.
+**Disaster:** You fail miserably. Consult the following table for the result, depending on the number of zeroes rolled on the botch dice. Suffer the effect for the number you roll and for all lower numbers, unless explicitly told otherwise. For example, an explosion (4) also destroys the creation and inflicts Warping Points on the magus.
 
 | Zeroes | Result |
 |--------|--------|

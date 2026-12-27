@@ -82,6 +82,12 @@ These are noted only; the text is left as printed.
 - The church-hierarchy diagram on p. 33 is transcribed as a nested list.
 - The maps on pp. 16 and 51 are not included.
 
+### Noted, Not Changed
+
+These are printed as listed: slips whose correction is not certain.
+
+- **p. 98:** The Demon Jaevert is Size +3, but has Wound Penalties –1 (1–8), –3 (9–13), –5 (14–18), Incapacitated (19–23), Dead (24+). For Size +3: –3 (9–16), –5 (17–24), Incapacitated (25–32), Dead (33+).
+
 <!-- p. 1 --><a id="page-1"></a>
 
 <!-- p. 2 --><a id="page-2"></a>

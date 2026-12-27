@@ -72,6 +72,18 @@ The PDF’s font prints some letters with diacritics as blanks. These were resto
 | 132 | ASome | Some |
 | 138 | ears.. | ears. |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 142 | Eastern Unicorn: Wound Penalties –1 (1–9), –3 (10–18), –5 (19–26), Incapacitated (27–34), Dead (35+) | –5 (19–27), Incapacitated (28–36), Dead (37+) | this edition |
+
+### Noted, Not Changed
+
+These are printed as listed: slips whose correction is not certain.
+
+- **p. 38:** Jurfaret is Size 0, but his Wound Penalties (–1 (1–6) … Dead (25+)) are those of Size +1. For Size 0: 1–5, 6–10, 11–15, 16–20, 21+.
+
 <!-- p. 1 --><a id="page-1"></a>
 
 <!-- p. 2 --><a id="page-2"></a>
@@ -5910,7 +5922,7 @@ Soak: +11
 
 Fatigue Levels: OK, 0/0, –1/–1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–9), –3 (10–18), –5 (19–26), Incapacitated (27–34), Dead (35+)
+Wound Penalties: –1 (1–9), –3 (10–18), –5 (19–27), Incapacitated (28–36), Dead (37+)
 
 Abilities: Athletics 3 (running), Awareness 3 (opponents), Brawl 5+2 (horn), Survival 5 (plains)
 

@@ -77,6 +77,13 @@ The earlier v1 markdown had applied the same errata (its river-travel divisors m
 | 133 | visited Sercia | visited Serica |
 | 140 | An ell can be up 45 inches | An ell can be up to 45 inches |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 37 | Virtue called "Merchant Venturer" | Merchant Adventurer (p. 108) | this edition |
+| 49 | Virtue called "Senior Guild Master" | Senior Master (p. 53) | this edition |
+
 ### Definitive Edition Differences
 
 Noted only; the text keeps the printed name and type.
@@ -92,7 +99,6 @@ Noted only; the text keeps the printed name and type.
 - Combat lines “Brawl, Init”, “Dagger, Init” (p. 47) and “Dodge, Init” (p. 48), and the Personality Trait “Brave, +2” (p. 47), normalised to the Definitive Edition form (“Brawl: Init”, “Brave +2”).
 - Diagram captions with explanatory sentences (p. 16 Cologne and Arras, p. 88 European Trade Routes) are kept as inserts; single-word picture labels and letter-spaced map lettering are dropped.
 - **Prices of Goods Table (pp. 141–142):** the last price column is headed “Expensive”, while the text on p. 141 calls that quality “Excellent” (the Covenants quality scale); the book uses “Expensive” elsewhere too (pp. 133, 142), so the heading is left as printed.
-- “Merchant Venturer” (p. 37) and “Senior Guild Master” (p. 49) are left as printed; the Virtues are elsewhere named Merchant Adventurer and Senior Master.
 
 <!-- p. 1 --><a id="page-1"></a>
 
@@ -1094,7 +1100,7 @@ The Wealthy Virtue and Poor Flaw determine how much free time a character has, b
 
 **Lesser:** A merchant with a dozen carts, or a small ship that trades bulk goods locally, earns 40 pounds per year. A guild master who can regularly produce superior quality standard goods or expensive goods also falls in this category, as does a master who has been working for several years at his trade. This level of income may be purchased with the following Social Status Virtues: Guild Master, Merchant, or Senior Master.
 
-**Typical:** A merchant ship chasing rumors of profit across Europe, or the coordinator of a small fleet of ships trading within nearby regions, earns 100 Pounds per year. This level of income may be purchased with the following Social Status Virtues: Factor, Guild Dean, Merchant Venturer, or Senior Master (must be able to make quality items).
+**Typical:** A merchant ship chasing rumors of profit across Europe, or the coordinator of a small fleet of ships trading within nearby regions, earns 100 Pounds per year. This level of income may be purchased with the following Social Status Virtues: Factor, Guild Dean, Merchant Adventurer, or Senior Master (must be able to make quality items).
 
 **Greater:** A merchant house with offices in at least two cities, which ferries many consignments each year, earns 250 Mythic pounds annually. Alternatively, a fleet of up to a dozen ships of varying sizes, which ply profitable routes throughout either the Mediterranean or the Atlantic, suits this band. This level of income may be purchased with the Factor, Capo, or Guild Dean Social Status Virtues, but troupes should seriously consider if a starting character with this level of affluence supports the stories they wish to tell.
 
@@ -1469,7 +1475,7 @@ Argantael tells Doolin that there is a society of wizards who surround themselve
 
 Senior masters have been practicing their craft as masters for ten years or more. They continue to have all of the rights they had as masters, the biggest change being the weight their opinions carry in guild meetings. These are the men to whom other members defer to when faced with perplexing or complicated guild dilemmas.
 
-Senior master characters should be at least thirty-six years old at character generation and have a Craft Ability of 7 or higher. Their Leadership Ability should be half their Craft score, and they should have a score in both Bargain and Guild Lore. They must have the Major Social Status Virtue Senior Guild Master or have achieved their rank through play.
+Senior master characters should be at least thirty-six years old at character generation and have a Craft Ability of 7 or higher. Their Leadership Ability should be half their Craft score, and they should have a score in both Bargain and Guild Lore. They must have the Major Social Status Virtue Senior Master or have achieved their rank through play.
 
 Senior masters have the option of owning more than one workshop, a very lucrative operation if managed correctly. The typical scenario is for a senior master to run one workshop, staffed with journeymen and apprentices, and oversee a second shop that is run by a journeyman foreman. There are several ways that a senior master can obtain an additional workshop. First, he may simply build one if he has his guild’s permission. Or, an expelled master’s workshop could be given to him by the guild. Alternatively, a master fallen on hard times might offer to sell his workshop to a senior master, serving as its foreman for the new owner. Finally, a prosperous senior master could also buy out another master, offering a lucrative sum for his workshop. Character senior masters may effectively operate a number of workshops equal to one half their Leadership score rounded up.
 

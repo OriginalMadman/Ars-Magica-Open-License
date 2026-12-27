@@ -425,7 +425,7 @@ The wooden palisade around the bailey has also been replaced, by a thick stone w
 
 **Tower Keep (requires Castle):** Most tower keeps were built during the twelfth century and are, generally, four stories high and square or rectangular. Entry is via an external stairway to the second floor. The keep is usually topped with crenelated battlements. Newer keeps may be polygonal or, most recently, round in plan.
 
-As an example of size, the two largest keeps of each type in Britain are Pembroke and Colchester. Pembroke is 80 feet high, 53 feet in diameter and has walls 16 feet thick at the base. Colchester's keep is 151 feet long, 111 feet wide and over three stories high. Covenants that have works on this scale, which are relatively simple with Hermetic magic, will awe the local nobility.
+As an example of size, the largest keeps of each type in Britain are Pembroke and Colchester. Pembroke is 80 feet high, 53 feet in diameter and has walls 16 feet thick at the base. Colchester's keep is 151 feet long, 111 feet wide and over three stories high. Covenants that have works on this scale, which are relatively simple with Hermetic magic, will awe the local nobility.
 
 The great tower of the covenant is surrounded by a courtyard, which contains wooden or stone buildings of no tactical value. The courtyard's wall is made of thick stone, and is about thirty feet high. It is topped with a crenelated walk. A small tower, two stories high, defends the gate.
 

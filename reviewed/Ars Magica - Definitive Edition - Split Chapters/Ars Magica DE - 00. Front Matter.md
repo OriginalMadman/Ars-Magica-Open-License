@@ -81,74 +81,123 @@ Source: *DE markdown v1* = the issues list from previous markdown version; *foru
 | 5 | Adventures are occasional interruption in their lives | Adventures are occasional interruptions in their lives | DE markdown v1 |
 | 5 | Stories and Sagas, provides advice | Stories and Sagas, provide advice | DE markdown v1 |
 | 10 | demanding that they taught him | demanding that they teach him | DE markdown v1 |
-| 13 | the Enigma (see page 233) | the Enigma (see page 235) | forum |
+| 13 | the Enigma (see page 233) | the Enigma (see page 235) | forum (archmage) |
 | 16 | voting sigils (see page 314) | voting sigils (see page 224) | DE markdown v1 |
-| 26 | described in the Virtues chapter, page 61 | described in the Virtues and Flaws chapter, page 61 | forum |
-| 30 | see the Magic chapter, page 225 | see the Hermetic Magic chapter, page 225 | forum |
-| 31 | Great Weapons 5 (pole axe); Puissant Ability with Great Weapons | Great Weapon 5 (pole axe); Puissant Ability with Great Weapon | forum |
-| 33 | Theology 2 (status of women) | Theology: Christian 2 (status of women) | forum |
-| 34 | Theology 2 (angelology) | Theology: Christian 2 (angelology) | forum |
-| 35 | Divine Lore 1 (relics) | Dominion Lore 1 (relics) | forum |
+| 26 | described in the Virtues chapter, page 61 | described in the Virtues and Flaws chapter, page 61 | forum (archmage) |
+| 30 | see the Magic chapter, page 225 | see the Hermetic Magic chapter, page 225 | forum (archmage) |
+| 31 | Great Weapons 5 (pole axe); Puissant Ability with Great Weapons | Great Weapon 5 (pole axe); Puissant Ability with Great Weapon | forum (archmage) |
+| 33 | Theology 2 (status of women) | Theology: Christian 2 (status of women) | forum (archmage) |
+| 34 | Theology 2 (angelology) | Theology: Christian 2 (angelology) | forum (archmage) |
+| 34 | Plagued by Angel | Plagued by Supernatural Entity (angel) | Swedish translation |
+| 35 | Divine Lore 1 (relics) | Dominion Lore 1 (relics) | forum (archmage) |
 | 38 | Phantom of the Talking Head | Phantasm of the Talking Head | DE markdown v1 (garin1000) |
-| 39 | Circle of Encompassing Flame | Circle of Encompassing Flames | forum |
+| 39 | Circle of Encompassing Flame | Circle of Encompassing Flames | forum (archmage) |
+| 41 | Plagued by Faerie | Plagued by Supernatural Entity (faerie) | Swedish translation |
+| 44 | two list items numbered 8 (character creation summary) | renumbered 8 to 12 | Swedish translation |
+| 56 | Plagued by an Angel or Supernatural Nuisance | Plagued by Supernatural Entity (angel) or Supernatural Nuisance | Swedish translation |
 | 57 | the following Virtues and Flaws, with a stray "." on the next line | the following Virtues and Flaws: | DE markdown v1 |
-| 67 | Folk Magic missing from the List of Virtues | added under Supernatural, Minor | DE markdown v1, forum |
+| 61 | Plagued by Demon as a Flaw | Plagued by Supernatural Entity (demon) as a Flaw | Swedish translation |
+| 65 | Turb Trained, Lupus, Ineslemen, Rosh Beth Din and Gabai missing from the social statuses by culture | added under All Cultures, Western Christendom, North Africa and (the last two) Jewish | Swedish translation |
+| 67 | Folk Magic missing from the List of Virtues | added under Supernatural, Minor | DE markdown v1, forum (caribet) |
+| 67 | Minor Enchantments missing from the List of Virtues | added under Supernatural, Minor | Swedish translation |
+| 68 | Lupus and Turb Trained missing from the List of Virtues | added under Social Status, Minor | Swedish translation |
 | 73 | wa- THEH-i-qee | wa-THEH-i-qee | DE markdown v1 |
 | 76 | The character many learn | The character may learn | DE markdown v1 |
-| 82 | Divine Lore cannot be used | Dominion Lore cannot be used | forum |
+| 82 | Divine Lore cannot be used | Dominion Lore cannot be used | forum (archmage) |
 | 116 | Life- Linked Spontaneous Magic | Life-Linked Spontaneous Magic | DE markdown v1 |
-| 117 | Broken Vessel listed under Supernatural, Major | moved to Supernatural, Minor, as in its entry (p. 121) | forum |
-| 118 | Folk Magic listed among the Flaws | removed (it is a Virtue) | DE markdown v1 (garin1000), forum |
-| 122 | Church Upbringing: or Theology | or Theology: Christian | forum |
-| 125 | Deficient Form: the actual value of the Technique, before halving | the actual value of the Form, before halving | forum |
+| 117 | Broken Vessel listed under Supernatural, Major | moved to Supernatural, Minor, as in its entry (p. 121) | forum (archmage) |
+| 117 | Bound to (Role) Role listed under Supernatural, Major | moved to Supernatural, Minor, as in its entry (p. 121) | Swedish translation |
+| 118 | Folk Magic listed among the Flaws | removed (it is a Virtue) | DE markdown v1 (garin1000), forum (caribet) |
+| 118 | Weak Personality listed under Story, Minor | moved to Personality, Minor, as in its entry (p. 153) | Swedish translation |
+| 122 | Church Upbringing: or Theology | or Theology: Christian | forum (archmage) |
+| 125 | Deficient Form: the actual value of the Technique, before halving | the actual value of the Form, before halving | forum (archmage) |
+| 127 | be Plagued by Demons or Susceptible to the Infernal | have Plagued by Supernatural Entity (demon) or Susceptibility to Infernal Power | Swedish translation |
 | 144 | Servant of the (Land): the Minor Personality Flaw: Prohibition | the Minor Supernatural Flaw: Prohibition (Prohibition is Minor, Supernatural, p. 142) | Swedish translation |
+| 148 | demons, or divine beings … the Divine or the Infernal realms, respectively | the Infernal or the Divine realms, respectively | Swedish translation |
 | 164 | (a kind of (Organization) Lore)) | (a kind of (Organization) Lore) | DE markdown v1 |
+| 171 | identify the character's most dominant Personality Trait | the person's (the one sensed) | Swedish translation |
+| 172 | the Kutuvim | the Ketuvim | Swedish translation |
 | 183 | Reptuation | Reputation | DE markdown v1 |
+| 183 | the two largest keeps of each type | the largest keeps of each type (one of each is named) | Swedish translation |
 | 199 | obedentiaries | obedientiaries | DE markdown v1 |
+| 213, 544 | Ritual casting table: –16 or more | –16 or lower | Swedish translation |
+| 230 | New Flaw: major (if 10 Warping Points or above) | major (if more than ten Warping Points), as for the new Virtue; 7 to 10 is Minor | Swedish translation |
 | 232 | rolls a 2,for a total of 3,and | rolls a 2, for a total of 3, and | DE markdown v1 |
+| 232 | Certamen example: a final advantage of 2 points | 5 points (Carolus's Intelligence 2 + Penetration 1 + Attack Advantage 8 = 11, – Resistance 6) | Swedish translation |
 | 236 | Script Bonus: +15: | Script Bonus: +15 | DE markdown v1 |
+| 240 | Breath of the Open Sky (ReAu40) | CrAu40 (p. 327) | Swedish translation |
 | 243 | spell. additional spells may be added | spell. Additional spells may be added | DE markdown v1 |
 | 243 | Dismiss casting tool.The casting tool | Dismiss casting tool. The casting tool | DE markdown v1 |
 | 246 | Easer Factor (table header) | Ease Factor | this edition |
 | 263 | Casting Tablets table placed inside a sentence | sentence joined, table placed after it | DE markdown v1, forum |
-| 270 | the guidelines in the Character Creation chapter (page 25) | the guidelines in the Characters chapter (page 25) | forum |
+| 270 | the guidelines in the Character Creation chapter (page 25) | the guidelines in the Characters chapter (page 25) | forum (archmage) |
 | 275 | Extraordinary Results: heading taken into the insert, so the text jumps | text flow restored (confirmed by David Chart) | DE markdown v1, forum |
+| 275, 549 | an explosion (3) | an explosion (4), as in the table | Swedish translation |
 | 277 | Curse of Circe (page 334) | Curse of Circe (page 335) | forum |
 | 279 | Having deciding | Having decided | DE markdown v1 |
 | 279 | your must add it again | you must add it again | DE markdown v1 |
+| 294 | see The Standard Hermetic Laboratory, earlier (no such section) | see Creating a Laboratory, page 250 | Swedish translation |
 | 296 | there is an another regio level | there is another regio level | DE markdown v1 |
+| 305 | avoided by staying upwind of the sensor | staying downwind | Swedish translation |
 | 306 | equal to or less than or equal to its level | equal to or less than its level | DE markdown v1 |
-| 312 | Curse of Circe on page 334 | Curse of Circe on page 335 | forum |
+| 312 | Curse of Circe on page 334 | Curse of Circe on page 335 | forum (archmage) |
+| 314 | The Falcon's Hood (PeAn 20) | PeAn 25 (p. 319) | Swedish translation |
+| 314 | "Ritual Spells" on page 213 | page 311 | Swedish translation |
 | 316 | Image of the Beast: R: Arc D: Mom, T: Ind | R: Arc, D: Mom, T: Ind | DE markdown v1 |
-| 318 | (Base: 4, +2 Voice, +2 Sun) | (Base 4, +2 Voice, +2 Sun) | forum |
+| 317 | Transformation of the Ravenous Beast to the Torpid Toad (MuAn 30) | MuAn 25 (p. 318) | Swedish translation |
+| 318 | (Base: 4, +2 Voice, +2 Sun) | (Base 4, +2 Voice, +2 Sun) | forum (archmage) |
 | 325 | Creo Auram Guidelines: last bullets indented under Level 25 | set as general notes | DE markdown v1 |
 | 335 | one pint for every pound of the your weight | one pint for every pound of your weight | this edition |
 | 339 | LEVEL 20 heading missing before Bridge of Wood | heading restored | DE markdown v1 (Jason Tondro) |
-| 363 | Trackless Step: D: Special | D: Spec | forum |
+| 339 | (Base 1, … about 6 miles across: closing parenthesis missing | added | Swedish translation |
+| 360 | LEVEL 30 heading printed twice | second heading removed | Swedish translation |
+| 360 | The targets below are for changing dirt | The guidelines below are for changing dirt | Swedish translation |
+| 362 | Ward against Faeries of the Mountain: design line missing | (Base effect), as for Ward against Faeries of the Wood (p. 342) | Swedish translation |
+| 363 | Trackless Step: D: Special | D: Spec | forum (archmage) |
 | 365 | less then the magnitude of the guideline | less than the magnitude of the guideline | DE markdown v1 |
+| 370 | Wizard's Vigil: design line missing | (Base effect, +2 Sun), from Wizard's Communion (p. 369) | Swedish translation |
+| 370 | Masking the Odor of Magic: twice the level of this spell – 5 | twice (the level of this spell – 5), as the example and the guideline need | Swedish translation |
 | 372 | equal to or less than or equal to the level of the spell | equal to or less than the level of the spell | DE markdown v1 |
 | 375 | Advancement table header ABILITY | ABILITY To Buy | DE markdown v1 |
 | 383 | +3 for Enchanting Music (Shapeshifter example) | +3 for Shapeshifter | DE markdown v1 |
+| 387 | Initiation succeeds if the total is higher than the required target level | equals or exceeds (compare pp. 388, 389) | Swedish translation |
 | 388 | for a previous Initiation), reduce | for a previous Initiation, reduce | DE markdown v1 |
+| 388 | Initiation Total does not exceed the Target Level | is lower than the Target Level (compare the rule just before) | Swedish translation |
 | 399 | Paul, Gerard,and Ignatio | Paul, Gerard, and Ignatio | DE markdown v1 |
 | 401 | Fist: This is includes | Fist: This includes | DE markdown v1 |
 | 427 | 23–50 ton | 23–50 tons | DE markdown v1 |
-| 432 | Accomplished Flier, Fast Flier | Accomplished Flyer, Fast Flyer (the Qualities on pp. 438–439) | forum |
+| 432 | Accomplished Flier, Fast Flier | Accomplished Flyer, Fast Flyer (the Qualities on pp. 438–439) | forum (archmage) |
 | 432 | Non- combatant | Non-combatant | DE markdown v1 |
 | 432 | Courser Wound Penalties: –5 (16–21) | –5 (15–21) (the printed ranges skip 15) | Swedish translation |
-| 443 | Ignem Resistance (solar heat) 4 | Ignem Resistance 4 (solar heat) | forum |
+| 443 | Ignem Resistance (solar heat) 4 | Ignem Resistance 4 (solar heat) | forum (archmage) |
 | 446 | Augury,varies | Augury, varies | DE markdown v1 |
 | 448 | a level of less then 40 | a level of less than 40 | this edition |
+| 448 | Honos Wound Penalties: –5 (11–20), Incapacitated (21–25), Banished (26+) | –5 (11–15), Banished (16+) (Size 0; the other Daimons go straight to Banished) | Swedish translation |
+| 450 | from atomas | from atomos | Swedish translation |
+| 454 | A Water Elemental: Drown, Init +0 | Init –6 (Qik – 2, p. 453; Qik –4) | Swedish translation |
 | 455 | devastating if roused.. | devastating if roused. | DE markdown v1 |
-| 457, 465, 491, 492 | Divine Lore | Dominion Lore | forum |
+| 457, 465, 491, 492 | Divine Lore | Dominion Lore | forum (archmage) |
+| 468 | Faerie Knight (Size +1) Wound Penalties: Incapacitated (19–25), Dead (26+) | Incapacitated (19–24), Dead (25+) | Swedish translation |
 | 472 | Wolf Mount Wound Penalties: –3 (8–16) | –3 (9–16) (the printed ranges overlap at 8) | Swedish translation |
+| 472 | Valkyrie: Faerie Might: 20 | 20 (Corpus), as in the index | this edition |
+| 473 | Great Lezi table, Size +1: Incapacitated 19–25, Dead 26+ | 19–24, 25+ | Swedish translation |
+| 480 | Bartholomew: Coagulation, 3 points | 5 points (1 per 10 Might, p. 475; Might 50) | Swedish translation |
+| 482 | the Story Flaw Plagued by a Demon | Plagued by Supernatural Entity (demon) | Swedish translation |
+| 484 | Circular Ward Against Demons of 30th level is needed to stop Fimus | 15th level (Might 10, treated as one and a half times) | Swedish translation |
+| 485 | Michael: Coagulation, 3 points | 1 point (Might 10) | Swedish translation |
+| 486 | Polandrus: Coagulation, 3 points | 2 points (Might 20) | Swedish translation |
 | 488 | Demonic Steed Fatigue levels: OK, 0/0, /0/0, –2, –4 | OK, 0/0, 0/0, –2, –4 (a horse's OK, 0/0, –1/–1, –3, –5 with Enduring Constitution) | Swedish translation |
+| 492 | the Plagued by Angel Story Flaw | Plagued by Supernatural Entity (angel) | Swedish translation |
+| 514 | Political Success: Matilda of Tuscany: | final colon removed | Swedish translation |
 | 528 | should probably be made reclassified or made more effective | should probably be reclassified or made more effective | forum |
 | 542 | shows the wound delt | shows the wound dealt | this edition |
+| 542 | Combat summary list runs a, b, c, e | e changed to d | Swedish translation |
 | 544 | 1 pawn of vis per per spell magnitude | 1 pawn of vis per spell magnitude | DE markdown v1 |
+| 545 | Hermetic Penetration Total: … – Spell Level + Aura Modifier | "+ Aura Modifier" removed (already in the Casting Score; compare p. 215) | Swedish translation |
 | 546 | accomodate | accommodate | DE markdown v1 |
 | 548 | Lesser Enchanted Device::, Charged Items:: | single colons | DE markdown v1 |
-| 550 | Curse of Circe (p131/p334) | Curse of Circe (p131/p335) | forum |
+| 548 | 10 for a Minor Virtue with no Ability, 10 for a Major | 30 for a Major (p. 271) | Swedish translation |
+| 550 | Curse of Circe (p131/p334) | Curse of Circe (p131/p335) | forum (archmage) |
 
 ### Style and Consistency Changes
 
@@ -170,13 +219,13 @@ Source: *DE markdown v1* = the issues list from previous markdown version; *foru
 
 | Page | Original | Corrected | Source |
 | --- | --- | --- | --- |
-| 553 | Curse Of Circe (MuCo 30) … 334 | 335 | forum |
+| 553 | Curse Of Circe (MuCo 30) … 334 | 335 | forum (archmage) |
 | 557 | Gabriel, the Archangel of Prophecy … 455 | 489 | Swedish translation |
 | 557 | Ghostly Warder … 489 | 457 | this edition |
 | 558 | Arcane Lore (Ability) … 70 | Arcane Lore (Virtue) … 70 | DE markdown v1 |
 | 559 | Casting Tablet … 180 | 180, 263 (the rules are on p. 263) | DE markdown v1 |
 | 561 | Enchanting (Ability) (Ability) missing | added, 164 | DE markdown v1 |
-| 561 | Familiar with the Fae (Virtue) | Familiarity with the Fae (Virtue) | forum |
+| 561 | Familiar with the Fae (Virtue) | Familiarity with the Fae (Virtue) | forum (archmage) |
 | 561 | Finesse (Ability) … 165 | 165, 208 | DE markdown v1 |
 | 562 | Corrupt Beasts … 486 filed under Infernal Aura | moved to its place under C | DE markdown v1 |
 | 564 | Magic Creatures: Jinn … 422 | 442 | DE markdown v1 |
@@ -197,13 +246,13 @@ These are printed as listed. They are rules or content questions with no ruling 
 - pp. 31–43: the templates mix semicolons and commas in Virtues and Flaws. This is deliberate: special; social status; Major Virtues; Minor Virtues; Major Flaws; Minor Flaws.
 - pp. 40, 52, 53: Hermetic Prestige now gives a Reputation of 4 (p. 85), but the examples still show 3.
 - p. 51 (and p. 53): the Darius example still applies 2 Warping Points per year after Gauntlet, a rule no longer in the book.
+- p. 51: the Darius example spends "30 exp to raise Creo to 10", but from Creo 5 that gives 9; 10 would cost 40. In the 5th edition *Core Rules* the total works with 40 (20 exp are left at the end), so "30" was a slip there; here 30 exp are left and a spell was added, so the total works only with 30, while the final sheet (p. 53) has Creo 10. (Swedish translation)
 - p. 65: "Mazdean Priest" is offered as a social status under North Africa, while p. 97 places Mazdean communities mostly in Persia.
 - pp. 65, 68, 112, 567: "Templar Confrere/Consoeur" in the lists, "Templar Confrere or Consoeur" in the entry and index.
 - p. 69, p. 442: "mu'adhdhin" and "mua'addhin".
 - p. 96: "A marshal may overseen other specialists" (probably "oversee").
 - p. 116: Wisdom from Ignorance (Sufis) names generic "Theology" (probably Theology: Islam).
 - pp. 117, 147: "True Love (NPC)" in the List of Flaws, "True Love" as the entry heading and in the index.
-- pp. 118, 153: Weak Personality is listed under Story, Minor but its entry says Minor, Personality.
 - p. 148: "or it require a very public act".
 - p. 179: "a group of buildings in a clearing in forest".
 - p. 189: "the Quaesitores may take an interest it".
@@ -216,14 +265,16 @@ These are printed as listed. They are rules or content questions with no ruling 
 - p. 324: Push of the Gentle Wave "D: Conc T: Ind"; p. 357: Call to Slumber "R: Voice D: Mom" (missing commas).
 - p. 328: Fog of Confusion is correct at Base 2, but its design line does not show the one-magnitude reduction for changing a single property of air.
 - p. 358: "those have who gone straight to heaven".
+- p. 360: Dream of the Mind That Sits is level 50 with a Creo requisite. It comes from *Houses of Hermes: True Lineages* (p. 74), where the official errata deleted the requisite and lowered the level to 45; the errata was not carried over. Reported on the Atlas Games forum by mad_irishman.
 - p. 362: *Arguable:* the Rego Terram guidelines for hurling a projectile come from *Houses of Hermes: Societates* (p. 38), where they follow the sentence "When Rego Terram spells are used to throw stones, the damage inflicted is limited by the level of the spell." That sentence was not carried over, so the guidelines no longer say that the damage is a limit set by the level. Reported on the Ars Magica Discord by callen.
 - p. 368: *Arguable:* in the box Muto Vim Spells & Enchanted Devices, the paragraph on an ally activating the item ends by repeating the Intelligence + Concentration roll against Ease Factor 9 from the paragraph before. The rules on p. 368 ask for that roll only when one magus casts both spells; for another magus’s spell they require co-operation or fast-casting. It looks like a copying slip, carried over from *Hermetic Projects* (p. 100). Reported on the Ars Magica Discord by Dr. Sobek.
 - p. 385: "at least equal to level of the Lab Text".
 - p. 395: "Polandrus fighting with his teeth".
 - p. 435 and p. 441: the Wolf's characteristics differ between the bestiary entry and the Shapechangers example. Atlas staff acknowledged the discrepancy without a ruling. The p. 435 Wolf also has Hardy but lists Survival 3 and Athletics 5.
 - p. 446: "can only to a maximum of +3".
+- p. 446: "Discorporation, varies, 1 point" gives two costs (probably 1 point). (Swedish translation)
 - p. 454: "Chill Touch, 2 point".
-- p. 472: the Valkyrie's "Faerie Might: 20" has no Form (the index gives Corpus).
+- p. 488: "Ferocity Score: 1 (3 points)" is what the Ferocity Virtue gives (p. 80); the other animals in this book print it as Confidence Score. (Swedish translation)
 - pp. 490–492: the angels have generic "Theology".
 - p. 524: "enforce a myriad rules" is correct as printed (David Chart).
 - p. 532: "the twelfth of thirteenth centuries" (probably "and").

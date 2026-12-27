@@ -81,74 +81,123 @@ Source: *DE markdown v1* = the issues list from previous markdown version; *foru
 | 5 | Adventures are occasional interruption in their lives | Adventures are occasional interruptions in their lives | DE markdown v1 |
 | 5 | Stories and Sagas, provides advice | Stories and Sagas, provide advice | DE markdown v1 |
 | 10 | demanding that they taught him | demanding that they teach him | DE markdown v1 |
-| 13 | the Enigma (see page 233) | the Enigma (see page 235) | forum |
+| 13 | the Enigma (see page 233) | the Enigma (see page 235) | forum (archmage) |
 | 16 | voting sigils (see page 314) | voting sigils (see page 224) | DE markdown v1 |
-| 26 | described in the Virtues chapter, page 61 | described in the Virtues and Flaws chapter, page 61 | forum |
-| 30 | see the Magic chapter, page 225 | see the Hermetic Magic chapter, page 225 | forum |
-| 31 | Great Weapons 5 (pole axe); Puissant Ability with Great Weapons | Great Weapon 5 (pole axe); Puissant Ability with Great Weapon | forum |
-| 33 | Theology 2 (status of women) | Theology: Christian 2 (status of women) | forum |
-| 34 | Theology 2 (angelology) | Theology: Christian 2 (angelology) | forum |
-| 35 | Divine Lore 1 (relics) | Dominion Lore 1 (relics) | forum |
+| 26 | described in the Virtues chapter, page 61 | described in the Virtues and Flaws chapter, page 61 | forum (archmage) |
+| 30 | see the Magic chapter, page 225 | see the Hermetic Magic chapter, page 225 | forum (archmage) |
+| 31 | Great Weapons 5 (pole axe); Puissant Ability with Great Weapons | Great Weapon 5 (pole axe); Puissant Ability with Great Weapon | forum (archmage) |
+| 33 | Theology 2 (status of women) | Theology: Christian 2 (status of women) | forum (archmage) |
+| 34 | Theology 2 (angelology) | Theology: Christian 2 (angelology) | forum (archmage) |
+| 34 | Plagued by Angel | Plagued by Supernatural Entity (angel) | Swedish translation |
+| 35 | Divine Lore 1 (relics) | Dominion Lore 1 (relics) | forum (archmage) |
 | 38 | Phantom of the Talking Head | Phantasm of the Talking Head | DE markdown v1 (garin1000) |
-| 39 | Circle of Encompassing Flame | Circle of Encompassing Flames | forum |
+| 39 | Circle of Encompassing Flame | Circle of Encompassing Flames | forum (archmage) |
+| 41 | Plagued by Faerie | Plagued by Supernatural Entity (faerie) | Swedish translation |
+| 44 | two list items numbered 8 (character creation summary) | renumbered 8 to 12 | Swedish translation |
+| 56 | Plagued by an Angel or Supernatural Nuisance | Plagued by Supernatural Entity (angel) or Supernatural Nuisance | Swedish translation |
 | 57 | the following Virtues and Flaws, with a stray "." on the next line | the following Virtues and Flaws: | DE markdown v1 |
-| 67 | Folk Magic missing from the List of Virtues | added under Supernatural, Minor | DE markdown v1, forum |
+| 61 | Plagued by Demon as a Flaw | Plagued by Supernatural Entity (demon) as a Flaw | Swedish translation |
+| 65 | Turb Trained, Lupus, Ineslemen, Rosh Beth Din and Gabai missing from the social statuses by culture | added under All Cultures, Western Christendom, North Africa and (the last two) Jewish | Swedish translation |
+| 67 | Folk Magic missing from the List of Virtues | added under Supernatural, Minor | DE markdown v1, forum (caribet) |
+| 67 | Minor Enchantments missing from the List of Virtues | added under Supernatural, Minor | Swedish translation |
+| 68 | Lupus and Turb Trained missing from the List of Virtues | added under Social Status, Minor | Swedish translation |
 | 73 | wa- THEH-i-qee | wa-THEH-i-qee | DE markdown v1 |
 | 76 | The character many learn | The character may learn | DE markdown v1 |
-| 82 | Divine Lore cannot be used | Dominion Lore cannot be used | forum |
+| 82 | Divine Lore cannot be used | Dominion Lore cannot be used | forum (archmage) |
 | 116 | Life- Linked Spontaneous Magic | Life-Linked Spontaneous Magic | DE markdown v1 |
-| 117 | Broken Vessel listed under Supernatural, Major | moved to Supernatural, Minor, as in its entry (p. 121) | forum |
-| 118 | Folk Magic listed among the Flaws | removed (it is a Virtue) | DE markdown v1 (garin1000), forum |
-| 122 | Church Upbringing: or Theology | or Theology: Christian | forum |
-| 125 | Deficient Form: the actual value of the Technique, before halving | the actual value of the Form, before halving | forum |
+| 117 | Broken Vessel listed under Supernatural, Major | moved to Supernatural, Minor, as in its entry (p. 121) | forum (archmage) |
+| 117 | Bound to (Role) Role listed under Supernatural, Major | moved to Supernatural, Minor, as in its entry (p. 121) | Swedish translation |
+| 118 | Folk Magic listed among the Flaws | removed (it is a Virtue) | DE markdown v1 (garin1000), forum (caribet) |
+| 118 | Weak Personality listed under Story, Minor | moved to Personality, Minor, as in its entry (p. 153) | Swedish translation |
+| 122 | Church Upbringing: or Theology | or Theology: Christian | forum (archmage) |
+| 125 | Deficient Form: the actual value of the Technique, before halving | the actual value of the Form, before halving | forum (archmage) |
+| 127 | be Plagued by Demons or Susceptible to the Infernal | have Plagued by Supernatural Entity (demon) or Susceptibility to Infernal Power | Swedish translation |
 | 144 | Servant of the (Land): the Minor Personality Flaw: Prohibition | the Minor Supernatural Flaw: Prohibition (Prohibition is Minor, Supernatural, p. 142) | Swedish translation |
+| 148 | demons, or divine beings … the Divine or the Infernal realms, respectively | the Infernal or the Divine realms, respectively | Swedish translation |
 | 164 | (a kind of (Organization) Lore)) | (a kind of (Organization) Lore) | DE markdown v1 |
+| 171 | identify the character's most dominant Personality Trait | the person's (the one sensed) | Swedish translation |
+| 172 | the Kutuvim | the Ketuvim | Swedish translation |
 | 183 | Reptuation | Reputation | DE markdown v1 |
+| 183 | the two largest keeps of each type | the largest keeps of each type (one of each is named) | Swedish translation |
 | 199 | obedentiaries | obedientiaries | DE markdown v1 |
+| 213, 544 | Ritual casting table: –16 or more | –16 or lower | Swedish translation |
+| 230 | New Flaw: major (if 10 Warping Points or above) | major (if more than ten Warping Points), as for the new Virtue; 7 to 10 is Minor | Swedish translation |
 | 232 | rolls a 2,for a total of 3,and | rolls a 2, for a total of 3, and | DE markdown v1 |
+| 232 | Certamen example: a final advantage of 2 points | 5 points (Carolus's Intelligence 2 + Penetration 1 + Attack Advantage 8 = 11, – Resistance 6) | Swedish translation |
 | 236 | Script Bonus: +15: | Script Bonus: +15 | DE markdown v1 |
+| 240 | Breath of the Open Sky (ReAu40) | CrAu40 (p. 327) | Swedish translation |
 | 243 | spell. additional spells may be added | spell. Additional spells may be added | DE markdown v1 |
 | 243 | Dismiss casting tool.The casting tool | Dismiss casting tool. The casting tool | DE markdown v1 |
 | 246 | Easer Factor (table header) | Ease Factor | this edition |
 | 263 | Casting Tablets table placed inside a sentence | sentence joined, table placed after it | DE markdown v1, forum |
-| 270 | the guidelines in the Character Creation chapter (page 25) | the guidelines in the Characters chapter (page 25) | forum |
+| 270 | the guidelines in the Character Creation chapter (page 25) | the guidelines in the Characters chapter (page 25) | forum (archmage) |
 | 275 | Extraordinary Results: heading taken into the insert, so the text jumps | text flow restored (confirmed by David Chart) | DE markdown v1, forum |
+| 275, 549 | an explosion (3) | an explosion (4), as in the table | Swedish translation |
 | 277 | Curse of Circe (page 334) | Curse of Circe (page 335) | forum |
 | 279 | Having deciding | Having decided | DE markdown v1 |
 | 279 | your must add it again | you must add it again | DE markdown v1 |
+| 294 | see The Standard Hermetic Laboratory, earlier (no such section) | see Creating a Laboratory, page 250 | Swedish translation |
 | 296 | there is an another regio level | there is another regio level | DE markdown v1 |
+| 305 | avoided by staying upwind of the sensor | staying downwind | Swedish translation |
 | 306 | equal to or less than or equal to its level | equal to or less than its level | DE markdown v1 |
-| 312 | Curse of Circe on page 334 | Curse of Circe on page 335 | forum |
+| 312 | Curse of Circe on page 334 | Curse of Circe on page 335 | forum (archmage) |
+| 314 | The Falcon's Hood (PeAn 20) | PeAn 25 (p. 319) | Swedish translation |
+| 314 | "Ritual Spells" on page 213 | page 311 | Swedish translation |
 | 316 | Image of the Beast: R: Arc D: Mom, T: Ind | R: Arc, D: Mom, T: Ind | DE markdown v1 |
-| 318 | (Base: 4, +2 Voice, +2 Sun) | (Base 4, +2 Voice, +2 Sun) | forum |
+| 317 | Transformation of the Ravenous Beast to the Torpid Toad (MuAn 30) | MuAn 25 (p. 318) | Swedish translation |
+| 318 | (Base: 4, +2 Voice, +2 Sun) | (Base 4, +2 Voice, +2 Sun) | forum (archmage) |
 | 325 | Creo Auram Guidelines: last bullets indented under Level 25 | set as general notes | DE markdown v1 |
 | 335 | one pint for every pound of the your weight | one pint for every pound of your weight | this edition |
 | 339 | LEVEL 20 heading missing before Bridge of Wood | heading restored | DE markdown v1 (Jason Tondro) |
-| 363 | Trackless Step: D: Special | D: Spec | forum |
+| 339 | (Base 1, … about 6 miles across: closing parenthesis missing | added | Swedish translation |
+| 360 | LEVEL 30 heading printed twice | second heading removed | Swedish translation |
+| 360 | The targets below are for changing dirt | The guidelines below are for changing dirt | Swedish translation |
+| 362 | Ward against Faeries of the Mountain: design line missing | (Base effect), as for Ward against Faeries of the Wood (p. 342) | Swedish translation |
+| 363 | Trackless Step: D: Special | D: Spec | forum (archmage) |
 | 365 | less then the magnitude of the guideline | less than the magnitude of the guideline | DE markdown v1 |
+| 370 | Wizard's Vigil: design line missing | (Base effect, +2 Sun), from Wizard's Communion (p. 369) | Swedish translation |
+| 370 | Masking the Odor of Magic: twice the level of this spell – 5 | twice (the level of this spell – 5), as the example and the guideline need | Swedish translation |
 | 372 | equal to or less than or equal to the level of the spell | equal to or less than the level of the spell | DE markdown v1 |
 | 375 | Advancement table header ABILITY | ABILITY To Buy | DE markdown v1 |
 | 383 | +3 for Enchanting Music (Shapeshifter example) | +3 for Shapeshifter | DE markdown v1 |
+| 387 | Initiation succeeds if the total is higher than the required target level | equals or exceeds (compare pp. 388, 389) | Swedish translation |
 | 388 | for a previous Initiation), reduce | for a previous Initiation, reduce | DE markdown v1 |
+| 388 | Initiation Total does not exceed the Target Level | is lower than the Target Level (compare the rule just before) | Swedish translation |
 | 399 | Paul, Gerard,and Ignatio | Paul, Gerard, and Ignatio | DE markdown v1 |
 | 401 | Fist: This is includes | Fist: This includes | DE markdown v1 |
 | 427 | 23–50 ton | 23–50 tons | DE markdown v1 |
-| 432 | Accomplished Flier, Fast Flier | Accomplished Flyer, Fast Flyer (the Qualities on pp. 438–439) | forum |
+| 432 | Accomplished Flier, Fast Flier | Accomplished Flyer, Fast Flyer (the Qualities on pp. 438–439) | forum (archmage) |
 | 432 | Non- combatant | Non-combatant | DE markdown v1 |
 | 432 | Courser Wound Penalties: –5 (16–21) | –5 (15–21) (the printed ranges skip 15) | Swedish translation |
-| 443 | Ignem Resistance (solar heat) 4 | Ignem Resistance 4 (solar heat) | forum |
+| 443 | Ignem Resistance (solar heat) 4 | Ignem Resistance 4 (solar heat) | forum (archmage) |
 | 446 | Augury,varies | Augury, varies | DE markdown v1 |
 | 448 | a level of less then 40 | a level of less than 40 | this edition |
+| 448 | Honos Wound Penalties: –5 (11–20), Incapacitated (21–25), Banished (26+) | –5 (11–15), Banished (16+) (Size 0; the other Daimons go straight to Banished) | Swedish translation |
+| 450 | from atomas | from atomos | Swedish translation |
+| 454 | A Water Elemental: Drown, Init +0 | Init –6 (Qik – 2, p. 453; Qik –4) | Swedish translation |
 | 455 | devastating if roused.. | devastating if roused. | DE markdown v1 |
-| 457, 465, 491, 492 | Divine Lore | Dominion Lore | forum |
+| 457, 465, 491, 492 | Divine Lore | Dominion Lore | forum (archmage) |
+| 468 | Faerie Knight (Size +1) Wound Penalties: Incapacitated (19–25), Dead (26+) | Incapacitated (19–24), Dead (25+) | Swedish translation |
 | 472 | Wolf Mount Wound Penalties: –3 (8–16) | –3 (9–16) (the printed ranges overlap at 8) | Swedish translation |
+| 472 | Valkyrie: Faerie Might: 20 | 20 (Corpus), as in the index | this edition |
+| 473 | Great Lezi table, Size +1: Incapacitated 19–25, Dead 26+ | 19–24, 25+ | Swedish translation |
+| 480 | Bartholomew: Coagulation, 3 points | 5 points (1 per 10 Might, p. 475; Might 50) | Swedish translation |
+| 482 | the Story Flaw Plagued by a Demon | Plagued by Supernatural Entity (demon) | Swedish translation |
+| 484 | Circular Ward Against Demons of 30th level is needed to stop Fimus | 15th level (Might 10, treated as one and a half times) | Swedish translation |
+| 485 | Michael: Coagulation, 3 points | 1 point (Might 10) | Swedish translation |
+| 486 | Polandrus: Coagulation, 3 points | 2 points (Might 20) | Swedish translation |
 | 488 | Demonic Steed Fatigue levels: OK, 0/0, /0/0, –2, –4 | OK, 0/0, 0/0, –2, –4 (a horse's OK, 0/0, –1/–1, –3, –5 with Enduring Constitution) | Swedish translation |
+| 492 | the Plagued by Angel Story Flaw | Plagued by Supernatural Entity (angel) | Swedish translation |
+| 514 | Political Success: Matilda of Tuscany: | final colon removed | Swedish translation |
 | 528 | should probably be made reclassified or made more effective | should probably be reclassified or made more effective | forum |
 | 542 | shows the wound delt | shows the wound dealt | this edition |
+| 542 | Combat summary list runs a, b, c, e | e changed to d | Swedish translation |
 | 544 | 1 pawn of vis per per spell magnitude | 1 pawn of vis per spell magnitude | DE markdown v1 |
+| 545 | Hermetic Penetration Total: … – Spell Level + Aura Modifier | "+ Aura Modifier" removed (already in the Casting Score; compare p. 215) | Swedish translation |
 | 546 | accomodate | accommodate | DE markdown v1 |
 | 548 | Lesser Enchanted Device::, Charged Items:: | single colons | DE markdown v1 |
-| 550 | Curse of Circe (p131/p334) | Curse of Circe (p131/p335) | forum |
+| 548 | 10 for a Minor Virtue with no Ability, 10 for a Major | 30 for a Major (p. 271) | Swedish translation |
+| 550 | Curse of Circe (p131/p334) | Curse of Circe (p131/p335) | forum (archmage) |
 
 ### Style and Consistency Changes
 
@@ -170,13 +219,13 @@ Source: *DE markdown v1* = the issues list from previous markdown version; *foru
 
 | Page | Original | Corrected | Source |
 | --- | --- | --- | --- |
-| 553 | Curse Of Circe (MuCo 30) … 334 | 335 | forum |
+| 553 | Curse Of Circe (MuCo 30) … 334 | 335 | forum (archmage) |
 | 557 | Gabriel, the Archangel of Prophecy … 455 | 489 | Swedish translation |
 | 557 | Ghostly Warder … 489 | 457 | this edition |
 | 558 | Arcane Lore (Ability) … 70 | Arcane Lore (Virtue) … 70 | DE markdown v1 |
 | 559 | Casting Tablet … 180 | 180, 263 (the rules are on p. 263) | DE markdown v1 |
 | 561 | Enchanting (Ability) (Ability) missing | added, 164 | DE markdown v1 |
-| 561 | Familiar with the Fae (Virtue) | Familiarity with the Fae (Virtue) | forum |
+| 561 | Familiar with the Fae (Virtue) | Familiarity with the Fae (Virtue) | forum (archmage) |
 | 561 | Finesse (Ability) … 165 | 165, 208 | DE markdown v1 |
 | 562 | Corrupt Beasts … 486 filed under Infernal Aura | moved to its place under C | DE markdown v1 |
 | 564 | Magic Creatures: Jinn … 422 | 442 | DE markdown v1 |
@@ -197,13 +246,13 @@ These are printed as listed. They are rules or content questions with no ruling 
 - pp. 31–43: the templates mix semicolons and commas in Virtues and Flaws. This is deliberate: special; social status; Major Virtues; Minor Virtues; Major Flaws; Minor Flaws.
 - pp. 40, 52, 53: Hermetic Prestige now gives a Reputation of 4 (p. 85), but the examples still show 3.
 - p. 51 (and p. 53): the Darius example still applies 2 Warping Points per year after Gauntlet, a rule no longer in the book.
+- p. 51: the Darius example spends "30 exp to raise Creo to 10", but from Creo 5 that gives 9; 10 would cost 40. In the 5th edition *Core Rules* the total works with 40 (20 exp are left at the end), so "30" was a slip there; here 30 exp are left and a spell was added, so the total works only with 30, while the final sheet (p. 53) has Creo 10. (Swedish translation)
 - p. 65: "Mazdean Priest" is offered as a social status under North Africa, while p. 97 places Mazdean communities mostly in Persia.
 - pp. 65, 68, 112, 567: "Templar Confrere/Consoeur" in the lists, "Templar Confrere or Consoeur" in the entry and index.
 - p. 69, p. 442: "mu'adhdhin" and "mua'addhin".
 - p. 96: "A marshal may overseen other specialists" (probably "oversee").
 - p. 116: Wisdom from Ignorance (Sufis) names generic "Theology" (probably Theology: Islam).
 - pp. 117, 147: "True Love (NPC)" in the List of Flaws, "True Love" as the entry heading and in the index.
-- pp. 118, 153: Weak Personality is listed under Story, Minor but its entry says Minor, Personality.
 - p. 148: "or it require a very public act".
 - p. 179: "a group of buildings in a clearing in forest".
 - p. 189: "the Quaesitores may take an interest it".
@@ -216,14 +265,16 @@ These are printed as listed. They are rules or content questions with no ruling 
 - p. 324: Push of the Gentle Wave "D: Conc T: Ind"; p. 357: Call to Slumber "R: Voice D: Mom" (missing commas).
 - p. 328: Fog of Confusion is correct at Base 2, but its design line does not show the one-magnitude reduction for changing a single property of air.
 - p. 358: "those have who gone straight to heaven".
+- p. 360: Dream of the Mind That Sits is level 50 with a Creo requisite. It comes from *Houses of Hermes: True Lineages* (p. 74), where the official errata deleted the requisite and lowered the level to 45; the errata was not carried over. Reported on the Atlas Games forum by mad_irishman.
 - p. 362: *Arguable:* the Rego Terram guidelines for hurling a projectile come from *Houses of Hermes: Societates* (p. 38), where they follow the sentence "When Rego Terram spells are used to throw stones, the damage inflicted is limited by the level of the spell." That sentence was not carried over, so the guidelines no longer say that the damage is a limit set by the level. Reported on the Ars Magica Discord by callen.
 - p. 368: *Arguable:* in the box Muto Vim Spells & Enchanted Devices, the paragraph on an ally activating the item ends by repeating the Intelligence + Concentration roll against Ease Factor 9 from the paragraph before. The rules on p. 368 ask for that roll only when one magus casts both spells; for another magus’s spell they require co-operation or fast-casting. It looks like a copying slip, carried over from *Hermetic Projects* (p. 100). Reported on the Ars Magica Discord by Dr. Sobek.
 - p. 385: "at least equal to level of the Lab Text".
 - p. 395: "Polandrus fighting with his teeth".
 - p. 435 and p. 441: the Wolf's characteristics differ between the bestiary entry and the Shapechangers example. Atlas staff acknowledged the discrepancy without a ruling. The p. 435 Wolf also has Hardy but lists Survival 3 and Athletics 5.
 - p. 446: "can only to a maximum of +3".
+- p. 446: "Discorporation, varies, 1 point" gives two costs (probably 1 point). (Swedish translation)
 - p. 454: "Chill Touch, 2 point".
-- p. 472: the Valkyrie's "Faerie Might: 20" has no Form (the index gives Corpus).
+- p. 488: "Ferocity Score: 1 (3 points)" is what the Ferocity Virtue gives (p. 80); the other animals in this book print it as Confidence Score. (Swedish translation)
 - pp. 490–492: the angels have generic "Theology".
 - p. 524: "enforce a myriad rules" is correct as printed (David Chart).
 - p. 532: "the twelfth of thirteenth centuries" (probably "and").
@@ -1737,7 +1788,7 @@ Warping Score: 0 (0)
 
 Confidence Score: 1 (3)
 
-Virtues and Flaws: Priest; Inspirational, Lesser Immunity (lightning), Relic, Sense Holiness and Unholiness, Social Contacts (minor clergy), Student of the Divine, Well-Traveled; Compassionate (Major), Plagued by Angel; Clumsy, Vow of Celibacy
+Virtues and Flaws: Priest; Inspirational, Lesser Immunity (lightning), Relic, Sense Holiness and Unholiness, Social Contacts (minor clergy), Student of the Divine, Well-Traveled; Compassionate (Major), Plagued by Supernatural Entity (angel); Clumsy, Vow of Celibacy
 
 Personality Traits: Compassionate +3, Pious +3, Loyal +2
 
@@ -2263,7 +2314,7 @@ Warping Score: 0 (0)
 
 Confidence Score: 1 (3)
 
-Virtues and Flaws: The Gift; Hermetic Magus; Strong Faerie Blood (Undine); Deft Imaginem, Faerie Magic\*, Free Study, Puissant Imaginem, Student of Faerie; Chaotic Magic, Plagued by Faerie; Faerie Upbringing
+Virtues and Flaws: The Gift; Hermetic Magus; Strong Faerie Blood (Undine); Deft Imaginem, Faerie Magic\*, Free Study, Puissant Imaginem, Student of Faerie; Chaotic Magic, Plagued by Supernatural Entity (faerie); Faerie Upbringing
 
 Personality Traits: Mercurial +3, Honest –2, Reliable –3
 
@@ -2506,12 +2557,12 @@ Much more information about playing child characters is provided in *Apprentices
 > 6. **Later Life.** 15 experience points per year (until apprenticeship for magi), spread between any Abilities the character can learn, based on the Virtues and Flaws he has. Characters with the Wealthy Major Virtue get 20 experience points per year, those with the Poor Major Flaw get 10.
 > 7. **Hermetic Magi Only: Apprenticeship.** Divide 240 experience points between Hermetic Arts and any non-Supernatural Abilities (or Supernatural Abilities, if the magus has the relevant Virtue). Take 120 levels of spells, of no higher level than Technique + Form + Intelligence + Magic Theory +3. Apply any relevant Virtues and Flaws when calculating this total.
 > 8. **Hermetic Magi Only (Optional):** Years after apprenticeship. Divide 30 points per year between experience points in Arts, experience points in Abilities, and levels of spells.
-> 8. **Personality.** Pick a few words to describe your character, and assign a number between +3 and –3 to each.
+> 9. **Personality.** Pick a few words to describe your character, and assign a number between +3 and –3 to each.
 >     - *Grogs* should all have a score in Loyal.
 >     - *Warriors* should all have a score in Brave.
-> 9. **Reputation.** If the character has a Virtue or Flaw granting a Reputation, decide on the reputation.
-> 10. **Companions and Magi Only:** Confidence. Your character starts with a Confidence Score of 1 and 3 Confidence Points, unless he has a Virtue or Flaw modifying this.
-> 11. **Equipment.** Give your character equipment he could reasonably have acquired and retained.
+> 10. **Reputation.** If the character has a Virtue or Flaw granting a Reputation, decide on the reputation.
+> 11. **Companions and Magi Only:** Confidence. Your character starts with a Confidence Score of 1 and 3 Confidence Points, unless he has a Virtue or Flaw modifying this.
+> 12. **Equipment.** Give your character equipment he could reasonably have acquired and retained.
 
 Once you have a concept, decide whether the character is a magus, companion, or grog. It is obvious if the character is a magus; he has The Gift and has been trained in Hermetic magic. Before creating a magus character, you should have an understanding of the magic rules. Without at least a basic grasp of the way that magic works, you may make choices that will weaken your initiate magus and curtail his potential for future development. It's probably best to use one of the templates for your first magus.
 
@@ -2926,7 +2977,7 @@ The following types of Mythic Companions cover all the supernatural realms. You 
 
 ### Devil Child
 
-Devil Children are the creations of particularly powerful demons, who create them for a specific task. They are tragic figures; potent with Hellish powers but doomed to live a short life being manipulated by their demonic parent. However, their souls do not belong to Hell despite their ancestry, and they have the free will to choose for good or evil. Created as weapons in the conflict between Heaven and Hell for the souls of mankind, Devil Children can be a powerful tool of evil, and a firm hand is kept on them by their demonic creator. However, they also have the potential to be a great tool of good if they seek redemption, and should they come to the attention of Heaven's forces, they may well be targeted for either salvation or destruction. This often results in the Plagued by an Angel or Supernatural Nuisance Story Flaws.
+Devil Children are the creations of particularly powerful demons, who create them for a specific task. They are tragic figures; potent with Hellish powers but doomed to live a short life being manipulated by their demonic parent. However, their souls do not belong to Hell despite their ancestry, and they have the free will to choose for good or evil. Created as weapons in the conflict between Heaven and Hell for the souls of mankind, Devil Children can be a powerful tool of evil, and a firm hand is kept on them by their demonic creator. However, they also have the potential to be a great tool of good if they seek redemption, and should they come to the attention of Heaven's forces, they may well be targeted for either salvation or destruction. This often results in the Plagued by Supernatural Entity (angel) or Supernatural Nuisance Story Flaws.
 
 *Note:* Devil Children are very powerful and are recommended for high-powered sagas or sagas with elder magi.
 
@@ -3067,7 +3118,7 @@ Virtues and Flaws are either Minor or Major. Virtues cost points, while Flaws gr
 
 Virtues provide a benefit to the character, pure and simple. Players rarely try to avoid getting the benefits they have paid for, so the main problem is making sure that they do not try to get benefits in areas they shouldn't.
 
-Flaws come in two broad types. General, Hermetic, and Supernatural Flaws hinder the character, while Personality, Social Status, and Story Flaws enhance stories. The first category do not have to enhance stories, and the second do not have to hinder the character. If a General, Hermetic, or Supernatural Flaw will not hinder a character, it is not a Flaw, and the character should not be allowed to take it. Similarly, if a Story, Social Status, or Personality Flaw will not enhance stories, a character should not be allowed to take it. Thus, if you do not want to involve demons in your saga, no character can take Plagued by Demon as a Flaw. Conversely, a player who takes a Story Flaw is saying that he wants his character to be involved in that sort of story, so he should make sure that that is true.
+Flaws come in two broad types. General, Hermetic, and Supernatural Flaws hinder the character, while Personality, Social Status, and Story Flaws enhance stories. The first category do not have to enhance stories, and the second do not have to hinder the character. If a General, Hermetic, or Supernatural Flaw will not hinder a character, it is not a Flaw, and the character should not be allowed to take it. Similarly, if a Story, Social Status, or Personality Flaw will not enhance stories, a character should not be allowed to take it. Thus, if you do not want to involve demons in your saga, no character can take Plagued by Supernatural Entity (demon) as a Flaw. Conversely, a player who takes a Story Flaw is saying that he wants his character to be involved in that sort of story, so he should make sure that that is true.
 
 Note that Flaws are not 'things you would not want to have were you the character'. They may be things you would very much like to have, but because they are a hindrance or a story hook, they still count as Flaws. This means that some characters may be extremely keen to keep their Flaws. Even more so, a game Flaw need not be a moral flaw, and a game Virtue need not be a moral virtue. Indeed, most moral virtues work well as Personality or Story Flaws, because they get the character involved in stories.
 
@@ -3203,7 +3254,7 @@ A Major Personality Flaw is an aspect of the character's personality that define
 | Category          | Virtues / Flaws |
 | ----------------- | --------------- |
 | **Free Virtues**  | Apprentice, Covenfolk, Craftsman, Domestic Animal, Hermetic Magus, Laborer, Merchant, Paid Rights, Peasant, Wanderer |
-| **Minor Virtues** | Custos, Factor, Failed Apprentice, Forge-Companion, Gentleman/woman, Lone Redcap, Mercenary Captain, Merchant Adventurer, Wise One |
+| **Minor Virtues** | Custos, Factor, Failed Apprentice, Forge-Companion, Gentleman/woman, Lone Redcap, Mercenary Captain, Merchant Adventurer, Turb Trained, Wise One |
 | **Major Virtues** | Capo, Partner, Redcap, Venditor |
 | **Minor Flaws**   | Branded Criminal, Companion Animal, Outcast, Outlaw Leader, Outsider, Usurer |
 | **Major Flaws**   | Outlaw, Outsider |
@@ -3212,7 +3263,7 @@ A Major Personality Flaw is an aspect of the character's personality that define
 
 | Category          | Virtues / Flaws |
 | ----------------- | --------------- |
-| **Minor Virtues** | Baccalaureus, Beadle, Brother Chaplain, Brother Knight, Brother Sergeant, Clerk, Falconer, Guild Apprentice, Guild Master, Journeyman, Jurist, Knight, Marshal, Master of Kennels, Mendicant Friar, Notary, Priest, Religious, Simple Student, Templar Administrator, Templar Office Holder, Templar Specialist, Town Magistrate, University Grammar Teacher |
+| **Minor Virtues** | Baccalaureus, Beadle, Brother Chaplain, Brother Knight, Brother Sergeant, Clerk, Falconer, Guild Apprentice, Guild Master, Journeyman, Jurist, Knight, Lupus, Marshal, Master of Kennels, Mendicant Friar, Notary, Priest, Religious, Simple Student, Templar Administrator, Templar Office Holder, Templar Specialist, Town Magistrate, University Grammar Teacher |
 | **Free Virtues**  | Male Guild Sponsor, Nuntius, Templar Confrere/Consoeur, Templar Servant |
 | **Major Virtues** | Cathedral School Master, Doctor in (Faculty), Guild Dean, Landed Noble, Magister in Artibus, Magister in Medicina, Senior Clergy, Senior Master, Templar Commander |
 | **Minor Flaws**   | Failed Journeyman, Failed Master, Failed Monk/Nun, Surgical Empiricus  |
@@ -3247,9 +3298,9 @@ A Major Personality Flaw is an aspect of the character's personality that define
 
 #### North Africa
 
-| Category         | Virtues / Flaws |
-| ---------------- | --------------- |
-| **Minor Virtue** | Mazdean Priest  |
+| Category          | Virtues / Flaws           |
+| ----------------- | ------------------------- |
+| **Minor Virtues** | Ineslemen, Mazdean Priest |
 
 #### Provençal
 
@@ -3263,6 +3314,8 @@ A Major Personality Flaw is an aspect of the character's personality that define
 | ----------------- | --------------- |
 | **Free Virtues**  | Shamash, Sofer  |
 | **Minor Virtues** | Rabbi, Shadchan |
+| **Major Virtue**  | Rosh Beth Din   |
+| **Minor Flaw**    | Gabai           |
 
 <!-- p. 66 --><a id="page-66"></a>
 
@@ -3469,6 +3522,7 @@ General Virtues and Flaws cover everything else. Most provide bonuses or penalti
 [Maker of Textured Vessels](#maker-of-textured-vessels)<br>
 [Maker of Water Vessels](#maker-of-water-vessels)<br>
 [Master of (Form) Creatures](#master-of-form-creatures)<br>
+[Minor Enchantments](#minor-enchantments)<br>
 [Muse](#muse)<br>
 [Persona](#persona)<br>
 [Personal Power](#personal-power)<br>
@@ -3517,6 +3571,7 @@ General Virtues and Flaws cover everything else. Most provide bonuses or penalti
 [Jurist](#jurist)<br>
 [Knight](#knight)<br>
 [Lone Redcap](#lone-redcap)<br>
+[Lupus](#lupus-the-wolf)<br>
 [Mamluk](#mamluk)<br>
 [Marshal](#marshal)<br>
 [Master of Kennels](#master-of-kennels)<br>
@@ -3538,6 +3593,7 @@ General Virtues and Flaws cover everything else. Most provide bonuses or penalti
 [Templar Specialist](#templar-specialist)<br>
 [Town Magistrate](#town-magistrate)<br>
 [Troubadour/Trobairitz](#troubadourtrobairitz)<br>
+[Turb Trained](#turb-trained)<br>
 [University Grammar Teacher](#university-grammar-teacher)<br>
 [Wise One](#wise-one)
 
@@ -3826,7 +3882,7 @@ You age incredibly slowly, and may live for hundreds of years. You need make an 
 
 Due to your great size, you must eat vast amounts of food (equal to what three normal people would eat in a day), and have the Minor Personality Flaw Greedy (which counts as one of your normal Flaws). If you go without food for even a single day you fall into a deep slumber, a kind of supernatural hibernation. You will starve to death in (2 + your Divine Might) days unless you are fed your own body weight in food. After awakening, you suffer a number of lost Long-Term Fatigue Levels equal to the number of days you went without food. (Note that this Virtue does not itself grant Divine Might; see Strong Angelic Heritage, later.)
 
-You may not take The Gift or True Faith, Hermetic Virtues or Flaws, Methods or Powers (see *Realms of Power: The Divine, Revised Edition*, [pages 46–56](#page-46)), Virtues such as Giant, Mythic, or Faerie Blood, Flaws such as Age Quickly or Lycanthrope, or Virtues or Flaws that affect your Size. A descendant of the Nephilim without Divine Might could, in theory, learn supernatural powers (other than Divine Methods and Powers) from any realm, but that is very rare. Magi and Grogs may not take this Virtue.
+You may not take The Gift or True Faith, Hermetic Virtues or Flaws, Methods or Powers (see *Realms of Power: The Divine, Revised Edition*, [pages 46–56](<Ars Magica 5e - Realms of Power - The Divine (Revised).md#page-46>)), Virtues such as Giant, Mythic, or Faerie Blood, Flaws such as Age Quickly or Lycanthrope, or Virtues or Flaws that affect your Size. A descendant of the Nephilim without Divine Might could, in theory, learn supernatural powers (other than Divine Methods and Powers) from any realm, but that is very rare. Magi and Grogs may not take this Virtue.
 
 #### Book Learner
 *Minor, General*<br>
@@ -3876,7 +3932,7 @@ You are very careful with a specific Ability, and are less likely to fail specta
 
 #### Clan Ilfetu
 *Minor, Hermetic*<br>
-The character is a member of Clan Ilfetu within House Bjornaer, and has received extra training in the rituals of the House. You receive 50 extra experience points that may be spent on House Bjornaer Lore, Magic Lore (with a specialty in the Great Beasts), and Gothic, the dead language that the House uses for all of its rituals. It is possible that the magus has also been Initiated into the Esoteric Mystery of Divination and Augury (see [*The Mysteries Revised Edition*, page 58](<Ars Magica 5e - The Mysteries (Revised).md#chapter-seven-divination--augury>)); if so, that Virtue must be purchased with the normal allowance of ten points of Virtues and Flaws. Clan Ilfetu teaches the Divination method of haemagmomancy, which is divination by observing the blood splatters of wounded animals; this gives the following bonuses to Divination: +5 family, +3 Corpus. See *Houses of Hermes: Mystery Cults*, [page 12](#page-12), for more details on House Bjornaer and the role of Clan Ilfetu.
+The character is a member of Clan Ilfetu within House Bjornaer, and has received extra training in the rituals of the House. You receive 50 extra experience points that may be spent on House Bjornaer Lore, Magic Lore (with a specialty in the Great Beasts), and Gothic, the dead language that the House uses for all of its rituals. It is possible that the magus has also been Initiated into the Esoteric Mystery of Divination and Augury (see [*The Mysteries Revised Edition*, page 58](<Ars Magica 5e - The Mysteries (Revised).md#chapter-seven-divination--augury>)); if so, that Virtue must be purchased with the normal allowance of ten points of Virtues and Flaws. Clan Ilfetu teaches the Divination method of haemagmomancy, which is divination by observing the blood splatters of wounded animals; this gives the following bonuses to Divination: +5 family, +3 Corpus. See *Houses of Hermes: Mystery Cults*, [page 12](<Ars Magica 5e - Houses of Hermes - Mystery Cults.md#page-12>), for more details on House Bjornaer and the role of Clan Ilfetu.
 
 <!-- p. 74 --><a id="page-74"></a>
 
@@ -3908,7 +3964,7 @@ The character has a power equivalent to the Hermetic spell *Aura of Rightful Aut
 
 Papal legates are the representatives of the pope. If the legatus missus — a lower grade with limited powers — delays or deviates from his mission, then his Commanding Aura ceases to work until he completes penance. The Commanding Aura is also lost when a legatus missus completes his mission.
 
-Some lay rulers ordained by the pope (mostly kings and emperors) also have a Commanding Aura. See *Realms of Power: The Divine, Revised Edition*, [page 42](#page-42).
+Some lay rulers ordained by the pope (mostly kings and emperors) also have a Commanding Aura. See *Realms of Power: The Divine, Revised Edition*, [page 42](<Ars Magica 5e - Realms of Power - The Divine (Revised).md#page-42>).
 
 #### Common Sense
 *Minor, General*<br>
@@ -4014,7 +4070,7 @@ This Virtue is compatible with the Hermetic Magus, Mendicant Friar, and Priest V
 
 > #### Animal Characters
 >
-> An animal can have personality and add greatly to stories, just as a human can. Despite their obvious limitations, it can be a great deal of fun to play one as a grog, probably while running human grogs as well. More details on animal characters are given in [*Grogs*, page 136](<Ars Magica 5e - Social - Grogs.md#page-136>), but players should feel free to simply use the statistics for a mundane animal given in Chapter 13. Supernatural animals are more complex, and rules for them are given in the Realms of Power supplements, particularly *Realms of Power: Faerie* ([page 50](#page-50)) and *Realms of Power: Magic* (Chapter 5).
+> An animal can have personality and add greatly to stories, just as a human can. Despite their obvious limitations, it can be a great deal of fun to play one as a grog, probably while running human grogs as well. More details on animal characters are given in [*Grogs*, page 136](<Ars Magica 5e - Social - Grogs.md#page-136>), but players should feel free to simply use the statistics for a mundane animal given in Chapter 13. Supernatural animals are more complex, and rules for them are given in the Realms of Power supplements, particularly *Realms of Power: Faerie* ([page 50](<Ars Magica 5e - Realms of Power - Faerie.md#page-50>)) and *Realms of Power: Magic* (Chapter 5).
 
 #### Domestic Animal
 *Free, Social Status, animals only*<br>
@@ -4996,7 +5052,7 @@ For one commodity, and products manufactured from it, the character never fails 
 
 #### Perfectus
 *Minor, Social Status*<br>
-You are one of the leaders of the Cathar heretics, found mainly in southern France. Your responsibilities include preaching the Gospel, abstaining from eating meat and dairy produce, from sex and romance, and from other acts that ensnare you in the sinful world. You should normally take the Flaw: Vow to represent your solemn religious obligations. You may not take the Wealthy Virtue, as you are supported by the tithes and contributions of your congregations. As a heretic you are at great risk from the Church, which will execute you if you are caught and refuse to recant your beliefs. Due to your training, you may take Academic Abilities during character creation. You may take the Purity and Transcendence Supernatural Abilities from *Realms of Power: The Divine Revised Edition* ([page 53](#page-53)) if your character has the True Faith Virtue, but these are not free Virtues. You may, however, take them as Virtues, as normal. More details on the Cathars can be found in [*Faith and Flame*, from page 13](<Ars Magica 5e - Faith & Flame - The Provencal Tribunal.md#the-cathars>).
+You are one of the leaders of the Cathar heretics, found mainly in southern France. Your responsibilities include preaching the Gospel, abstaining from eating meat and dairy produce, from sex and romance, and from other acts that ensnare you in the sinful world. You should normally take the Flaw: Vow to represent your solemn religious obligations. You may not take the Wealthy Virtue, as you are supported by the tithes and contributions of your congregations. As a heretic you are at great risk from the Church, which will execute you if you are caught and refuse to recant your beliefs. Due to your training, you may take Academic Abilities during character creation. You may take the Purity and Transcendence Supernatural Abilities from *Realms of Power: The Divine Revised Edition* ([page 53](<Ars Magica 5e - Realms of Power - The Divine (Revised).md#page-53>)) if your character has the True Faith Virtue, but these are not free Virtues. You may, however, take them as Virtues, as normal. More details on the Cathars can be found in [*Faith and Flame*, from page 13](<Ars Magica 5e - Faith & Flame - The Provencal Tribunal.md#the-cathars>).
 
 <!-- p. 101 --><a id="page-101"></a>
 
@@ -5463,7 +5519,7 @@ You may cast spells without using gestures at no penalty. You gain no benefits f
 
 #### Sufi
 *Minor, Social Status, Supernatural*<br>
-You are a Muslim mystic, seeking a closer union with God through asceticism and rituals. You are a member of a tariqa of Sufis led by a shaykh. While the group supports you in times of need, your shaykh expects equal commitment from you to him or her and the other members; you should choose an appropriate Minor Story Flaw, such as Mentor, which does not yield any points for buying Virtues. See *Realms of Power: The Divine Revised Edition*, [page 116](#page-116), for details of the supernatural powers wielded by some Sufis. It is also possible to be an entirely mundane Sufi, in which case you should take this Virtue as a Social Status Virtue.
+You are a Muslim mystic, seeking a closer union with God through asceticism and rituals. You are a member of a tariqa of Sufis led by a shaykh. While the group supports you in times of need, your shaykh expects equal commitment from you to him or her and the other members; you should choose an appropriate Minor Story Flaw, such as Mentor, which does not yield any points for buying Virtues. See *Realms of Power: The Divine Revised Edition*, [page 116](<Ars Magica 5e - Realms of Power - The Divine (Revised).md#page-116>), for details of the supernatural powers wielded by some Sufis. It is also possible to be an entirely mundane Sufi, in which case you should take this Virtue as a Social Status Virtue.
 
 Most Muslims treat you with respect for your pious lifestyle. You may purchase the Abilities Theology: Islam, Islamic Law, and Dominion Lore at character creation.
 
@@ -5788,7 +5844,6 @@ It is, however, useful to have the Withstand Casting Virtue even with Life-Linke
 [Age Quickly](#age-quickly)<br>
 [Blatant Magical Air](#blatant-magical-air)<br>
 [Bound to (Realm)](#bound-to-realm)<br>
-[Bound to (Role) Role](#bound-to-role-role)<br>
 [False Power](#false-power)<br>
 [Greater Malediction](#greater-malediction)<br>
 [Horrifying Appearance – Snake Legs](#horrifying-appearance--snake-legs)<br>
@@ -5894,6 +5949,7 @@ It is, however, useful to have the Withstand Casting Virtue even with Life-Linke
 [Slothful](#slothful)<br>
 [Soft-Hearted](#soft-hearted)<br>
 [Temperate](#temperate)<br>
+[Weak Personality](#weak-personality)<br>
 [Weak-Willed](#weak-willed)
 
 <!-- p. 118 --><a id="page-118"></a>
@@ -5914,8 +5970,7 @@ It is, however, useful to have the Withstand Casting Virtue even with Life-Linke
 [Manufactured Ignorance](#manufactured-ignorance)<br>
 [Mentor](#mentor)<br>
 [Primogeniture Lineage](#primogeniture-lineage)<br>
-[Visions](#visions)<br>
-[Weak Personality](#weak-personality)
+[Visions](#visions)
 
 ### Social Status, Minor
 
@@ -5934,6 +5989,7 @@ It is, however, useful to have the Withstand Casting Virtue even with Life-Linke
 ### Supernatural, Minor
 
 [Baneful Circumstances](#baneful-circumstances)<br>
+[Bound to (Role) Role](#bound-to-role-role)<br>
 [Broken Vessel](#broken-vessel)<br>
 [Corrupted Abilities](#corrupted-abilities)<br>
 [Curse of Slander](#curse-of-slander)<br>
@@ -6162,7 +6218,7 @@ The character is constantly aware that her supernatural powers may only be tempo
 
 #### Brutal Artist
 *Minor, Hermetic*<br>
-This Flaw is only available to magi of House Jerbiton. The magus creates and enjoys art that is ugly, according to his Housemates. He suffers a –3 penalty on social rolls with Jerbiton magi, and cannot develop a positive Reputation in the House, because his mind is so obviously disturbed. This restricts his involvement in the leagues (see *Houses of Hermes: Societates*, [page 53](#page-53)). Over time, the character might convince his sodales that his work is not ugly, but this requires stories, much as removing any other Flaw.
+This Flaw is only available to magi of House Jerbiton. The magus creates and enjoys art that is ugly, according to his Housemates. He suffers a –3 penalty on social rolls with Jerbiton magi, and cannot develop a positive Reputation in the House, because his mind is so obviously disturbed. This restricts his involvement in the leagues (see *Houses of Hermes: Societates*, [page 53](<Ars Magica 5e - Houses of Hermes - Societates.md#page-53>)). Over time, the character might convince his sodales that his work is not ugly, but this requires stories, much as removing any other Flaw.
 
 #### Busybody
 *Minor, Personality*<br>
@@ -6451,7 +6507,7 @@ The Infernal realm has taken an interest in the character, but he does not know 
 
 He cannot discuss this openly for fear that he will be accused of infernalism, but must be always on his guard against the dark forces that he knows will come for him one day.
 
-The storyguide will use this Flaw to subtly work the Infernal realm into your character, leaving you unaware of the specifics. You might have other Flaws that relate to the Infernal, but not (yet) know what they are, such as Corrupted Abilities. The character could also simply be Plagued by Demons or Susceptible to the Infernal. Through the course of the story you may eventually discover what his Flaw is, but until then you are only haunted with the knowledge that something about him is not right.
+The storyguide will use this Flaw to subtly work the Infernal realm into your character, leaving you unaware of the specifics. You might have other Flaws that relate to the Infernal, but not (yet) know what they are, such as Corrupted Abilities. The character could also simply have Plagued by Supernatural Entity (demon) or Susceptibility to Infernal Power. Through the course of the story you may eventually discover what his Flaw is, but until then you are only haunted with the knowledge that something about him is not right.
 
 #### Evil Eye
 *Minor, Supernatural*<br>
@@ -6469,7 +6525,7 @@ For your crimes against God and the Church, you have been cast out of your faith
 
 #### Exiled Atlantean
 *Minor, Supernatural*<br>
-The character is an exiled Atlantean; she is tainted by her contact with the surface world, and cannot return to her magic regio. This exile is enforced by the very nature of the magic regio to which the Atlanteans are native, so there is no authority figure to which she may appeal, or any obvious method of returning to favor. The exile applies even if the Atlantean left her native magic regio involuntarily. More details about the Atlanteans can be found in *Realms of Power: Magic*, [page 90](#page-90).
+The character is an exiled Atlantean; she is tainted by her contact with the surface world, and cannot return to her magic regio. This exile is enforced by the very nature of the magic regio to which the Atlanteans are native, so there is no authority figure to which she may appeal, or any obvious method of returning to favor. The exile applies even if the Atlantean left her native magic regio involuntarily. More details about the Atlanteans can be found in *Realms of Power: Magic*, [page 90](<Ars Magica 5e - Realms of Power - Magic.md#page-90>).
 
 #### Faerie Friend
 *Minor, Story*<br>
@@ -6519,7 +6575,7 @@ The False Power is often subtly changed by its Infernal aspect, making it more s
 
 It is quite possible that the character does not know that his Power is false. Once he does, he may find himself in a moral dilemma. Most people consider it a sin to use Powers associated with the Infernal realm for any reason, and would label him an infernalist if they discovered the nature of his Power. Yet his Power is also associated with another realm, making it more difficult to recognize it as Infernal, and leaving it unclear whether the Power is inherently evil or simply tainted by association. Perhaps the character believes it is not wrong for him to use his Powers, so long as he does not pursue evil ends with them.
 
-Once the character recognizes that the Power has an unholy aspect, he may choose to treat it as an Infernal Power at any time, using the Infernal Power column of the realm interaction chart and thus giving him a bonus in Infernal auras. This may also grant him other benefits: like other infernalists he can boost his casting total with sacrifices, and use an Infernal Ceremony to include others in the activation, as described in *Realms of Power: The Infernal*, [page 91](#page-91). However, doing this removes any illusions about the Power's realm — even magical and faerie Powers can recognize that it is Infernal.
+Once the character recognizes that the Power has an unholy aspect, he may choose to treat it as an Infernal Power at any time, using the Infernal Power column of the realm interaction chart and thus giving him a bonus in Infernal auras. This may also grant him other benefits: like other infernalists he can boost his casting total with sacrifices, and use an Infernal Ceremony to include others in the activation, as described in *Realms of Power: The Infernal*, [page 91](<Ars Magica 5e - Realms of Power - The Infernal.md#page-91>). However, doing this removes any illusions about the Power's realm — even magical and faerie Powers can recognize that it is Infernal.
 
 If the character realizes his Power is corrupted, he may decide to seek help from the Divine. Sincere repentance and participation in a form of ceremonial absolution allow the character to lose this Flaw, though this also takes away the Virtue it modifies. This is a heavy penance, but it is the only way to exorcise the evil influence of the Infernal realm, and of course there are far greater rewards in Heaven.
 
@@ -6535,7 +6591,7 @@ You are scared of something that you are likely to encounter fairly often. Its p
 
 #### Feral Scent
 *Minor, General*<br>
-Perhaps due to his beast blood or feral upbringing, the character has the strong natural smell of a wild animal. Humans tend to avoid being too close to him, and may be on edge in his vicinity without knowing why. He may well spook domesticated animals if he surprises them. He suffers a –1 penalty to social interactions (which stacks with the penalties imposed by The Gift, if he has it), and develops a negative Reputation of Unclean at level 2. However, if he has Initiated the Sensory Magic Mystery (described in *Houses of Hermes: Mystery Cults*, [page 27](#page-27)), any spells he casts with a Scent Target have twice their normal area of effect.
+Perhaps due to his beast blood or feral upbringing, the character has the strong natural smell of a wild animal. Humans tend to avoid being too close to him, and may be on edge in his vicinity without knowing why. He may well spook domesticated animals if he surprises them. He suffers a –1 penalty to social interactions (which stacks with the penalties imposed by The Gift, if he has it), and develops a negative Reputation of Unclean at level 2. However, if he has Initiated the Sensory Magic Mystery (described in *Houses of Hermes: Mystery Cults*, [page 27](<Ars Magica 5e - Houses of Hermes - Mystery Cults.md#page-27>)), any spells he casts with a Scent Target have twice their normal area of effect.
 
 #### Feral Upbringing
 *Minor, General*<br>
@@ -7360,7 +7416,7 @@ You are a Christian who has never been baptized for whatever reason, perhaps bec
 
 #### Unbearable to (Beings)
 *Minor, Hermetic or General*<br>
-This Flaw is associated with one of three classes of beings: mundane humans, demons, or divine beings. These last two include characters associated with the Divine or the Infernal realms, respectively, through Supernatural Virtues or Flaws, as well as beings with Divine or Infernal Might.
+This Flaw is associated with one of three classes of beings: mundane humans, demons, or divine beings. These last two include characters associated with the Infernal or the Divine realms, respectively, through Supernatural Virtues or Flaws, as well as beings with Divine or Infernal Might.
 
 These beings are extremely disturbed, frightened, and possibly enraged by the character's presence. She suffers an additional –3 penalty on all social interactions with them, which adds to the –3 penalty normally associated with The Gift. Only characters with The Gift or Magical Air may take this Flaw, and it cannot be combined with the Blatant Gift.
 
@@ -7368,9 +7424,9 @@ You may not take this Flaw more than once; characters who are Unbearable to more
 
 #### Uncertain Faith
 *Minor, General*<br>
-Whether through a flaw in the character's understanding of doctrine, a moral turmoil, the disheartening absolution of repeated sins, or exposure to conflicting philosophies, he finds it hard to fully express devotion to his faith. Some element of doubt stands between him and the Divine, and all rolls for holy influence, tempering an aura, invoking God's aid, or invoking a saint or baraka (see *Realms of Power: The Divine Revised Edition*, [pages 38–41, 87](#page-38), and 103) suffer a –3 penalty.
+Whether through a flaw in the character's understanding of doctrine, a moral turmoil, the disheartening absolution of repeated sins, or exposure to conflicting philosophies, he finds it hard to fully express devotion to his faith. Some element of doubt stands between him and the Divine, and all rolls for holy influence, tempering an aura, invoking God's aid, or invoking a saint or baraka (see *Realms of Power: The Divine Revised Edition*, [pages 38–41, 87](<Ars Magica 5e - Realms of Power - The Divine (Revised).md#page-38>), and 103) suffer a –3 penalty.
 
-The character also has an "Uncertain Faith" Personality Trait at +1 that describes this conflict or doubt, which always provides demons with an opportunity to sow further doubt through their Obsession power (*Realms of Power: The Infernal*, [page 31](#page-31)).
+The character also has an "Uncertain Faith" Personality Trait at +1 that describes this conflict or doubt, which always provides demons with an opportunity to sow further doubt through their Obsession power (*Realms of Power: The Infernal*, [page 31](<Ars Magica 5e - Realms of Power - The Infernal.md#page-31>)).
 
 Supernatural Abilities originating from the Divine, including Methods and Powers, are not penalized. This Flaw is not compatible with the True Faith Virtue.
 
@@ -8246,13 +8302,13 @@ You are able to feel the presence of good and evil. A Perception + Sense Holines
 
 #### Sense Passions\*
 
-The character can sense the personality and desires of an intelligent being by recognizing and identifying the different shades of tarnish on its soul. A Perception + Sense Passions roll against an Ease Factor of 9 lets her sense the most powerful emotion currently being experienced by the person, and a roll against an Ease Factor of 15 allows her to identify the character's most dominant Personality Trait. The effect must penetrate the target's Magic Resistance if it has any kind of supernatural protection, and since this is a Supernatural Ability, it is affected by auras.
+The character can sense the personality and desires of an intelligent being by recognizing and identifying the different shades of tarnish on its soul. A Perception + Sense Passions roll against an Ease Factor of 9 lets her sense the most powerful emotion currently being experienced by the person, and a roll against an Ease Factor of 15 allows her to identify the person's most dominant Personality Trait. The effect must penetrate the target's Magic Resistance if it has any kind of supernatural protection, and since this is a Supernatural Ability, it is affected by auras.
 
 **SENSE PASSIONS: Stress Die + Perception + Sense Passions + Aura**
 
 Through careful examination, the character can also recognize passions in people within the general area, allowing her to hone in on the most powerful source of emotion within sight, usually the character with the highest (or lowest) Personality Trait. This requires a 12 or better on the Sense Passions roll.
 
-The character can also tell when an aura has a tarnish (see *Realms of Power: The Infernal*, [page 13](#page-13)) or temper (see *Realms of Power: The Divine Revised Edition*, [page 38](#page-38)) and its type or types by overcoming an Ease Factor of 6.
+The character can also tell when an aura has a tarnish (see *Realms of Power: The Infernal*, [page 13](<Ars Magica 5e - Realms of Power - The Infernal.md#page-13>)) or temper (see *Realms of Power: The Divine Revised Edition*, [page 38](<Ars Magica 5e - Realms of Power - The Divine (Revised).md#page-38>)) and its type or types by overcoming an Ease Factor of 6.
 
 By sensing passions, the character can often recognize incorporeal spirits. You may treat Sense Passions as Second Sight when attempting to recognize the presence of invisible or bodiless beings. However, this does not allow her to see through illusions, even illusions of strong emotions, and she cannot actually see the spirits, merely sense their proximity.
 
@@ -8301,7 +8357,7 @@ This is the Islamic equivalent of Theology: Christian. The major sources for Isl
 *Specialties:* the Qur'an, debates, history, prophets. (Academic)
 
 #### Theology: Judaism\*
-This is the Jewish equivalent of Theology: Christian. The major sources for Jewish theology are the Torah, the Nevi'im, and the Kutuvim.<br>
+This is the Jewish equivalent of Theology: Christian. The major sources for Jewish theology are the Torah, the Nevi'im, and the Ketuvim.<br>
 *Specialties:* the Torah, creation, history, prophecies (Academic)
 
 #### Thrown Weapon
@@ -8744,7 +8800,7 @@ The wooden palisade around the bailey has also been replaced, by a thick stone w
 
 **Tower Keep (requires Castle):** Most tower keeps were built during the twelfth century and are, generally, four stories high and square or rectangular. Entry is via an external stairway to the second floor. The keep is usually topped with crenelated battlements. Newer keeps may be polygonal or, most recently, round in plan.
 
-As an example of size, the two largest keeps of each type in Britain are Pembroke and Colchester. Pembroke is 80 feet high, 53 feet in diameter and has walls 16 feet thick at the base. Colchester's keep is 151 feet long, 111 feet wide and over three stories high. Covenants that have works on this scale, which are relatively simple with Hermetic magic, will awe the local nobility.
+As an example of size, the largest keeps of each type in Britain are Pembroke and Colchester. Pembroke is 80 feet high, 53 feet in diameter and has walls 16 feet thick at the base. Colchester's keep is 151 feet long, 111 feet wide and over three stories high. Covenants that have works on this scale, which are relatively simple with Hermetic magic, will awe the local nobility.
 
 The great tower of the covenant is surrounded by a courtyard, which contains wooden or stone buildings of no tactical value. The courtyard's wall is made of thick stone, and is about thirty feet high. It is topped with a crenelated walk. A small tower, two stories high, defends the gate.
 
@@ -9634,7 +9690,7 @@ Hermetic magic cannot restore one's physical energy (Fatigue levels), nor can it
 
 #### The Limit of Experience
 
-Hermetic magic cannot create skills or knowledge in a person by manipulating their mind, nor can it transfer such things (Abilities, in game terms) from one person to another. This is widely believed to be a flaw in Hermetic theory, although a few magi have suggested that it is a flaw in their understanding of Abilities. Hermetic magic can create much simpler things of the same general type as Abilities, which would support the latter interpretation. (This is discussed in more detail in *Houses of Hermes: Societates*, [pages 68–69](#page-68).)
+Hermetic magic cannot create skills or knowledge in a person by manipulating their mind, nor can it transfer such things (Abilities, in game terms) from one person to another. This is widely believed to be a flaw in Hermetic theory, although a few magi have suggested that it is a flaw in their understanding of Abilities. Hermetic magic can create much simpler things of the same general type as Abilities, which would support the latter interpretation. (This is discussed in more detail in *Houses of Hermes: Societates*, [pages 68–69](<Ars Magica 5e - Houses of Hermes - Societates.md#page-68>).)
 
 #### The Limit of the Infernal
 
@@ -9742,7 +9798,7 @@ See the table to determine whether the spell succeeds or not, and how many Fatig
 | –1 to –5                    | Yes         | Two                 |
 | –6 to –10                   | Yes         | Three               |
 | –11 to –15                  | No          | Four                |
-| –16 or more                 | No          | Five                |
+| –16 or lower                | No          | Five                |
 
 <!-- p. 214 --><a id="page-214"></a>
 
@@ -10388,7 +10444,7 @@ In addition, the storyguide should pick one of the following effects:
 
 **Lost Knowledge:** Lose two experience points for every Warping Point gained in an Art, Magic Theory, or Enigmatic Wisdom. This cannot reduce the score below zero.
 
-**New Hermetic or Supernatural Flaw:** Minor (if between 7 and 10 Warping Points, inclusive) or major (if 10 Warping Points or above). The maga can only gain a Flaw if she gains at least seven Warping Points.
+**New Hermetic or Supernatural Flaw:** Minor (if between 7 and 10 Warping Points, inclusive) or major (if more than ten Warping Points). The maga can only gain a Flaw if she gains at least seven Warping Points.
 
 **Lost Spells:** The maga loses the knowledge of spells, chosen by the storyguide, with magnitudes totaling the number of Warping Points gained.
 
@@ -10507,7 +10563,7 @@ Subtract the defender's Resistance Total from the Weakening Total. For every fiv
 >
 > The next round remains evenly balanced, neither magus managing to weaken the other. In the following round, Carolus rolls a 9, for an Attack Total of 15, while Moratamis only manages a 4, for a Defense Total of 12. This gives Carolus a Weakening Total of 6, which Moratamis is just able to resist. Still, she feels it and a few stones boil up to her chest for a moment. She rolls a 7 for her attack, for an Attack Total of 6. Carolus rolls a 6, for a Defense Total of 11, and easily blocks the thrust.
 > 
-> In the next round, Carolus rolls a 10, for a total of 16, while Moratamis rolls a 0, but doesn't botch, for a Defense Total of 8. This gives Carolus a final advantage of 2 points, enough to clip a further Fatigue level from Moratamis. Now that she has a penalty of –5 to Attack and Defense, she decides that she cannot win, and concedes the contest so that Carolus cannot cast a spell on her. Carolus goes off feeling that he wriggled out of that one quite nicely, and Moratamis turns her attention to other matters.
+> In the next round, Carolus rolls a 10, for a total of 16, while Moratamis rolls a 0, but doesn't botch, for a Defense Total of 8. This gives Carolus a final advantage of 5 points, enough to clip a further Fatigue level from Moratamis. Now that she has a penalty of –5 to Attack and Defense, she decides that she cannot win, and concedes the contest so that Carolus cannot cast a spell on her. Carolus goes off feeling that he wriggled out of that one quite nicely, and Moratamis turns her attention to other matters.
 
 <!-- p. 233 --><a id="page-233"></a>
 
@@ -10715,7 +10771,7 @@ Three other durations have conditions that must be built into the spell when it 
 
 *If (Condition) (Duration):* This effect triggers if the target fulfills a specific condition. It has an additional Duration which determines how long the triggered spell lasts after it takes effect. To determine the level, you should add four magnitudes to the level calculated based on the Duration that the spell has when it takes effect, and it must be cast as a ritual spell. The spell expires without triggering if the caster passes into Twilight, even temporarily, if the caster dies, or if a year passes.
 
-In addition, this Mystery allows the Merinita's spells to have **recurring** effects—she designs the spell so that from then on it always triggers in response to an environmental or physical condition, increasing its level as described on the chart in the insert. The recurring spell must be cast as a ritual, and effects that require a ritual because of their unusual effects or non-Hermetic origins (not because of their level or spell parameters) cannot recur. For example, a ritual with Year duration can be made to recur, but a lasting effect like Chirurgeon's Healing Touch (CrCo20) or a unique effect like Breath of the Open Sky (ReAu40) cannot.
+In addition, this Mystery allows the Merinita's spells to have **recurring** effects—she designs the spell so that from then on it always triggers in response to an environmental or physical condition, increasing its level as described on the chart in the insert. The recurring spell must be cast as a ritual, and effects that require a ritual because of their unusual effects or non-Hermetic origins (not because of their level or spell parameters) cannot recur. For example, a ritual with Year duration can be made to recur, but a lasting effect like Chirurgeon's Healing Touch (CrCo20) or a unique effect like Breath of the Open Sky (CrAu40) cannot.
 
 Recurring spells may be given triggers, using the special (Condition) durations above. The cost for making them recur is based on how often they can be activated; if a daily-recurring effect is activated twice in one day, the second trigger will have no effect. Also, spells cannot stack; when a spell recurs, it cancels before starting again. This is not a noticeable interruption; as with an enchanted device, the transition usually appears constant.
 
@@ -10861,7 +10917,7 @@ In the thirteenth century, Gifted Nemthengacha have been systematically accepted
 
 #### Powers
 
-Like every Ex Miscellanea character, a magus of the Nemthengacha tradition receives a free Major non-Hermetic Virtue, a compulsory Major Flaw, and a free Minor Hermetic Virtue. The Major Non-Hermetic Virtue is Embitterment, a new Major Supernatural Ability. Embitterment is similar to Entrancement ([page 164](#embitterment-1)), but the effects are more specific and potent. Due to this focus, Nemthengacha find it difficult to control other emotions in a target's mind, which spills over into other aspects of Hermetic magic. Each has the Major Hermetic Flaw: Deficient Technique Rego. Since Embitterment depends solely on the Nemthenga's voice, his magic is less dependent on gestures than other Hermetic magi. He receives the Minor Hermetic Virtue: Subtle Magic, at no cost.
+Like every Ex Miscellanea character, a magus of the Nemthengacha tradition receives a free Major non-Hermetic Virtue, a compulsory Major Flaw, and a free Minor Hermetic Virtue. The Major Non-Hermetic Virtue is Embitterment, a new Major Supernatural Ability. Embitterment is similar to Entrancement ([page 164](#entrancement-1)), but the effects are more specific and potent. Due to this focus, Nemthengacha find it difficult to control other emotions in a target's mind, which spills over into other aspects of Hermetic magic. Each has the Major Hermetic Flaw: Deficient Technique Rego. Since Embitterment depends solely on the Nemthenga's voice, his magic is less dependent on gestures than other Hermetic magi. He receives the Minor Hermetic Virtue: Subtle Magic, at no cost.
 
 **Major Non-Hermetic Virtue:** Embitterment
 
@@ -11711,7 +11767,7 @@ For over half of the Houses, it takes 10 seasons of one-to-one interactions with
 
 This rule pertains to seven of the twelve Houses: all four True Lineages, and three of the Societates. The fourth Societas, House Ex Miscellanea, is a special case because an apprentice of a House Ex Miscellanea magus receives a package of House Virtues and Flaws: one Minor Hermetic Virtue, one Major non-Hermetic Virtue, and one Major Hermetic Flaw. Because there are several types of Ex Miscellanea magi, the troupe should decide if an apprentice of a specific tradition learns the House Virtues and Flaws through one-on-one association or through a process similar to a Mystery Initiation like the Mystery Cult Houses.
 
-An apprentice of a magus of a Mystery Cult gains the free House Virtue by undergoing an Initiation to learn the House's Outer Mystery. House Verditius Initiates an apprentice immediately following the opening of an apprentice's Arts. House Bjornaer Initiates an apprentice's Heartbeast at some point during apprenticeship, at the Ritual of Twelve Years (see *Houses of Hermes: Mystery Cults*, [page 16](#page-16)). Houses Criamon and Merinita Initiate apprentices at various times, usually dependent on the master. Initiation into a House's Outer Mystery takes a season.
+An apprentice of a magus of a Mystery Cult gains the free House Virtue by undergoing an Initiation to learn the House's Outer Mystery. House Verditius Initiates an apprentice immediately following the opening of an apprentice's Arts. House Bjornaer Initiates an apprentice's Heartbeast at some point during apprenticeship, at the Ritual of Twelve Years (see *Houses of Hermes: Mystery Cults*, [page 16](<Ars Magica 5e - Houses of Hermes - Mystery Cults.md#page-16>)). Houses Criamon and Merinita Initiate apprentices at various times, usually dependent on the master. Initiation into a House's Outer Mystery takes a season.
 
 The apprentice must learn the same free House Virtue that his parens knows. In a House where there is a choice of House Virtues, the parens can decide which House Virtue is acquired, if he has both. House Flambeau, for example, has the choice of Puissant Perdo or Puissant Ignem. If the master has both Virtues, he can choose either as the apprentice's House Virtue.
 
@@ -11803,7 +11859,7 @@ When investigating an enchanted item by experimenting on it, you take risks not 
 > | 11    | Modified effect |
 > | 12+   | Roll twice more on this chart. |
 
-**Disaster:** You fail miserably. Consult the following table for the result, depending on the number of zeroes rolled on the botch dice. Suffer the effect for the number you roll and for all lower numbers, unless explicitly told otherwise. For example, an explosion (3) also destroys the creation and inflicts Warping Points on the magus.
+**Disaster:** You fail miserably. Consult the following table for the result, depending on the number of zeroes rolled on the botch dice. Suffer the effect for the number you roll and for all lower numbers, unless explicitly told otherwise. For example, an explosion (4) also destroys the creation and inflicts Warping Points on the magus.
 
 | Zeroes | Result                                  |
 | ------ | --------------------------------------- |
@@ -12560,7 +12616,7 @@ These Virtues and Flaws are due to the quality and quantity of the mundane mater
 
 #### Flaws (Free)
 
-**Basic:** The lab setup is incomplete, and not all the necessary equipment has been installed. This Flaw is acquired after the first season of lab construction (see The Standard Hermetic Laboratory, earlier). It is removed after the second season of work completes the lab. –3 General Quality.
+**Basic:** The lab setup is incomplete, and not all the necessary equipment has been installed. This Flaw is acquired after the first season of lab construction (see Creating a Laboratory, [page 250](#creating-a-laboratory)). It is removed after the second season of work completes the lab. –3 General Quality.
 
 **Damaged:** The lab is partially damaged, for example as the result of a lab accident. It takes one season to repair the damage and lose this Flaw. –2 General Quality, –1 Safety, –1 Aesthetics.
 
@@ -12877,7 +12933,7 @@ Intellego spells can grant magical senses to a person. These spells allow the re
 
 It is possible to grant magical senses to many people at once, but this requires Muto Mentem magic, with Intellego Form requisites.
 
-Each magical sense Target grants the recipient information through one of his senses. This information is easily distinguished from mundane information coming through the same sense, but it is subject to the same limitations as the mundane sense. Thus, a magical sense that works with the sense of smell is very bad at giving direction, and can be avoided by staying upwind of the sensor, while a magical sense that works with vision is no good in the dark.
+Each magical sense Target grants the recipient information through one of his senses. This information is easily distinguished from mundane information coming through the same sense, but it is subject to the same limitations as the mundane sense. Thus, a magical sense that works with the sense of smell is very bad at giving direction, and can be avoided by staying downwind of the sensor, while a magical sense that works with vision is no good in the dark.
 
 Magical senses must penetrate the Magic Resistance of creatures sensed, as well as the Magic Resistance (if any) of the person granted the sense. Thus, the Penetration of a magical sense should be recorded for future reference. The mundane sense through which the magical sense grants information does not need to penetrate Magic Resistance.
 
@@ -12951,7 +13007,7 @@ No matter how much flexibility is added to a Formulaic or Ritual spell, it can s
 
 Note that Rego craft magic uses Perception + Finesse, while Creo craft magic uses Intelligence + Finesse. This is because Rego craft magic must work with existing materials, which means that the caster must be sensitive to their properties. Creo craft magic, in contrast, creates its own materials, which means that the caster must understand how the materials need to be to achieve the desired result.
 
-More details about crafting with magic can be found in [*Covenants*, page 49](<Ars Magica 5e - Covenants.md#magic>), and *Houses of Hermes: Societates*, [pages 60–62](#page-60).
+More details about crafting with magic can be found in [*Covenants*, page 49](<Ars Magica 5e - Covenants.md#magic>), and *Houses of Hermes: Societates*, [pages 60–62](<Ars Magica 5e - Houses of Hermes - Societates.md#page-60>).
 
 > #### Ease Factors for Creating and Crafting Objects
 > 
@@ -13167,7 +13223,7 @@ General level spells are open-ended only in the sense that they may be learned a
 
 ### Ritual
 
-Spells requiring rituals are those that fall outside the categories listed for Formulaic and Spontaneous spells described under "Ritual Spells" on [page 213](#page-213). Certain powerful spells and spells inherited from the Cult of Mercury are also Ritual spells. Storyguides should use their discretion in declaring other spells Ritual.
+Spells requiring rituals are those that fall outside the categories listed for Formulaic and Spontaneous spells described under "Ritual Spells" on [page 311](#ritual-spells). Certain powerful spells and spells inherited from the Cult of Mercury are also Ritual spells. Storyguides should use their discretion in declaring other spells Ritual.
 
 ### Requisites
 
@@ -13199,7 +13255,7 @@ Note that even when you learn a spell from another magus, or from a lab text, yo
 
 Animal spells affect all natural living things that are not plants or humans, doing to animals what Mentem and Corpus spells do to people. Animal spells may affect any animal-like mind or body. They also affect things made with animal products, such as leather, bone, or wool.
 
-To tell if an Animal spell will affect the mind of a creature, determine from the animal's Characteristics if it has Cunning or Intelligence. If the creature has Intelligence, a Mentem spell must be used. If it has Cunning, an Animal spell must be used. When a creature or person who has an Intelligence Characteristic is shapechanged, Animal spells that affect the mind are not effective. Instead, Mentem spells are needed. However, the body of such a being may be affected by Animal spells, including spells like *The Falcon's Hood* (PeAn 20).
+To tell if an Animal spell will affect the mind of a creature, determine from the animal's Characteristics if it has Cunning or Intelligence. If the creature has Intelligence, a Mentem spell must be used. If it has Cunning, an Animal spell must be used. When a creature or person who has an Intelligence Characteristic is shapechanged, Animal spells that affect the mind are not effective. Instead, Mentem spells are needed. However, the body of such a being may be affected by Animal spells, including spells like *The Falcon's Hood* (PeAn 25).
 
 If a human body has animal parts (such as bat wings), those parts can be affected by Animal spells, even though the rest of the body is only affected by Corpus spells.
 
@@ -13331,7 +13387,7 @@ You sense the shapes and primary motivations of all animals above a certain size
 
 Animals granted new abilities, such as wings, will need a few minutes to get used to them. When transforming things, you can transform things that they are carrying with appropriate requisites. For example, you could transform a horse and its armor with a Terram requisite.
 
-Animals are not infinitely mutable, and using too many of these spells for too long on an animal can warp its natural constitution and even destroy it. Muto Corpus spells may be examined to get additional ideas and guidelines for Muto Animal Spells. Common sigils seen in Muto Animal spells involve animals being changed in some strange way. Beasts transformed by Julian of Flambeau, with *The Beast Remade* (MuAn 25), might have bright red hair in their new form, while toads created by Silva of Merinita, with *Transformation of the Ravenous Beast to the Torpid Toad* (MuAn 30), might have a comical coloration.
+Animals are not infinitely mutable, and using too many of these spells for too long on an animal can warp its natural constitution and even destroy it. Muto Corpus spells may be examined to get additional ideas and guidelines for Muto Animal Spells. Common sigils seen in Muto Animal spells involve animals being changed in some strange way. Beasts transformed by Julian of Flambeau, with *The Beast Remade* (MuAn 25), might have bright red hair in their new form, while toads created by Silva of Merinita, with *Transformation of the Ravenous Beast to the Torpid Toad* (MuAn 25), might have a comical coloration.
 
 MuAn botches often change the caster instead of the target, or change the target in a way very different from that intended.
 
@@ -14801,7 +14857,7 @@ A straight wall of living oak is created, growing quickly from nearby trees, oth
 ##### The Bountiful Feast
 R: Touch, D: Year, T: Special, Ritual<br>
 This ritual, which must be cast at noon on the day after the winter solstice, attempts to ensure that all crops that grow within its target will be healthy and fruitful. The spell protects against non-magical blight and other diseases. It can't control the weather or prevent others from harming crops, but it does cause crops to be healthier, larger, and tastier than they otherwise would be. The target of this spell is the fields owned by those present at the ritual. The spell must be cast within the region affected by the spell, although that region need not be contiguous. Although food plants are affected most by this ritual, all plants are made healthier to some degree.<br>
-(Base 1, +1 Touch, +4 Year, +4 Special (equivalent to Boundary), +1 Size (for a total of +4 Size, including the +3 from the guideline, so that the area affected is up to about 6 miles across)
+(Base 1, +1 Touch, +4 Year, +4 Special (equivalent to Boundary), +1 Size (for a total of +4 Size, including the +3 from the guideline, so that the area affected is up to about 6 miles across))
 
 <!-- p. 340 --><a id="page-340"></a>
 
@@ -16267,8 +16323,6 @@ R: Touch, D: Conc, T: Ind<br>
 Allows you to talk with natural stone. A stone's answers feel slow and ponderous, but do not actually take any longer than a normal conversation. Though a stone is usually willing to talk, its direction sense and awareness of quickly moving things (such as people) are limited.<br>
 (Base 20, +1 Touch, +1 Conc)
 
-#### LEVEL 30
-
 ##### Sense the Feet That Tread the Earth
 R: Touch, D: Conc, T: Part<br>
 You touch the earth and feel what is moving along the ground within a mile of where you stand. You can tell the direction, distance, weight, number, and manner of movement of moving things. For instance, you might sense "a single 50-stone creature slithering toward us, a hundred rods in that direction." This spell is derived from the Terram tradition from which Guernicus the Founder came, and does not fit well into Hermetic theory.<br>
@@ -16284,7 +16338,7 @@ Allows you to probe the memories of a spirit within a natural stone object. The 
 
 ### Muto Terram Guidelines
 
-The targets below are for changing dirt. To change to or from sand, mud, or clay, use the same level of magnitude as for dirt. To change to or from stone or glass, add one level of magnitude. To change to or from metal or gemstone, add two levels of magnitude. These adjustments only apply once, so that changing metal to metal is only two magnitudes higher.
+The guidelines below are for changing dirt. To change to or from sand, mud, or clay, use the same level of magnitude as for dirt. To change to or from stone or glass, add one level of magnitude. To change to or from metal or gemstone, add two levels of magnitude. These adjustments only apply once, so that changing metal to metal is only two magnitudes higher.
 
 The amount of material you can change is limited by the guidelines for each end. Thus, you can turn a cubic pace of stone into a cubic inch of gemstone with a base Individual.
 
@@ -16435,6 +16489,7 @@ Rego Terram botches often result in the caster being struck by large amounts of 
 ##### Ward against Faeries of the Mountain
 R: Touch, D: Ring, T: Circle<br>
 As *Ward Against Faeries of the Waters* (ReAq Gen), but for faeries of earth and stone. At some angles at night, the ring may be seen as a dark brown dome.<br>
+(Base effect)
 
 #### LEVEL 5
 
@@ -16772,6 +16827,7 @@ The range of the targeted spell increases by one category. You may not affect a 
 ##### Wizard's Vigil
 R: Voice, D: Sun, T: Group<br>
 This spell functions as *Wizard's Communion*, except that the longer duration allows it to be used with Ritual spells. For the purposes of its effect, treat it as a *Wizard's Communion* of two magnitudes lower.<br>
+(Base effect, +2 Sun)
 
 ### Perdo Vim Guidelines
 
@@ -16803,7 +16859,7 @@ You make a Hermetic magic item lose all its powers permanently if the level of t
 
 ##### Masking the Odor of Magic
 R: Touch, D: Sun, T: Ind<br>
-Prevents the detection of a magic spell, or of a magic power in an item or being, by InVi magic, unless the level of the InVi spell exceeds twice the level of this spell – 5 (for example, exceeds 20 for a level 15 version).<br>
+Prevents the detection of a magic spell, or of a magic power in an item or being, by InVi magic, unless the level of the InVi spell exceeds twice (the level of this spell – 5) (for example, exceeds 20 for a level 15 version).<br>
 (Base effect, +1 Touch, +2 Sun)
 
 ##### Unravelling the Fabric of (Form)
@@ -17400,7 +17456,7 @@ All of the Exoteric (that is, House) Mysteries are governed by a separate (House
 
 **INITIATION TOTAL: Presence + (House) Lore + Script bonus**
 
-Note that the Initiation Total is based on the scores of the Mystagogue. There is no die roll; if the total is higher than the required target level the Initiation succeeds. Initiation Scripts and their bonuses are described below, and examples are given in the Hermetic Magic chapter. The target for this total is the Initiation Target Level, which depends on the kind of Virtue to be initiated, Major or Minor:
+Note that the Initiation Total is based on the scores of the Mystagogue. There is no die roll; if the total equals or exceeds the required target level the Initiation succeeds. Initiation Scripts and their bonuses are described below, and examples are given in the Hermetic Magic chapter. The target for this total is the Initiation Target Level, which depends on the kind of Virtue to be initiated, Major or Minor:
 
 **To Initiate a Minor Virtue known by the Mystagogue, the target level is 15**
 
@@ -17426,7 +17482,7 @@ Only one past Ordeal counts towards a new Initiation, and there is a minimum Tar
 
 If the Initiation Total equals or exceeds the Target Level, then the Initiation succeeds automatically. No die roll is made — it is required merely to be properly prepared, and skilled enough to succeed.
 
-If the Mystagogue's Initiation Total does not exceed the Target Level, the Mystagogue may be able to vary and extend the Script, to make it more effective. If that is still not enough (for example, no Script exists) then the Mystagogue can experiment to attempt to discover a Script.
+If the Mystagogue's Initiation Total is lower than the Target Level, the Mystagogue may be able to vary and extend the Script, to make it more effective. If that is still not enough (for example, no Script exists) then the Mystagogue can experiment to attempt to discover a Script.
 
 ### The Initiation Script
 
@@ -18506,7 +18562,7 @@ The Magic realm is often characterized as 'the way the world could be'. Magical 
 
 ### Magical Creatures
 
-Many magical creatures look like particularly fine specimens of mundane things, and although they may have surprising abilities, such as intelligence or the ability to move, these abilities are always suitable to the kind of creature in question. The abilities of magical creatures are explicable, at least after the event, in terms of the abilities of the mundane version, although those abilities may be somewhat hidden. For example, goat's blood can dissolve diamonds, but this ability is only obvious in magical goats. Magical animals, so-called beasts of virtue (see *Realms of Power: Magic*, [pages 55–68](#page-55)), are the most obvious magical creatures, but there are also magical plants, most notably among the trees, and elementals, described in the Bestiary chapter. On the whole, magical animals tend to be more intelligent and have more personality than magical plants, which in turn are superior to elementals in those respects. Some magical creatures are shapechangers, and some of these can take on human form. The human form is almost never the natural form of a shapechanger who belongs to the Magic realm, however. The shapechangers are wolves who can become human, and so on.
+Many magical creatures look like particularly fine specimens of mundane things, and although they may have surprising abilities, such as intelligence or the ability to move, these abilities are always suitable to the kind of creature in question. The abilities of magical creatures are explicable, at least after the event, in terms of the abilities of the mundane version, although those abilities may be somewhat hidden. For example, goat's blood can dissolve diamonds, but this ability is only obvious in magical goats. Magical animals, so-called beasts of virtue (see *Realms of Power: Magic*, [pages 55–68](<Ars Magica 5e - Realms of Power - Magic.md#page-55>)), are the most obvious magical creatures, but there are also magical plants, most notably among the trees, and elementals, described in the Bestiary chapter. On the whole, magical animals tend to be more intelligent and have more personality than magical plants, which in turn are superior to elementals in those respects. Some magical creatures are shapechangers, and some of these can take on human form. The human form is almost never the natural form of a shapechanger who belongs to the Magic realm, however. The shapechangers are wolves who can become human, and so on.
 
 The Magic realm also encompasses a wide range of spirits. Some are spirits of natural substances, such as water and fire. These are generally classed with elementals, although there is a difference in that elementals are essentially physical, while spirits of the elements are essentially spiritual. Since spirits of the elements can generally create the physical element, this distinction is only of importance to Hermetic magi deciding which Form to use to affect a creature. Other magic spirits include spirits of natural places and natural phenomena, such as the spirit of a mountain or of storms. Many powerful magical spirits can take on any form they wish, including human form, and some have powers based on several aspects of the Magic realm. These spirits are normally completely indifferent to human beings, but some enter into mutually profitable arrangements, particularly with humans who are affiliated to the Magic realm in the first place.
 
@@ -18576,7 +18632,7 @@ Infernal areas are among the most vile places in the world. Growth of natural pl
 
 Travelers in or near Infernal areas often find themselves in foul moods. Outlaws on nearby roads act in particularly harsh fashion—the effects of demonic influence in high concentration. Old wounds, especially those received through malevolence, hurt anew. Old conflicts and personality clashes are remembered again, and possibly re-enacted. Of greater concern to magi, Infernal auras interfere with the use of magic.
 
-Infernal auras can be detected by magic, unless an infernal creature is actively hiding their existence. They also tend to reduce in strength during the day, and particularly on holy days, and to increase in power at night. Infernal auras are particularly strong on Easter Saturday, the day between the Crucifixion and the Resurrection. More detail can be found in *Realms of Power: The Infernal*, [pages 10–17](#page-10).
+Infernal auras can be detected by magic, unless an infernal creature is actively hiding their existence. They also tend to reduce in strength during the day, and particularly on holy days, and to increase in power at night. Infernal auras are particularly strong on Easter Saturday, the day between the Crucifixion and the Resurrection. More detail can be found in *Realms of Power: The Infernal*, [pages 10–17](<Ars Magica 5e - Realms of Power - The Infernal.md#page-10>).
 
 #### Sources of Infernal Auras
 
@@ -18616,7 +18672,7 @@ Sites of Faerie aura take as many forms as their inhabitants. They might contain
 
 Regardless of the danger, magi often risk entering Faerie areas in pursuit of magical power. They are places rich in vis — reason enough to challenge many perils, particularly for a magus deprived of magical resources.
 
-Faerie auras tend to vary in strength depending on how closely the surrounding world matches the nature of the faeries within. Thus, a Faerie aura inhabited by beautiful faeries of light would reduce in power during winter and at night, and reach its full power on bright summer days. An aura inhabited by faerie miners would lose strength if there were no miners nearby, but return to full power if a mine was opened. More details on Faerie auras can be found in *Realms of Power: Faerie*, [pages 14–18](#page-14).
+Faerie auras tend to vary in strength depending on how closely the surrounding world matches the nature of the faeries within. Thus, a Faerie aura inhabited by beautiful faeries of light would reduce in power during winter and at night, and reach its full power on bright summer days. An aura inhabited by faerie miners would lose strength if there were no miners nearby, but return to full power if a mine was opened. More details on Faerie auras can be found in *Realms of Power: Faerie*, [pages 14–18](<Ars Magica 5e - Realms of Power - Faerie.md#page-14>).
 
 #### Sources of Faerie Auras
 
@@ -18664,7 +18720,7 @@ Higher Divine auras are very limited in extent. The chapel holding the relics of
 
 <!-- p. 419 --><a id="page-419"></a>
 
-Particular Divine auras may depart from these guidelines, as God makes them where and how He wants. However, the guidelines given here are the ones that He normally seems to follow. While He could withdraw all of the Divine aura from a cathedral, He almost never does so. For more details on Divine auras, see *Realms of Power: The Divine Revised Edition*, [pages 10–17](#page-10).
+Particular Divine auras may depart from these guidelines, as God makes them where and how He wants. However, the guidelines given here are the ones that He normally seems to follow. While He could withdraw all of the Divine aura from a cathedral, He almost never does so. For more details on Divine auras, see *Realms of Power: The Divine Revised Edition*, [pages 10–17](<Ars Magica 5e - Realms of Power - The Divine (Revised).md#page-10>).
 
 ### True Faith
 
@@ -18680,7 +18736,7 @@ A character with Faith Points but no True Faith Score does not benefit from Magi
 
 Each dawn, you regain a number of Faith Points up to your True Faith Score, although if you already have more Faith Points than your True Faith Score, you do not gain additional Points.
 
-For more details on True Faith, see *Realms of Power: The Divine Revised Edition*, [page 56](#page-56).
+For more details on True Faith, see *Realms of Power: The Divine Revised Edition*, [page 56](<Ars Magica 5e - Realms of Power - The Divine (Revised).md#page-56>).
 
 ### Relics
 
@@ -18801,11 +18857,11 @@ The vis produced by a vis source needs to be gathered. Sometimes this is a simpl
 
 > ### Tainted Vis
 >
-> Vis found in non-Magic auras may be tainted by its aura of origin. Faerie vis is generally safe for magi to use, although sometimes it may have strange side effects. It does not, however, tend to distort spells or have bad effects on the magi using it. More details can be found in *Realms of Power: Faerie*, [pages 18–19](#page-18).
+> Vis found in non-Magic auras may be tainted by its aura of origin. Faerie vis is generally safe for magi to use, although sometimes it may have strange side effects. It does not, however, tend to distort spells or have bad effects on the magi using it. More details can be found in *Realms of Power: Faerie*, [pages 18–19](<Ars Magica 5e - Realms of Power - Faerie.md#page-18>).
 >
 > Divine vis makes most magi nervous. First, gathering it often has the potential to annoy the Church. Second, using it in magic seems somehow sacrilegious to many magi, who'd rather not invite Divine retribution.
 >
-> Infernal vis is avoided by all sensible magi. It tends to twist any project to evil ends, and slowly corrupt a magus's personality as he works with it. At the very least, using Infernally tainted vis adds twice as many botch dice as usual to spellcasting, and requires a roll on the experimental results chart for an enchanted item. Magi should be very wary of discoveries made while working with Infernal vis. For information on just how bad it can get, see *Realms of Power: The Infernal*, [pages 18–19](#page-18).
+> Infernal vis is avoided by all sensible magi. It tends to twist any project to evil ends, and slowly corrupt a magus's personality as he works with it. At the very least, using Infernally tainted vis adds twice as many botch dice as usual to spellcasting, and requires a roll on the experimental results chart for an enchanted item. Magi should be very wary of discoveries made while working with Infernal vis. For information on just how bad it can get, see *Realms of Power: The Infernal*, [pages 18–19](<Ars Magica 5e - Realms of Power - The Infernal.md#page-18>).
 
 ---
 
@@ -19858,7 +19914,7 @@ A caladrius will not absorb a terminal illness (its Lesser Immunity would not pr
 
 > ### Essential Traits
 >
-> Essential traits are possessed by some creatures affected by the Magic Realm, and indicate features of their being that are part of their essential nature. Magic cannot, therefore, make them act against those traits. They are indicated with an asterisk in the character statistics; for more details, see *Realms of Power: Magic*, [page 54](#page-54).
+> Essential traits are possessed by some creatures affected by the Magic Realm, and indicate features of their being that are part of their essential nature. Magic cannot, therefore, make them act against those traits. They are indicated with an asterisk in the character statistics; for more details, see *Realms of Power: Magic*, [page 54](<Ars Magica 5e - Realms of Power - Magic.md#page-54>).
 
 <!-- p. 444 --><a id="page-444"></a>
 
@@ -20064,7 +20120,7 @@ Combat:
 
 Soak: +14 (silver cuirass)
 
-Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–20), Incapacitated (21–25), Banished (26+)
+Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Banished (16+)
 
 Abilities: Athletics 4, Great Weapon (long spear) 6, Leadership 6, Teaching (leadership) 3
 
@@ -20192,7 +20248,7 @@ Elementals are not living, thus they cannot suffer wounds; instead, each blow se
 
 > ### A Digression into Physics
 >
-> The universe is made up of building blocks called atoms (from atomas, meaning "uncuttable"). There are four varieties of atoms, and each atom possesses two qualities that govern its nature: earth is cold and dry; water is cold and moist; air is hot and moist; and fire is hot and dry. The corpuscles of atoms are the basic building blocks of all matter, and have size, shape, and color. Corpuscles of earth are cubes, those of water are icosahedrons (shaped like a 20-sided die), air corpuscles are octahedrons (an eight-sided die), and fire corpuscles are tetrahedrons (a four-sided die or pyramid). The size of the corpuscles determine the type of matter that it forms. Small tetrahedral corpuscles make up the fine blue fire that gives the sky its color; whereas large smoky flames are made from the largest corpuscles of fire. Air that is thin and pure is formed from small octahedra; whereas mist is made from large, dense octahedra. Oil receives its thickness from its large corpuscles of water; but very fine atoms make up volatile liquids like spirit of wine. Rock is made of large and heavy corpuscles; whereas sand is made of much finer cubes.
+> The universe is made up of building blocks called atoms (from atomos, meaning "uncuttable"). There are four varieties of atoms, and each atom possesses two qualities that govern its nature: earth is cold and dry; water is cold and moist; air is hot and moist; and fire is hot and dry. The corpuscles of atoms are the basic building blocks of all matter, and have size, shape, and color. Corpuscles of earth are cubes, those of water are icosahedrons (shaped like a 20-sided die), air corpuscles are octahedrons (an eight-sided die), and fire corpuscles are tetrahedrons (a four-sided die or pyramid). The size of the corpuscles determine the type of matter that it forms. Small tetrahedral corpuscles make up the fine blue fire that gives the sky its color; whereas large smoky flames are made from the largest corpuscles of fire. Air that is thin and pure is formed from small octahedra; whereas mist is made from large, dense octahedra. Oil receives its thickness from its large corpuscles of water; but very fine atoms make up volatile liquids like spirit of wine. Rock is made of large and heavy corpuscles; whereas sand is made of much finer cubes.
 >
 > The moist quality causes a thing to adapt to its external conditions, whereas dryness causes a thing to define its own shape and bounds. As a consequence, moist things tend to be volatile and expansive, since they can fill spaces in their surroundings, whereas dry things are fixed and structured. Hotness causes matter to separate and seek those of its own kind, but coldness promotes mixing of matter and coagulation. The world is formed of four regions of elemental matter, with the self-defining dry elements forming the innermost layer of earth and the outermost layer of fire. The two cold elements sink to the center of the earth whereas the two hot ones seek to separate and rise, leaving the final order, from the center, as earth, water, air, and fire. Beyond the region of fire is the Lunar Sphere, which separates the material and the celestial realms. More details on this issue can be found in *Art & Academe*.
 
@@ -20344,7 +20400,7 @@ Abilities: Athletics 2 (when hunting), Brawl 3 (bludgeon), Hunt 3+3 (river banks
 
 Powers:
 
-*Drown*, 0 points, Init +0, Aquam:<br>
+*Drown*, 0 points, Init –6, Aquam:<br>
 see insert on previous page for details.
 
 *Chill Touch*, 2 point, Init 0, Ignem:<br>
@@ -20428,7 +20484,7 @@ Notes: A creature born of storms, it can be devastating if roused. Its Shapeshif
 
 ### Fire Elementals
 
-Fire elementals, or phlegethi (singular phlegethus, meaning "burners"), also go by a host of other names, such as ignigena (Latin for "fireborn"), vulcans, rolamandri, salamanders (not to be confused with the Beasts of Virtue), and aethnici (a term also used for fiery demons; see *Realms of Power: The Infernal*, [page 67](#page-67)). They are uncommon on earth, for they can only rarefy from naturally occurring sources of flame — usually lightning strikes, but occasionally earth-fires, certain natural alchemical reactions, or the fire from the upper atmosphere. Feeding a naturally lit fire with fuel does not inhibit rarefication, and once formed, a fire elemental can consume normal fuel. A fire elemental is often short-lived, lasting as long as it has fuel, and prone to sudden movements of remarkable speed. Man's fascination for fire is often enhanced when viewing fire elementals, and they can easily beguile those who stare too deeply.
+Fire elementals, or phlegethi (singular phlegethus, meaning "burners"), also go by a host of other names, such as ignigena (Latin for "fireborn"), vulcans, rolamandri, salamanders (not to be confused with the Beasts of Virtue), and aethnici (a term also used for fiery demons; see *Realms of Power: The Infernal*, [page 67](<Ars Magica 5e - Realms of Power - The Infernal.md#page-67>)). They are uncommon on earth, for they can only rarefy from naturally occurring sources of flame — usually lightning strikes, but occasionally earth-fires, certain natural alchemical reactions, or the fire from the upper atmosphere. Feeding a naturally lit fire with fuel does not inhibit rarefication, and once formed, a fire elemental can consume normal fuel. A fire elemental is often short-lived, lasting as long as it has fuel, and prone to sudden movements of remarkable speed. Man's fascination for fire is often enhanced when viewing fire elementals, and they can easily beguile those who stare too deeply.
 
 A phlegethus appears as a collection of flames that move contrary to nature. Each flame is actually a tetrahedron; sometimes these pyramids may be stretched long and thin, while at other times they may be low and flat. The motivations and instincts of a fire elemental are basic: they desire to burn, to consume cold and replace it with heat, and to escape confinement.
 
@@ -21224,7 +21280,7 @@ Soak: +9\*
 
 \* Faerie metal scale, made of glamor using the Shift Human Shapes Power.
 
-Wound Penalties: –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (19–25), Dead (26+)
+Wound Penalties: –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (19–24), Dead (25+)
 
 Pretenses: Awareness 1 (enemies), Brawl 3\* (knights), Carouse 3 (feasts), Charm 1 (ladies), Etiquette 3 (chivalrous combat), Faerie Speech 5 (boasting), Hunt 2 (humans), Leadership 2 (guards), Ride 3 (horses), Single Weapon 4\* (varies).
 
@@ -21447,7 +21503,7 @@ The wolf does have one weakness. He cannot enter holy ground, so a victim who ca
 
 ### Valkyrie
 
-Faerie Might: 20
+Faerie Might: 20 (Corpus)
 
 Characteristics: Int 0, Per 0, Pre 0, Com 0, Str 0, Sta 0, Dex +3, Qik +1
 
@@ -21582,7 +21638,7 @@ The Forest Lord is found in Slavic lands. He usually appears as a tall, pale, be
 > | ------------ | ----- | ----- | ----- | ------------- | ---- |
 > | –3 or lower  | 1–2   | 3–4   | 5–6   | 7–8           | 9+   |
 > | –1           | 1–4   | 5–8   | 9–12  | 13–16         | 17+  |
-> | +1           | 1–6   | 7–12  | 13–18 | 19–25         | 26+  |
+> | +1           | 1–6   | 7–12  | 13–18 | 19–24         | 25+  |
 > | +3           | 1–8   | 9–16  | 17–24 | 25–32         | 33+  |
 > | +7           | 1–12  | 13–24 | 25–36 | 37–48         | 49+  |
 > #### Great Lezi Variants
@@ -21718,7 +21774,7 @@ Demons may be summoned and compelled by Hermetic Magic, although the Oath of Her
 
 #### Demonic Weaknesses
 
-All demons are vulnerable to expressions of God's power, whether this is the sacraments of a faith, a prayer from a devout follower, or the relic of a saint. Relics, as supremely holy items, are anathema to demons, as described in the Realms chapter ([page 419](#page-419)). A character who has a focus for her prayers (such as a rosary, a phylactery or so forth) and who successfully invokes God's aid to defeat a demon (see *Realms of Power: The Divine*, [page 41](#page-41)) gains twice the usual bonus. Any object which is an intrinsic part of Divine worship, but not actually a relic in its own right (such as a Church bible, the Host, the scrolls of the Torah) is a Vulnerability (see below) of all demons.
+All demons are vulnerable to expressions of God's power, whether this is the sacraments of a faith, a prayer from a devout follower, or the relic of a saint. Relics, as supremely holy items, are anathema to demons, as described in the Realms chapter ([page 419](#page-419)). A character who has a focus for her prayers (such as a rosary, a phylactery or so forth) and who successfully invokes God's aid to defeat a demon (see *Realms of Power: The Divine*, [page 41](<Ars Magica 5e - Realms of Power - The Divine (Revised).md#page-41>)) gains twice the usual bonus. Any object which is an intrinsic part of Divine worship, but not actually a relic in its own right (such as a Church bible, the Host, the scrolls of the Torah) is a Vulnerability (see below) of all demons.
 
 <!-- p. 478 --><a id="page-478"></a>
 
@@ -21880,7 +21936,7 @@ Bartholomew can bless a particular commercial venture, so that chance favors it 
 *Project Curse*, 1 point, Init +0, Vim:<br>
 The inverse of Project Blessing, this effect makes everything that could go wrong, go wrong. It takes at most a month to drive someone to bankruptcy through this power. As for the blessing, the curse only lasts for one day at a time.
 
-*Coagulation*, 3 points, Init –1, Corpus
+*Coagulation*, 5 points, Init –1, Corpus
 
 *Obsession*, 1 to 3 points, Init –5, Vim: Avarice
 
@@ -22003,7 +22059,7 @@ Vis: 3 pawns of Mentem, in hair.
 
 Appearance: Bordelon appears as a stern-faced old woman, with hair tied back in such a tight bun that it distorts her face. Her small horns are hidden within this hair. Her skin is mottled with liver-spots, and she wears an austere gown which covers her cloven hooves and forked tail. She affects the demeanor of a stern governess. She carries a switch of willow bound with leather, which she wields with expert ability to inflict the most pain.
 
-Bordelon believes that meekness is a virtue, and that those who strive to better themselves are victims of pride. Her goal is to crush all ambition and prevent those whom she watches from committing the very sin of Satan himself. Bordelon chooses a child early on in his life, and becomes his personal tormentor (granting the Story Flaw Plagued by a Demon). The child soon learns that the demon's periodic appearances are more frequent whenever he tries to distinguish himself from his peers, so her victims tend to become withdrawn, unambitious and meek. Whenever her victim acts in a way that would grant a Confidence point due to increased self-worth, he can expect a visit from Bordelon to punish the presumption.
+Bordelon believes that meekness is a virtue, and that those who strive to better themselves are victims of pride. Her goal is to crush all ambition and prevent those whom she watches from committing the very sin of Satan himself. Bordelon chooses a child early on in his life, and becomes his personal tormentor (granting the Story Flaw Plagued by Supernatural Entity (demon)). The child soon learns that the demon's periodic appearances are more frequent whenever he tries to distinguish himself from his peers, so her victims tend to become withdrawn, unambitious and meek. Whenever her victim acts in a way that would grant a Confidence point due to increased self-worth, he can expect a visit from Bordelon to punish the presumption.
 
 <!-- p. 483 --><a id="page-483"></a>
 
@@ -22050,7 +22106,7 @@ Vis: 5 pawns of Auram vis prava, left behind as black sand when dispersed.
 
 Appearance: Usually manifests as a giant shapeless vortex of raging black sand using its Auram powers. To those with Second Sight, a giant humanoid shadow can be discerned within the sandstorm.
 
-This wild desert storm spirit, or buran, once plagued the small village of Yenghissar along the route to Khashgar, bringing devastation to the crops and herd animals every seven years. It is now bound by an Infernally-aligned sahir using the Goetic Art of Binding (see *Realms of Power: The Infernal*, [page 117](#page-117)). A speechless, destructive force of fury incarnate, it rages to be released and constantly strives to create elemental havoc around the thoughtless sahir who has trapped it within his ancestral sword.
+This wild desert storm spirit, or buran, once plagued the small village of Yenghissar along the route to Khashgar, bringing devastation to the crops and herd animals every seven years. It is now bound by an Infernally-aligned sahir using the Goetic Art of Binding (see *Realms of Power: The Infernal*, [page 117](<Ars Magica 5e - Realms of Power - The Infernal.md#page-117>)). A speechless, destructive force of fury incarnate, it rages to be released and constantly strives to create elemental havoc around the thoughtless sahir who has trapped it within his ancestral sword.
 
 Unlike many other corrupt jinn, the buran lacks the Coagulation and Obsession powers common to most demons and is an insubstantial spirit, unable to affect the physical world except through its magic. It is an example of an Infernal storm spirit likely to be found in the Taklamakan Desert, although much stronger and less powerful creatures also exist (see *The Cradle and the Crescent*, Chapter 9: On the Silk Road and Beyond...). Many travelers' tales tell of companions fallen behind who are tempted off the track by the illusions created by these demons.
 
@@ -22098,7 +22154,7 @@ Upon death, this demon's body explodes, sending shards of debris up to 20 paces 
 *Obsession*, 1 to 3 points, Init –5, Vim: Cowardice
 
 *Recalcitrance*, 0 points, Init constant, Vim:<br>
-Any attempt to control (but not destroy) the demon with any form of supernatural power (Magical, Divine or otherwise) treats the demon's Might as if it were one and a half times its actual Might, or otherwise has its Ease Factor increased by 50%. For example, a Circular Ward Against Demons of 30th level is needed to stop Fimus.
+Any attempt to control (but not destroy) the demon with any form of supernatural power (Magical, Divine or otherwise) treats the demon's Might as if it were one and a half times its actual Might, or otherwise has its Ease Factor increased by 50%. For example, a Circular Ward Against Demons of 15th level is needed to stop Fimus.
 
 Weakness: Abhorrent Material (Cinnamon)
 
@@ -22141,7 +22197,7 @@ Powers:
 *Change Form*, 0 points, Init +0, Corpus:<br>
 Michael can change his appearance to match that of any human being. The change includes clothes and other equipment, as necessary.
 
-*Coagulation*, 3 points, Init –1, Corpus
+*Coagulation*, 1 point, Init –1, Corpus
 
 *Obsession*, 1 to 3 points, Init –5, Vim: Sensitivity to Mockery
 
@@ -22203,7 +22259,7 @@ Makes the target person unnaturally calm about talking to a large wolf. It doesn
 *Dominate Wolves*, 0 points, Init +18, Animal:<br>
 Polandrus can establish absolute control over any wolf. The wolf doesn't like it, but Polandrus doesn't care. This power applies to mundane wolves, wolves with Might scores, and to characters who can naturally take the form of a wolf, including shapechangers, lycanthropes, skinchangers, and Bjornaer with wolf heartbeasts, but not including magi who change using spells. Once established, the domination lasts until Polandrus decides to drop it, the dominated wolf enters a Dominion aura of level 3 or higher, or someone dispels the power.
 
-*Coagulation*, 3 points, Init –1, Animal
+*Coagulation*, 2 points, Init –1, Animal
 
 *Obsession*, 1 to 3 points, Init –5, Vim: Secrecy
 
@@ -22640,7 +22696,7 @@ Appearance: A large man, with golden-tinged skin and burning-bright hair, dresse
 
 Seferiel is an angel with special responsibility for Hermetic magi. Most of the time, he seeks to draw them closer to God, but sometimes he acts as the instrument of God's vengeance against those who are particularly wicked. His attitude depends slightly on whether magic is inherently sinful in your saga; his suggested courses of action depend on this more strongly. However, either way he likes Hermetic magi, in general, and finds them fascinating people. He often pretends to be a magus in order to get to know people better, and find out what they are really like.
 
-Seferiel sometimes takes an interest in a particular magus, one whom he sees has great potential, and is a suitable antagonist for the Plagued by Angel Story Flaw. His divinely-appointed mission is, however, to the Order as a whole, and he travels across Europe to bring God's message to as many magi as possible.
+Seferiel sometimes takes an interest in a particular magus, one whom he sees has great potential, and is a suitable antagonist for the Plagued by Supernatural Entity (angel) Story Flaw. His divinely-appointed mission is, however, to the Order as a whole, and he travels across Europe to bring God's message to as many magi as possible.
 
 <!-- p. 493 --><a id="page-493"></a>
 
@@ -23196,7 +23252,7 @@ A princess of the Lombards, then the wife of the Duke of Apulia and Sicily, Sike
 
 Petronilla is recorded as having armed herself as a knight and fought in battles during the reign of Henry II, perhaps due to the absence of her husband. A namesake was active during the wars of John against his barons, and purchased the right to select her own husband. This Petronilla used John's desperation for money to haggle the relatively good price of 4000 marks. The latter Petronilla has only been dead eight years.
 
-#### Political Success: Matilda of Tuscany:
+#### Political Success: Matilda of Tuscany
 
 Matilda's parents were allies of the Pope, and open rebels against his rival the Emperor. Matilda was trained in warfare from an early age. Her tutor was later the commander of her forces and stated he had trained her in lance, pike, axe and sword. Matilda is widely believed to have ridden into battle from her teenage years.
 
@@ -24177,7 +24233,7 @@ All combat rolls use stress dice.
   - c. Subtract them to find Attack Advantage. If it's...
     - i. 0 or less, the attack missed. Move on to step 3.
     - ii. 1 or greater, calculate your Damage Total and target's Soak Total.
-  - e. Subtract them, then refer to the Damage Table. Find target's size, then your result on that row. That column's header shows the wound dealt.
+  - d. Subtract them, then refer to the Damage Table. Find target's size, then your result on that row. That column's header shows the wound dealt.
 3. Repeat step 2 for the next highest initiative if they attack.
 4. Once all parties have acted once, return to step 2 for the first party again. Initiative is not re-rolled.
 
@@ -24404,7 +24460,7 @@ If you're making up a new spell …
 | –1 to –5 | Yes | 2 |
 | –6 to –10 | Yes | 3 |
 | –11 to –15 | No | 4 |
-| –16 or more | No | 5 |
+| –16 or lower | No | 5 |
 
 #### Words and Gestures
 
@@ -24457,7 +24513,7 @@ If you're making up a new spell …
 
 *p84, p219–220*
 
-**HERMETIC PENETRATION TOTAL:** Casting Total + Penetration Bonus – Spell Level + Aura Modifier
+**HERMETIC PENETRATION TOTAL:** Casting Total + Penetration Bonus – Spell Level
 
 **CREATURE POWER PENETRATION TOTAL:** Might Score – (5 x Might Point cost of the power) + Penetration Bonus + Aura Modifier
 
@@ -24814,7 +24870,7 @@ FAMILIAR BONDING COST: 1 pawn vis per five levels or fraction of the binding Lab
 - Use standard teaching rules.
 - At least 1 season per year, must extend Parma Magica to cover the apprentice.
 - Opening the Arts takes 1 season, must have a score of 5 or higher in every Art or the apprentice gains a Deficiency in the Art.
-- If the apprentice has a Supernatural Ability, must have Intellego Vim Lab Total at least 5 × score in the Ability, minimum 10 for a Minor Virtue, 30 for Major (10 for a Minor Virtue with no Ability, 10 for a Major). For multiple abilities, add all the scores together. If Lab Total is at least double this level, the ability may be retained or converted into a Hermetic Virtue; otherwise, it is lost.
+- If the apprentice has a Supernatural Ability, must have Intellego Vim Lab Total at least 5 × score in the Ability, minimum 10 for a Minor Virtue, 30 for Major (10 for a Minor Virtue with no Ability, 30 for a Major). For multiple abilities, add all the scores together. If Lab Total is at least double this level, the ability may be retained or converted into a Hermetic Virtue; otherwise, it is lost.
 
 #### Teaching Hermetic Virtues
 
@@ -24922,7 +24978,7 @@ Linked trigger: +3 levels
 | 11    | Modified effect                |
 | 12+   | Roll twice more on this chart. |
 
-**Disaster:** You fail miserably. Consult the following table for the result, depending on the number of zeroes rolled on the botch dice. Suffer the effect for the number you roll and for all lower numbers, unless explicitly told otherwise. For example, an explosion (3) also destroys the creation and inflicts Warping Points on the magus.
+**Disaster:** You fail miserably. Consult the following table for the result, depending on the number of zeroes rolled on the botch dice. Suffer the effect for the number you roll and for all lower numbers, unless explicitly told otherwise. For example, an explosion (4) also destroys the creation and inflicts Warping Points on the magus.
 
 | Zeroes | Result |
 |--------|--------|
@@ -25777,7 +25833,7 @@ p168–170 p391
 | &nbsp;&nbsp;Natural Weapons Table | [440](#natural-weapons-table) |
 | &nbsp;&nbsp;Physical Characteristics | [437](#2-characteristics) |
 | &nbsp;&nbsp;*see also [Animals](#mundane-beasts)* |  |
-| Beasts of Virtue | [413](#magical-creatures) |
+| Beasts of Virtue | [413](#magical-creatures-1) |
 | Bee King (Virtue) | [72](#bee-king) |
 | Beholden (Hook) | [182](#major-hooks) |
 | Beloved Rival (Flaw) | [120](#beloved-rival) |
@@ -26407,7 +26463,7 @@ p168–170 p391
 | &nbsp;&nbsp;Free Will | [478](#demons-and-free-will) |
 | &nbsp;&nbsp;Horrifying Appearance | [487](#horrifying-appearance) |
 | &nbsp;&nbsp;and Magic | [477](#demons-and-magic) |
-| &nbsp;&nbsp;Powers | [475](#demonic-powers) |
+| &nbsp;&nbsp;Powers | [475](#demonic-powers-1) |
 | &nbsp;&nbsp;Religious Limitations | [478](#religious-limitations-on-demons) |
 | &nbsp;&nbsp;Weaknesses | [477](#demonic-weaknesses) |
 

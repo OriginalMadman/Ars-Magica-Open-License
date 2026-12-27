@@ -59,6 +59,12 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 55 | does not carry over the magus’ Lab Total | does not carry over to the magus’ Lab Total |
 | 56 | a magical creatures | a magical creature |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 40 | Apprentice of House Verditius: Wound Penalties Incapacitated (13–15), Dead (16+) | Incapacitated (13–16), Dead (17+) | this edition |
+
 ### Definitive Edition Differences
 
 These are noted only; the text is left as printed.
@@ -1166,7 +1172,7 @@ Soak: 0
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–4), –3 (5–8), –5 (9–12), Incapacitated (13–15), Dead (16+)
+Wound Penalties: –1 (1–4), –3 (5–8), –5 (9–12), Incapacitated (13–16), Dead (17+)
 
 Abilities: Artes Liberales 1 (rhetoric), Brawl 2 (dagger), Craft: Goldsmith 3 (fine details), Guile 2 (women), Latin 2 (Hermetic usage), Magic Theory 2 (enchanting items), Native Language 5 (metalworking terminology), Stealth 2 (shadowing)
 

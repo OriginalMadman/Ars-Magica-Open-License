@@ -552,7 +552,7 @@ A princess of the Lombards, then the wife of the Duke of Apulia and Sicily, Sike
 
 Petronilla is recorded as having armed herself as a knight and fought in battles during the reign of Henry II, perhaps due to the absence of her husband. A namesake was active during the wars of John against his barons, and purchased the right to select her own husband. This Petronilla used John's desperation for money to haggle the relatively good price of 4000 marks. The latter Petronilla has only been dead eight years.
 
-#### Political Success: Matilda of Tuscany:
+#### Political Success: Matilda of Tuscany
 
 Matilda's parents were allies of the Pope, and open rebels against his rival the Emperor. Matilda was trained in warfare from an early age. Her tutor was later the commander of her forces and stated he had trained her in lance, pike, axe and sword. Matilda is widely believed to have ridden into battle from her teenage years.
 

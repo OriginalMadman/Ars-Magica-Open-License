@@ -31,6 +31,12 @@ No official errata are listed for this book on the [Ars Magica Fifth Edition Err
 | 5 | suspicion.. | suspicion. |
 | 3 | Appearance:. | Appearance: |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 3 | Courser: Wound Penalties –5 (16–21) (15 is skipped) | –5 (15–21) | this edition |
+
 <!-- p. 1 --><a id="page-1"></a>
 
 The beasts of Mythic Europe are not quite the same as normal animals in the real world. The ferocity of wild animals, in particular, is exaggerated for dramatic purposes. In Mythic Europe, it is not uncommon for beasts such as wolves to attack humans.
@@ -361,7 +367,7 @@ Soak: +3
 
 Fatigue Levels: OK, 0/0, –1/-1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1-7), –3 (8-14), –5 (16-21), Incapacitated (22-28), Dead (29+)
+Wound Penalties: –1 (1-7), –3 (8-14), –5 (15-21), Incapacitated (22-28), Dead (29+)
 
 Abilities: Athletics 4 (long-distance running), Awareness 3 (noises)
 

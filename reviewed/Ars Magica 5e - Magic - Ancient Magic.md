@@ -128,6 +128,12 @@ Includes the typo, grammar and name-consistency corrections of the previous comm
 
 *Not applied from v1:* the Serpent-dryad’s Magic Might 5 is given in the text (p. 99) and was not added to its statistics, as the printed block omits it; “Araqiel” in the quotation from *I Enoch* (p. 66) is kept as printed; v1’s editorial rewordings (e.g. the Fertility Ritual example on p. 57) are not corrections of errors and were not applied.
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 129 | Queen Brimo Trimorphos: Wound Penalties –3 (2–10) | –3 (6–10) | this edition |
+
 ### Definitive Edition Differences
 
 These are noted only; the text is left as printed.
@@ -140,6 +146,12 @@ These are noted only; the text is left as printed.
 
 - The framed creature boxes in chapters 1, 4, 7 and 8 print one title; the markdown repeats it as a `####` stat-block name.
 - The chapter six title is printed “Heron of Alexandria’s” and is kept as printed.
+
+### Noted, Not Changed
+
+These are printed as listed: slips whose correction is not certain.
+
+- **pp. 15, 16, 17, 19, 26:** Wound Penalties “Incapacitated (20+)” after –5 (11–15) skip 16–19: Mongol Trooper, Orlock, Mongol Spirit Shaman, Guardians of Eden, Cain. Incapacitated (16–20) in the core rules; the Guardians are also Size +2 with the ranges of Size 0.
 
 <!-- p. 1 --><a id="page-1"></a>
 
@@ -4917,7 +4929,7 @@ Soak: +4
 
 Fatigue Levels: n/a
 
-Wound Penalties: –1 (1–5), –3 (2–10), –5 (11–15), Incapacitated (16–20)\*
+Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16–20)\*
 
 \* When manifested only
 

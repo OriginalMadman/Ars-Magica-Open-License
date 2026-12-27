@@ -14,7 +14,7 @@ Virtues and Flaws are either Minor or Major. Virtues cost points, while Flaws gr
 
 Virtues provide a benefit to the character, pure and simple. Players rarely try to avoid getting the benefits they have paid for, so the main problem is making sure that they do not try to get benefits in areas they shouldn't.
 
-Flaws come in two broad types. General, Hermetic, and Supernatural Flaws hinder the character, while Personality, Social Status, and Story Flaws enhance stories. The first category do not have to enhance stories, and the second do not have to hinder the character. If a General, Hermetic, or Supernatural Flaw will not hinder a character, it is not a Flaw, and the character should not be allowed to take it. Similarly, if a Story, Social Status, or Personality Flaw will not enhance stories, a character should not be allowed to take it. Thus, if you do not want to involve demons in your saga, no character can take Plagued by Demon as a Flaw. Conversely, a player who takes a Story Flaw is saying that he wants his character to be involved in that sort of story, so he should make sure that that is true.
+Flaws come in two broad types. General, Hermetic, and Supernatural Flaws hinder the character, while Personality, Social Status, and Story Flaws enhance stories. The first category do not have to enhance stories, and the second do not have to hinder the character. If a General, Hermetic, or Supernatural Flaw will not hinder a character, it is not a Flaw, and the character should not be allowed to take it. Similarly, if a Story, Social Status, or Personality Flaw will not enhance stories, a character should not be allowed to take it. Thus, if you do not want to involve demons in your saga, no character can take Plagued by Supernatural Entity (demon) as a Flaw. Conversely, a player who takes a Story Flaw is saying that he wants his character to be involved in that sort of story, so he should make sure that that is true.
 
 Note that Flaws are not 'things you would not want to have were you the character'. They may be things you would very much like to have, but because they are a hindrance or a story hook, they still count as Flaws. This means that some characters may be extremely keen to keep their Flaws. Even more so, a game Flaw need not be a moral flaw, and a game Virtue need not be a moral virtue. Indeed, most moral virtues work well as Personality or Story Flaws, because they get the character involved in stories.
 
@@ -150,7 +150,7 @@ A Major Personality Flaw is an aspect of the character's personality that define
 | Category          | Virtues / Flaws |
 | ----------------- | --------------- |
 | **Free Virtues**  | Apprentice, Covenfolk, Craftsman, Domestic Animal, Hermetic Magus, Laborer, Merchant, Paid Rights, Peasant, Wanderer |
-| **Minor Virtues** | Custos, Factor, Failed Apprentice, Forge-Companion, Gentleman/woman, Lone Redcap, Mercenary Captain, Merchant Adventurer, Wise One |
+| **Minor Virtues** | Custos, Factor, Failed Apprentice, Forge-Companion, Gentleman/woman, Lone Redcap, Mercenary Captain, Merchant Adventurer, Turb Trained, Wise One |
 | **Major Virtues** | Capo, Partner, Redcap, Venditor |
 | **Minor Flaws**   | Branded Criminal, Companion Animal, Outcast, Outlaw Leader, Outsider, Usurer |
 | **Major Flaws**   | Outlaw, Outsider |
@@ -159,7 +159,7 @@ A Major Personality Flaw is an aspect of the character's personality that define
 
 | Category          | Virtues / Flaws |
 | ----------------- | --------------- |
-| **Minor Virtues** | Baccalaureus, Beadle, Brother Chaplain, Brother Knight, Brother Sergeant, Clerk, Falconer, Guild Apprentice, Guild Master, Journeyman, Jurist, Knight, Marshal, Master of Kennels, Mendicant Friar, Notary, Priest, Religious, Simple Student, Templar Administrator, Templar Office Holder, Templar Specialist, Town Magistrate, University Grammar Teacher |
+| **Minor Virtues** | Baccalaureus, Beadle, Brother Chaplain, Brother Knight, Brother Sergeant, Clerk, Falconer, Guild Apprentice, Guild Master, Journeyman, Jurist, Knight, Lupus, Marshal, Master of Kennels, Mendicant Friar, Notary, Priest, Religious, Simple Student, Templar Administrator, Templar Office Holder, Templar Specialist, Town Magistrate, University Grammar Teacher |
 | **Free Virtues**  | Male Guild Sponsor, Nuntius, Templar Confrere/Consoeur, Templar Servant |
 | **Major Virtues** | Cathedral School Master, Doctor in (Faculty), Guild Dean, Landed Noble, Magister in Artibus, Magister in Medicina, Senior Clergy, Senior Master, Templar Commander |
 | **Minor Flaws**   | Failed Journeyman, Failed Master, Failed Monk/Nun, Surgical Empiricus  |
@@ -194,9 +194,9 @@ A Major Personality Flaw is an aspect of the character's personality that define
 
 #### North Africa
 
-| Category         | Virtues / Flaws |
-| ---------------- | --------------- |
-| **Minor Virtue** | Mazdean Priest  |
+| Category          | Virtues / Flaws           |
+| ----------------- | ------------------------- |
+| **Minor Virtues** | Ineslemen, Mazdean Priest |
 
 #### Provençal
 
@@ -210,6 +210,8 @@ A Major Personality Flaw is an aspect of the character's personality that define
 | ----------------- | --------------- |
 | **Free Virtues**  | Shamash, Sofer  |
 | **Minor Virtues** | Rabbi, Shadchan |
+| **Major Virtue**  | Rosh Beth Din   |
+| **Minor Flaw**    | Gabai           |
 
 <!-- p. 66 --><a id="page-66"></a>
 
@@ -416,6 +418,7 @@ General Virtues and Flaws cover everything else. Most provide bonuses or penalti
 [Maker of Textured Vessels](#maker-of-textured-vessels)<br>
 [Maker of Water Vessels](#maker-of-water-vessels)<br>
 [Master of (Form) Creatures](#master-of-form-creatures)<br>
+[Minor Enchantments](#minor-enchantments)<br>
 [Muse](#muse)<br>
 [Persona](#persona)<br>
 [Personal Power](#personal-power)<br>
@@ -464,6 +467,7 @@ General Virtues and Flaws cover everything else. Most provide bonuses or penalti
 [Jurist](#jurist)<br>
 [Knight](#knight)<br>
 [Lone Redcap](#lone-redcap)<br>
+[Lupus](#lupus-the-wolf)<br>
 [Mamluk](#mamluk)<br>
 [Marshal](#marshal)<br>
 [Master of Kennels](#master-of-kennels)<br>
@@ -485,6 +489,7 @@ General Virtues and Flaws cover everything else. Most provide bonuses or penalti
 [Templar Specialist](#templar-specialist)<br>
 [Town Magistrate](#town-magistrate)<br>
 [Troubadour/Trobairitz](#troubadourtrobairitz)<br>
+[Turb Trained](#turb-trained)<br>
 [University Grammar Teacher](#university-grammar-teacher)<br>
 [Wise One](#wise-one)
 
@@ -773,7 +778,7 @@ You age incredibly slowly, and may live for hundreds of years. You need make an 
 
 Due to your great size, you must eat vast amounts of food (equal to what three normal people would eat in a day), and have the Minor Personality Flaw Greedy (which counts as one of your normal Flaws). If you go without food for even a single day you fall into a deep slumber, a kind of supernatural hibernation. You will starve to death in (2 + your Divine Might) days unless you are fed your own body weight in food. After awakening, you suffer a number of lost Long-Term Fatigue Levels equal to the number of days you went without food. (Note that this Virtue does not itself grant Divine Might; see Strong Angelic Heritage, later.)
 
-You may not take The Gift or True Faith, Hermetic Virtues or Flaws, Methods or Powers (see *Realms of Power: The Divine, Revised Edition*, [pages 46–56](<Ars Magica DE - 03. Characters.md#page-46>)), Virtues such as Giant, Mythic, or Faerie Blood, Flaws such as Age Quickly or Lycanthrope, or Virtues or Flaws that affect your Size. A descendant of the Nephilim without Divine Might could, in theory, learn supernatural powers (other than Divine Methods and Powers) from any realm, but that is very rare. Magi and Grogs may not take this Virtue.
+You may not take The Gift or True Faith, Hermetic Virtues or Flaws, Methods or Powers (see *Realms of Power: The Divine, Revised Edition*, [pages 46–56](<../Ars Magica 5e - Realms of Power - The Divine (Revised).md#page-46>)), Virtues such as Giant, Mythic, or Faerie Blood, Flaws such as Age Quickly or Lycanthrope, or Virtues or Flaws that affect your Size. A descendant of the Nephilim without Divine Might could, in theory, learn supernatural powers (other than Divine Methods and Powers) from any realm, but that is very rare. Magi and Grogs may not take this Virtue.
 
 #### Book Learner
 *Minor, General*<br>
@@ -823,7 +828,7 @@ You are very careful with a specific Ability, and are less likely to fail specta
 
 #### Clan Ilfetu
 *Minor, Hermetic*<br>
-The character is a member of Clan Ilfetu within House Bjornaer, and has received extra training in the rituals of the House. You receive 50 extra experience points that may be spent on House Bjornaer Lore, Magic Lore (with a specialty in the Great Beasts), and Gothic, the dead language that the House uses for all of its rituals. It is possible that the magus has also been Initiated into the Esoteric Mystery of Divination and Augury (see [*The Mysteries Revised Edition*, page 58](<../Ars Magica 5e - The Mysteries (Revised).md#chapter-seven-divination--augury>)); if so, that Virtue must be purchased with the normal allowance of ten points of Virtues and Flaws. Clan Ilfetu teaches the Divination method of haemagmomancy, which is divination by observing the blood splatters of wounded animals; this gives the following bonuses to Divination: +5 family, +3 Corpus. See *Houses of Hermes: Mystery Cults*, [page 12](<Ars Magica DE - 02. The Order of Hermes.md#page-12>), for more details on House Bjornaer and the role of Clan Ilfetu.
+The character is a member of Clan Ilfetu within House Bjornaer, and has received extra training in the rituals of the House. You receive 50 extra experience points that may be spent on House Bjornaer Lore, Magic Lore (with a specialty in the Great Beasts), and Gothic, the dead language that the House uses for all of its rituals. It is possible that the magus has also been Initiated into the Esoteric Mystery of Divination and Augury (see [*The Mysteries Revised Edition*, page 58](<../Ars Magica 5e - The Mysteries (Revised).md#chapter-seven-divination--augury>)); if so, that Virtue must be purchased with the normal allowance of ten points of Virtues and Flaws. Clan Ilfetu teaches the Divination method of haemagmomancy, which is divination by observing the blood splatters of wounded animals; this gives the following bonuses to Divination: +5 family, +3 Corpus. See *Houses of Hermes: Mystery Cults*, [page 12](<../Ars Magica 5e - Houses of Hermes - Mystery Cults.md#page-12>), for more details on House Bjornaer and the role of Clan Ilfetu.
 
 <!-- p. 74 --><a id="page-74"></a>
 
@@ -855,7 +860,7 @@ The character has a power equivalent to the Hermetic spell *Aura of Rightful Aut
 
 Papal legates are the representatives of the pope. If the legatus missus — a lower grade with limited powers — delays or deviates from his mission, then his Commanding Aura ceases to work until he completes penance. The Commanding Aura is also lost when a legatus missus completes his mission.
 
-Some lay rulers ordained by the pope (mostly kings and emperors) also have a Commanding Aura. See *Realms of Power: The Divine, Revised Edition*, [page 42](<Ars Magica DE - 03. Characters.md#page-42>).
+Some lay rulers ordained by the pope (mostly kings and emperors) also have a Commanding Aura. See *Realms of Power: The Divine, Revised Edition*, [page 42](<../Ars Magica 5e - Realms of Power - The Divine (Revised).md#page-42>).
 
 #### Common Sense
 *Minor, General*<br>
@@ -961,7 +966,7 @@ This Virtue is compatible with the Hermetic Magus, Mendicant Friar, and Priest V
 
 > #### Animal Characters
 >
-> An animal can have personality and add greatly to stories, just as a human can. Despite their obvious limitations, it can be a great deal of fun to play one as a grog, probably while running human grogs as well. More details on animal characters are given in [*Grogs*, page 136](<../Ars Magica 5e - Social - Grogs.md#page-136>), but players should feel free to simply use the statistics for a mundane animal given in Chapter 13. Supernatural animals are more complex, and rules for them are given in the Realms of Power supplements, particularly *Realms of Power: Faerie* ([page 50](<Ars Magica DE - 03. Characters.md#page-50>)) and *Realms of Power: Magic* (Chapter 5).
+> An animal can have personality and add greatly to stories, just as a human can. Despite their obvious limitations, it can be a great deal of fun to play one as a grog, probably while running human grogs as well. More details on animal characters are given in [*Grogs*, page 136](<../Ars Magica 5e - Social - Grogs.md#page-136>), but players should feel free to simply use the statistics for a mundane animal given in Chapter 13. Supernatural animals are more complex, and rules for them are given in the Realms of Power supplements, particularly *Realms of Power: Faerie* ([page 50](<../Ars Magica 5e - Realms of Power - Faerie.md#page-50>)) and *Realms of Power: Magic* (Chapter 5).
 
 #### Domestic Animal
 *Free, Social Status, animals only*<br>
@@ -1943,7 +1948,7 @@ For one commodity, and products manufactured from it, the character never fails 
 
 #### Perfectus
 *Minor, Social Status*<br>
-You are one of the leaders of the Cathar heretics, found mainly in southern France. Your responsibilities include preaching the Gospel, abstaining from eating meat and dairy produce, from sex and romance, and from other acts that ensnare you in the sinful world. You should normally take the Flaw: Vow to represent your solemn religious obligations. You may not take the Wealthy Virtue, as you are supported by the tithes and contributions of your congregations. As a heretic you are at great risk from the Church, which will execute you if you are caught and refuse to recant your beliefs. Due to your training, you may take Academic Abilities during character creation. You may take the Purity and Transcendence Supernatural Abilities from *Realms of Power: The Divine Revised Edition* ([page 53](<Ars Magica DE - 03. Characters.md#page-53>)) if your character has the True Faith Virtue, but these are not free Virtues. You may, however, take them as Virtues, as normal. More details on the Cathars can be found in [*Faith and Flame*, from page 13](<../Ars Magica 5e - Faith & Flame - The Provencal Tribunal.md#the-cathars>).
+You are one of the leaders of the Cathar heretics, found mainly in southern France. Your responsibilities include preaching the Gospel, abstaining from eating meat and dairy produce, from sex and romance, and from other acts that ensnare you in the sinful world. You should normally take the Flaw: Vow to represent your solemn religious obligations. You may not take the Wealthy Virtue, as you are supported by the tithes and contributions of your congregations. As a heretic you are at great risk from the Church, which will execute you if you are caught and refuse to recant your beliefs. Due to your training, you may take Academic Abilities during character creation. You may take the Purity and Transcendence Supernatural Abilities from *Realms of Power: The Divine Revised Edition* ([page 53](<../Ars Magica 5e - Realms of Power - The Divine (Revised).md#page-53>)) if your character has the True Faith Virtue, but these are not free Virtues. You may, however, take them as Virtues, as normal. More details on the Cathars can be found in [*Faith and Flame*, from page 13](<../Ars Magica 5e - Faith & Flame - The Provencal Tribunal.md#the-cathars>).
 
 <!-- p. 101 --><a id="page-101"></a>
 
@@ -2410,7 +2415,7 @@ You may cast spells without using gestures at no penalty. You gain no benefits f
 
 #### Sufi
 *Minor, Social Status, Supernatural*<br>
-You are a Muslim mystic, seeking a closer union with God through asceticism and rituals. You are a member of a tariqa of Sufis led by a shaykh. While the group supports you in times of need, your shaykh expects equal commitment from you to him or her and the other members; you should choose an appropriate Minor Story Flaw, such as Mentor, which does not yield any points for buying Virtues. See *Realms of Power: The Divine Revised Edition*, [page 116](#page-116), for details of the supernatural powers wielded by some Sufis. It is also possible to be an entirely mundane Sufi, in which case you should take this Virtue as a Social Status Virtue.
+You are a Muslim mystic, seeking a closer union with God through asceticism and rituals. You are a member of a tariqa of Sufis led by a shaykh. While the group supports you in times of need, your shaykh expects equal commitment from you to him or her and the other members; you should choose an appropriate Minor Story Flaw, such as Mentor, which does not yield any points for buying Virtues. See *Realms of Power: The Divine Revised Edition*, [page 116](<../Ars Magica 5e - Realms of Power - The Divine (Revised).md#page-116>), for details of the supernatural powers wielded by some Sufis. It is also possible to be an entirely mundane Sufi, in which case you should take this Virtue as a Social Status Virtue.
 
 Most Muslims treat you with respect for your pious lifestyle. You may purchase the Abilities Theology: Islam, Islamic Law, and Dominion Lore at character creation.
 
@@ -2735,7 +2740,6 @@ It is, however, useful to have the Withstand Casting Virtue even with Life-Linke
 [Age Quickly](#age-quickly)<br>
 [Blatant Magical Air](#blatant-magical-air)<br>
 [Bound to (Realm)](#bound-to-realm)<br>
-[Bound to (Role) Role](#bound-to-role-role)<br>
 [False Power](#false-power)<br>
 [Greater Malediction](#greater-malediction)<br>
 [Horrifying Appearance – Snake Legs](#horrifying-appearance--snake-legs)<br>
@@ -2841,6 +2845,7 @@ It is, however, useful to have the Withstand Casting Virtue even with Life-Linke
 [Slothful](#slothful)<br>
 [Soft-Hearted](#soft-hearted)<br>
 [Temperate](#temperate)<br>
+[Weak Personality](#weak-personality)<br>
 [Weak-Willed](#weak-willed)
 
 <!-- p. 118 --><a id="page-118"></a>
@@ -2861,8 +2866,7 @@ It is, however, useful to have the Withstand Casting Virtue even with Life-Linke
 [Manufactured Ignorance](#manufactured-ignorance)<br>
 [Mentor](#mentor)<br>
 [Primogeniture Lineage](#primogeniture-lineage)<br>
-[Visions](#visions)<br>
-[Weak Personality](#weak-personality)
+[Visions](#visions)
 
 ### Social Status, Minor
 
@@ -2881,6 +2885,7 @@ It is, however, useful to have the Withstand Casting Virtue even with Life-Linke
 ### Supernatural, Minor
 
 [Baneful Circumstances](#baneful-circumstances)<br>
+[Bound to (Role) Role](#bound-to-role-role)<br>
 [Broken Vessel](#broken-vessel)<br>
 [Corrupted Abilities](#corrupted-abilities)<br>
 [Curse of Slander](#curse-of-slander)<br>
@@ -3109,7 +3114,7 @@ The character is constantly aware that her supernatural powers may only be tempo
 
 #### Brutal Artist
 *Minor, Hermetic*<br>
-This Flaw is only available to magi of House Jerbiton. The magus creates and enjoys art that is ugly, according to his Housemates. He suffers a –3 penalty on social rolls with Jerbiton magi, and cannot develop a positive Reputation in the House, because his mind is so obviously disturbed. This restricts his involvement in the leagues (see *Houses of Hermes: Societates*, [page 53](<Ars Magica DE - 03. Characters.md#page-53>)). Over time, the character might convince his sodales that his work is not ugly, but this requires stories, much as removing any other Flaw.
+This Flaw is only available to magi of House Jerbiton. The magus creates and enjoys art that is ugly, according to his Housemates. He suffers a –3 penalty on social rolls with Jerbiton magi, and cannot develop a positive Reputation in the House, because his mind is so obviously disturbed. This restricts his involvement in the leagues (see *Houses of Hermes: Societates*, [page 53](<../Ars Magica 5e - Houses of Hermes - Societates.md#page-53>)). Over time, the character might convince his sodales that his work is not ugly, but this requires stories, much as removing any other Flaw.
 
 #### Busybody
 *Minor, Personality*<br>
@@ -3398,7 +3403,7 @@ The Infernal realm has taken an interest in the character, but he does not know 
 
 He cannot discuss this openly for fear that he will be accused of infernalism, but must be always on his guard against the dark forces that he knows will come for him one day.
 
-The storyguide will use this Flaw to subtly work the Infernal realm into your character, leaving you unaware of the specifics. You might have other Flaws that relate to the Infernal, but not (yet) know what they are, such as Corrupted Abilities. The character could also simply be Plagued by Demons or Susceptible to the Infernal. Through the course of the story you may eventually discover what his Flaw is, but until then you are only haunted with the knowledge that something about him is not right.
+The storyguide will use this Flaw to subtly work the Infernal realm into your character, leaving you unaware of the specifics. You might have other Flaws that relate to the Infernal, but not (yet) know what they are, such as Corrupted Abilities. The character could also simply have Plagued by Supernatural Entity (demon) or Susceptibility to Infernal Power. Through the course of the story you may eventually discover what his Flaw is, but until then you are only haunted with the knowledge that something about him is not right.
 
 #### Evil Eye
 *Minor, Supernatural*<br>
@@ -3416,7 +3421,7 @@ For your crimes against God and the Church, you have been cast out of your faith
 
 #### Exiled Atlantean
 *Minor, Supernatural*<br>
-The character is an exiled Atlantean; she is tainted by her contact with the surface world, and cannot return to her magic regio. This exile is enforced by the very nature of the magic regio to which the Atlanteans are native, so there is no authority figure to which she may appeal, or any obvious method of returning to favor. The exile applies even if the Atlantean left her native magic regio involuntarily. More details about the Atlanteans can be found in *Realms of Power: Magic*, [page 90](#page-90).
+The character is an exiled Atlantean; she is tainted by her contact with the surface world, and cannot return to her magic regio. This exile is enforced by the very nature of the magic regio to which the Atlanteans are native, so there is no authority figure to which she may appeal, or any obvious method of returning to favor. The exile applies even if the Atlantean left her native magic regio involuntarily. More details about the Atlanteans can be found in *Realms of Power: Magic*, [page 90](<../Ars Magica 5e - Realms of Power - Magic.md#page-90>).
 
 #### Faerie Friend
 *Minor, Story*<br>
@@ -3466,7 +3471,7 @@ The False Power is often subtly changed by its Infernal aspect, making it more s
 
 It is quite possible that the character does not know that his Power is false. Once he does, he may find himself in a moral dilemma. Most people consider it a sin to use Powers associated with the Infernal realm for any reason, and would label him an infernalist if they discovered the nature of his Power. Yet his Power is also associated with another realm, making it more difficult to recognize it as Infernal, and leaving it unclear whether the Power is inherently evil or simply tainted by association. Perhaps the character believes it is not wrong for him to use his Powers, so long as he does not pursue evil ends with them.
 
-Once the character recognizes that the Power has an unholy aspect, he may choose to treat it as an Infernal Power at any time, using the Infernal Power column of the realm interaction chart and thus giving him a bonus in Infernal auras. This may also grant him other benefits: like other infernalists he can boost his casting total with sacrifices, and use an Infernal Ceremony to include others in the activation, as described in *Realms of Power: The Infernal*, [page 91](#page-91). However, doing this removes any illusions about the Power's realm — even magical and faerie Powers can recognize that it is Infernal.
+Once the character recognizes that the Power has an unholy aspect, he may choose to treat it as an Infernal Power at any time, using the Infernal Power column of the realm interaction chart and thus giving him a bonus in Infernal auras. This may also grant him other benefits: like other infernalists he can boost his casting total with sacrifices, and use an Infernal Ceremony to include others in the activation, as described in *Realms of Power: The Infernal*, [page 91](<../Ars Magica 5e - Realms of Power - The Infernal.md#page-91>). However, doing this removes any illusions about the Power's realm — even magical and faerie Powers can recognize that it is Infernal.
 
 If the character realizes his Power is corrupted, he may decide to seek help from the Divine. Sincere repentance and participation in a form of ceremonial absolution allow the character to lose this Flaw, though this also takes away the Virtue it modifies. This is a heavy penance, but it is the only way to exorcise the evil influence of the Infernal realm, and of course there are far greater rewards in Heaven.
 
@@ -3482,7 +3487,7 @@ You are scared of something that you are likely to encounter fairly often. Its p
 
 #### Feral Scent
 *Minor, General*<br>
-Perhaps due to his beast blood or feral upbringing, the character has the strong natural smell of a wild animal. Humans tend to avoid being too close to him, and may be on edge in his vicinity without knowing why. He may well spook domesticated animals if he surprises them. He suffers a –1 penalty to social interactions (which stacks with the penalties imposed by The Gift, if he has it), and develops a negative Reputation of Unclean at level 2. However, if he has Initiated the Sensory Magic Mystery (described in *Houses of Hermes: Mystery Cults*, [page 27](<Ars Magica DE - 03. Characters.md#page-27>)), any spells he casts with a Scent Target have twice their normal area of effect.
+Perhaps due to his beast blood or feral upbringing, the character has the strong natural smell of a wild animal. Humans tend to avoid being too close to him, and may be on edge in his vicinity without knowing why. He may well spook domesticated animals if he surprises them. He suffers a –1 penalty to social interactions (which stacks with the penalties imposed by The Gift, if he has it), and develops a negative Reputation of Unclean at level 2. However, if he has Initiated the Sensory Magic Mystery (described in *Houses of Hermes: Mystery Cults*, [page 27](<../Ars Magica 5e - Houses of Hermes - Mystery Cults.md#page-27>)), any spells he casts with a Scent Target have twice their normal area of effect.
 
 #### Feral Upbringing
 *Minor, General*<br>
@@ -4307,7 +4312,7 @@ You are a Christian who has never been baptized for whatever reason, perhaps bec
 
 #### Unbearable to (Beings)
 *Minor, Hermetic or General*<br>
-This Flaw is associated with one of three classes of beings: mundane humans, demons, or divine beings. These last two include characters associated with the Divine or the Infernal realms, respectively, through Supernatural Virtues or Flaws, as well as beings with Divine or Infernal Might.
+This Flaw is associated with one of three classes of beings: mundane humans, demons, or divine beings. These last two include characters associated with the Infernal or the Divine realms, respectively, through Supernatural Virtues or Flaws, as well as beings with Divine or Infernal Might.
 
 These beings are extremely disturbed, frightened, and possibly enraged by the character's presence. She suffers an additional –3 penalty on all social interactions with them, which adds to the –3 penalty normally associated with The Gift. Only characters with The Gift or Magical Air may take this Flaw, and it cannot be combined with the Blatant Gift.
 
@@ -4315,9 +4320,9 @@ You may not take this Flaw more than once; characters who are Unbearable to more
 
 #### Uncertain Faith
 *Minor, General*<br>
-Whether through a flaw in the character's understanding of doctrine, a moral turmoil, the disheartening absolution of repeated sins, or exposure to conflicting philosophies, he finds it hard to fully express devotion to his faith. Some element of doubt stands between him and the Divine, and all rolls for holy influence, tempering an aura, invoking God's aid, or invoking a saint or baraka (see *Realms of Power: The Divine Revised Edition*, [pages 38–41, 87](<Ars Magica DE - 03. Characters.md#page-38>), and 103) suffer a –3 penalty.
+Whether through a flaw in the character's understanding of doctrine, a moral turmoil, the disheartening absolution of repeated sins, or exposure to conflicting philosophies, he finds it hard to fully express devotion to his faith. Some element of doubt stands between him and the Divine, and all rolls for holy influence, tempering an aura, invoking God's aid, or invoking a saint or baraka (see *Realms of Power: The Divine Revised Edition*, [pages 38–41, 87](<../Ars Magica 5e - Realms of Power - The Divine (Revised).md#page-38>), and 103) suffer a –3 penalty.
 
-The character also has an "Uncertain Faith" Personality Trait at +1 that describes this conflict or doubt, which always provides demons with an opportunity to sow further doubt through their Obsession power (*Realms of Power: The Infernal*, [page 31](<Ars Magica DE - 03. Characters.md#page-31>)).
+The character also has an "Uncertain Faith" Personality Trait at +1 that describes this conflict or doubt, which always provides demons with an opportunity to sow further doubt through their Obsession power (*Realms of Power: The Infernal*, [page 31](<../Ars Magica 5e - Realms of Power - The Infernal.md#page-31>)).
 
 Supernatural Abilities originating from the Divine, including Methods and Powers, are not penalized. This Flaw is not compatible with the True Faith Virtue.
 

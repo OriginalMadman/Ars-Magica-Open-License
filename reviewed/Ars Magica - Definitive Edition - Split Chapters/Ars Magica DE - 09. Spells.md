@@ -140,7 +140,7 @@ Intellego spells can grant magical senses to a person. These spells allow the re
 
 It is possible to grant magical senses to many people at once, but this requires Muto Mentem magic, with Intellego Form requisites.
 
-Each magical sense Target grants the recipient information through one of his senses. This information is easily distinguished from mundane information coming through the same sense, but it is subject to the same limitations as the mundane sense. Thus, a magical sense that works with the sense of smell is very bad at giving direction, and can be avoided by staying upwind of the sensor, while a magical sense that works with vision is no good in the dark.
+Each magical sense Target grants the recipient information through one of his senses. This information is easily distinguished from mundane information coming through the same sense, but it is subject to the same limitations as the mundane sense. Thus, a magical sense that works with the sense of smell is very bad at giving direction, and can be avoided by staying downwind of the sensor, while a magical sense that works with vision is no good in the dark.
 
 Magical senses must penetrate the Magic Resistance of creatures sensed, as well as the Magic Resistance (if any) of the person granted the sense. Thus, the Penetration of a magical sense should be recorded for future reference. The mundane sense through which the magical sense grants information does not need to penetrate Magic Resistance.
 
@@ -214,7 +214,7 @@ No matter how much flexibility is added to a Formulaic or Ritual spell, it can s
 
 Note that Rego craft magic uses Perception + Finesse, while Creo craft magic uses Intelligence + Finesse. This is because Rego craft magic must work with existing materials, which means that the caster must be sensitive to their properties. Creo craft magic, in contrast, creates its own materials, which means that the caster must understand how the materials need to be to achieve the desired result.
 
-More details about crafting with magic can be found in [*Covenants*, page 49](<../Ars Magica 5e - Covenants.md#magic>), and *Houses of Hermes: Societates*, [pages 60–62](<Ars Magica DE - 04. Virtues and Flaws.md#page-60>).
+More details about crafting with magic can be found in [*Covenants*, page 49](<../Ars Magica 5e - Covenants.md#magic>), and *Houses of Hermes: Societates*, [pages 60–62](<../Ars Magica 5e - Houses of Hermes - Societates.md#page-60>).
 
 > #### Ease Factors for Creating and Crafting Objects
 > 
@@ -430,7 +430,7 @@ General level spells are open-ended only in the sense that they may be learned a
 
 ### Ritual
 
-Spells requiring rituals are those that fall outside the categories listed for Formulaic and Spontaneous spells described under "Ritual Spells" on [page 213](<Ars Magica DE - 07. Hermetic Magic.md#page-213>). Certain powerful spells and spells inherited from the Cult of Mercury are also Ritual spells. Storyguides should use their discretion in declaring other spells Ritual.
+Spells requiring rituals are those that fall outside the categories listed for Formulaic and Spontaneous spells described under "Ritual Spells" on [page 311](#ritual-spells). Certain powerful spells and spells inherited from the Cult of Mercury are also Ritual spells. Storyguides should use their discretion in declaring other spells Ritual.
 
 ### Requisites
 
@@ -462,7 +462,7 @@ Note that even when you learn a spell from another magus, or from a lab text, yo
 
 Animal spells affect all natural living things that are not plants or humans, doing to animals what Mentem and Corpus spells do to people. Animal spells may affect any animal-like mind or body. They also affect things made with animal products, such as leather, bone, or wool.
 
-To tell if an Animal spell will affect the mind of a creature, determine from the animal's Characteristics if it has Cunning or Intelligence. If the creature has Intelligence, a Mentem spell must be used. If it has Cunning, an Animal spell must be used. When a creature or person who has an Intelligence Characteristic is shapechanged, Animal spells that affect the mind are not effective. Instead, Mentem spells are needed. However, the body of such a being may be affected by Animal spells, including spells like *The Falcon's Hood* (PeAn 20).
+To tell if an Animal spell will affect the mind of a creature, determine from the animal's Characteristics if it has Cunning or Intelligence. If the creature has Intelligence, a Mentem spell must be used. If it has Cunning, an Animal spell must be used. When a creature or person who has an Intelligence Characteristic is shapechanged, Animal spells that affect the mind are not effective. Instead, Mentem spells are needed. However, the body of such a being may be affected by Animal spells, including spells like *The Falcon's Hood* (PeAn 25).
 
 If a human body has animal parts (such as bat wings), those parts can be affected by Animal spells, even though the rest of the body is only affected by Corpus spells.
 
@@ -594,7 +594,7 @@ You sense the shapes and primary motivations of all animals above a certain size
 
 Animals granted new abilities, such as wings, will need a few minutes to get used to them. When transforming things, you can transform things that they are carrying with appropriate requisites. For example, you could transform a horse and its armor with a Terram requisite.
 
-Animals are not infinitely mutable, and using too many of these spells for too long on an animal can warp its natural constitution and even destroy it. Muto Corpus spells may be examined to get additional ideas and guidelines for Muto Animal Spells. Common sigils seen in Muto Animal spells involve animals being changed in some strange way. Beasts transformed by Julian of Flambeau, with *The Beast Remade* (MuAn 25), might have bright red hair in their new form, while toads created by Silva of Merinita, with *Transformation of the Ravenous Beast to the Torpid Toad* (MuAn 30), might have a comical coloration.
+Animals are not infinitely mutable, and using too many of these spells for too long on an animal can warp its natural constitution and even destroy it. Muto Corpus spells may be examined to get additional ideas and guidelines for Muto Animal Spells. Common sigils seen in Muto Animal spells involve animals being changed in some strange way. Beasts transformed by Julian of Flambeau, with *The Beast Remade* (MuAn 25), might have bright red hair in their new form, while toads created by Silva of Merinita, with *Transformation of the Ravenous Beast to the Torpid Toad* (MuAn 25), might have a comical coloration.
 
 MuAn botches often change the caster instead of the target, or change the target in a way very different from that intended.
 
@@ -2064,7 +2064,7 @@ A straight wall of living oak is created, growing quickly from nearby trees, oth
 ##### The Bountiful Feast
 R: Touch, D: Year, T: Special, Ritual<br>
 This ritual, which must be cast at noon on the day after the winter solstice, attempts to ensure that all crops that grow within its target will be healthy and fruitful. The spell protects against non-magical blight and other diseases. It can't control the weather or prevent others from harming crops, but it does cause crops to be healthier, larger, and tastier than they otherwise would be. The target of this spell is the fields owned by those present at the ritual. The spell must be cast within the region affected by the spell, although that region need not be contiguous. Although food plants are affected most by this ritual, all plants are made healthier to some degree.<br>
-(Base 1, +1 Touch, +4 Year, +4 Special (equivalent to Boundary), +1 Size (for a total of +4 Size, including the +3 from the guideline, so that the area affected is up to about 6 miles across)
+(Base 1, +1 Touch, +4 Year, +4 Special (equivalent to Boundary), +1 Size (for a total of +4 Size, including the +3 from the guideline, so that the area affected is up to about 6 miles across))
 
 <!-- p. 340 --><a id="page-340"></a>
 
@@ -3530,8 +3530,6 @@ R: Touch, D: Conc, T: Ind<br>
 Allows you to talk with natural stone. A stone's answers feel slow and ponderous, but do not actually take any longer than a normal conversation. Though a stone is usually willing to talk, its direction sense and awareness of quickly moving things (such as people) are limited.<br>
 (Base 20, +1 Touch, +1 Conc)
 
-#### LEVEL 30
-
 ##### Sense the Feet That Tread the Earth
 R: Touch, D: Conc, T: Part<br>
 You touch the earth and feel what is moving along the ground within a mile of where you stand. You can tell the direction, distance, weight, number, and manner of movement of moving things. For instance, you might sense "a single 50-stone creature slithering toward us, a hundred rods in that direction." This spell is derived from the Terram tradition from which Guernicus the Founder came, and does not fit well into Hermetic theory.<br>
@@ -3547,7 +3545,7 @@ Allows you to probe the memories of a spirit within a natural stone object. The 
 
 ### Muto Terram Guidelines
 
-The targets below are for changing dirt. To change to or from sand, mud, or clay, use the same level of magnitude as for dirt. To change to or from stone or glass, add one level of magnitude. To change to or from metal or gemstone, add two levels of magnitude. These adjustments only apply once, so that changing metal to metal is only two magnitudes higher.
+The guidelines below are for changing dirt. To change to or from sand, mud, or clay, use the same level of magnitude as for dirt. To change to or from stone or glass, add one level of magnitude. To change to or from metal or gemstone, add two levels of magnitude. These adjustments only apply once, so that changing metal to metal is only two magnitudes higher.
 
 The amount of material you can change is limited by the guidelines for each end. Thus, you can turn a cubic pace of stone into a cubic inch of gemstone with a base Individual.
 
@@ -3698,6 +3696,7 @@ Rego Terram botches often result in the caster being struck by large amounts of 
 ##### Ward against Faeries of the Mountain
 R: Touch, D: Ring, T: Circle<br>
 As *Ward Against Faeries of the Waters* (ReAq Gen), but for faeries of earth and stone. At some angles at night, the ring may be seen as a dark brown dome.<br>
+(Base effect)
 
 #### LEVEL 5
 
@@ -4035,6 +4034,7 @@ The range of the targeted spell increases by one category. You may not affect a 
 ##### Wizard's Vigil
 R: Voice, D: Sun, T: Group<br>
 This spell functions as *Wizard's Communion*, except that the longer duration allows it to be used with Ritual spells. For the purposes of its effect, treat it as a *Wizard's Communion* of two magnitudes lower.<br>
+(Base effect, +2 Sun)
 
 ### Perdo Vim Guidelines
 
@@ -4066,7 +4066,7 @@ You make a Hermetic magic item lose all its powers permanently if the level of t
 
 ##### Masking the Odor of Magic
 R: Touch, D: Sun, T: Ind<br>
-Prevents the detection of a magic spell, or of a magic power in an item or being, by InVi magic, unless the level of the InVi spell exceeds twice the level of this spell – 5 (for example, exceeds 20 for a level 15 version).<br>
+Prevents the detection of a magic spell, or of a magic power in an item or being, by InVi magic, unless the level of the InVi spell exceeds twice (the level of this spell – 5) (for example, exceeds 20 for a level 15 version).<br>
 (Base effect, +1 Touch, +2 Sun)
 
 ##### Unravelling the Fabric of (Form)

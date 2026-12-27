@@ -489,7 +489,7 @@ All of the Exoteric (that is, House) Mysteries are governed by a separate (House
 
 **INITIATION TOTAL: Presence + (House) Lore + Script bonus**
 
-Note that the Initiation Total is based on the scores of the Mystagogue. There is no die roll; if the total is higher than the required target level the Initiation succeeds. Initiation Scripts and their bonuses are described below, and examples are given in the Hermetic Magic chapter. The target for this total is the Initiation Target Level, which depends on the kind of Virtue to be initiated, Major or Minor:
+Note that the Initiation Total is based on the scores of the Mystagogue. There is no die roll; if the total equals or exceeds the required target level the Initiation succeeds. Initiation Scripts and their bonuses are described below, and examples are given in the Hermetic Magic chapter. The target for this total is the Initiation Target Level, which depends on the kind of Virtue to be initiated, Major or Minor:
 
 **To Initiate a Minor Virtue known by the Mystagogue, the target level is 15**
 
@@ -515,7 +515,7 @@ Only one past Ordeal counts towards a new Initiation, and there is a minimum Tar
 
 If the Initiation Total equals or exceeds the Target Level, then the Initiation succeeds automatically. No die roll is made — it is required merely to be properly prepared, and skilled enough to succeed.
 
-If the Mystagogue's Initiation Total does not exceed the Target Level, the Mystagogue may be able to vary and extend the Script, to make it more effective. If that is still not enough (for example, no Script exists) then the Mystagogue can experiment to attempt to discover a Script.
+If the Mystagogue's Initiation Total is lower than the Target Level, the Mystagogue may be able to vary and extend the Script, to make it more effective. If that is still not enough (for example, no Script exists) then the Mystagogue can experiment to attempt to discover a Script.
 
 ### The Initiation Script
 

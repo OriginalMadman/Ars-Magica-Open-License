@@ -103,6 +103,16 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 138 | hard to see to see | hard to see |
 | 138 | This lead to | This led to |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 66 | The Aspect of Phorcys: Wound Penalties –1 (1–11), –3 (12–23), –5 (24–35), Incapacitated (36–47), Dead (48+) | –3 (12–22), –5 (23–33), Incapacitated (34–44), Dead (45+), to fit –1 (1–11) | this edition |
+| 75, 113 | Ichthyocentaur Warriors and Plaustrum Pertinax: Wound Penalties –3 (8–16) (overlaps the –1 range) | –3 (9–16) | this edition |
+| 76 | Death Sharks: Wound Penalties –5 (17–4), Incapacitated (25–33), Dead (34+) | –5 (17–24), Incapacitated (25–32), Dead (33+) | this edition |
+| 86, 88 | Neqael and the Red Knight of Ys: Wound Penalties –3 (5–10) (overlaps the –1 range) | –3 (6–10) | this edition |
+| 87 | The Mavens of Etiquette: Wound Penalties –5 (11–50) | –5 (11–15) | this edition |
+
 ### Definitive Edition Differences
 
 These are noted only; the text is left as printed.
@@ -113,7 +123,6 @@ These are noted only; the text is left as printed.
 
 - Framed stat boxes are placed in the Definitive Edition layout with the character or creature they belong to (after its description), not where the box fell on the printed page.
 - **Inverted Men (p. 76):** Strength is printed “Str +” with no number; left as printed.
-- **Wound Penalties (p. 87):** printed “–5 (11–50)” between –3 (6–10) and Incapacitated (16–20), presumably for (11–15); left as printed.
 - **Technological Cost Saving insert (p. 120):** still calls *The Instant Harvest* a “35th level spell”, though the spell is printed at level 45; left as printed.
 
 <!-- p. 1 --><a id="page-1"></a>
@@ -2344,7 +2353,7 @@ Combat:
 
 Soak: Spiky chitinous shell +4
 
-Wound Penalties: –1 (1–11), –3 (12–23), –5 (24–35), Incapacitated (36–47), Dead (48+)
+Wound Penalties: –1 (1–11), –3 (12–22), –5 (23–33), Incapacitated (34–44), Dead (45+)
 
 Abilities: Ancient Greek 5 (fisherfolk), Aquam Resistance 5 (magic), Area Lore: The Sea 8 (barren areas), Awareness 4 (victims), Brawl 10 (claw), Faerie Lore 2 (Olympians), Folk Ken 3 (fisherfolk), French 5 (fisherfolk), Magic Lore 5 (his monstrous children), Single Weapon 10 (torch), Swim 5 (ocean),
 
@@ -2875,7 +2884,7 @@ This is designed as a Lesser Power. More powerful centaurs may have this as a Gr
 
 Soak: +15 (Strange scale armor)
 
-Wound Penalties: –1 (1–8), –3 (8–16), –5 (17–24), Incapacitated (25–32), Dead (33+)
+Wound Penalties: –1 (1–8), –3 (9–16), –5 (17–24), Incapacitated (25–32), Dead (33+)
 
 Pretenses (as Abilities): Athletics 4 (long-distance running), Awareness 3 (noises), Thrown 5 (javelin), Brawl 2 (kick), Carouse 2 (drinking), Chirurgy 2 (centaurs)\*, Craft: any 1, Faerie Speech 4 (oratory), Hunt 2 (humans), Single Weapon 5 (club or lance), Survival (grassland) 2
 
@@ -2969,7 +2978,7 @@ Allows the shark to know the distance and direction of a particular human, usual
 
 Soak: +2
 
-Wound Penalties: –1 (1–8), –3 (9–16), –5 (17–24), Incapacitated (25–33), Dead (34+)
+Wound Penalties: –1 (1–8), –3 (9–16), –5 (17–24), Incapacitated (25–32), Dead (33+)
 
 Pretenses (as Abilities): Awareness 3 (dying people), Brawl 6 (in water), Hunt 4 (the dying), Swim 5 (ocean)
 
@@ -3396,7 +3405,7 @@ Soak: +1
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious.
 
-Wound Penalties: –1 (1–5), –3 (5–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
+Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
 
 Abilities: Various, including Brawl 8 (dagger), Charm 8 (nobles), Etiquette 8 (nobles)
 
@@ -3456,7 +3465,7 @@ Combat:
 
 Soak: +4, clothes. On rare occasions, armored (+8)
 
-Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–50), Incapacitated (16–20), Dead (21+)
+Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
 
 Abilities: Brawl 5 (knife), Charm 8 (teaching), Etiquette 8 (teaching shallow manners), Folk Ken 3 (nobles), Single Weapon 5 (short sword)
 
@@ -3518,7 +3527,7 @@ Soak: +10 in armor, +4 without
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious.
 
-Wound Penalties: –1 (1–5), –3 (5–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
+Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
 
 Abilities: Various, including Carouse 6 (with women), Charm 6 (potential sexual partners), Single Weapon 7 (sword)
 
@@ -4443,7 +4452,7 @@ Soak: +15
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–8), –3 (8–16), –5 (17–24), Incapacitated (25–32), Dead (33+)
+Wound Penalties: –1 (1–8), –3 (9–16), –5 (17–24), Incapacitated (25–32), Dead (33+)
 
 Abilities: Animal Handling 3 (dray animals), Area Lore 4 (routes), Athletics 2 (avoiding potholes), Awareness 1 (roads traveled before), Brawl 3 (bludgeon), Concentration 2 (*Immovable Object* power), Living Language 2 (drover’s slang), Terram Resistance 2 (wear and tear)
 

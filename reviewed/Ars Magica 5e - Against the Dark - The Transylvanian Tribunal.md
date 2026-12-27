@@ -84,6 +84,12 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 
 The capital, principal, Verditius and Zenodochia corrections also appear in the earlier community (v1) markdown of this book.
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 30 | Monica: *Ward Against Rain* (ReAq 10) and *Broom of the Winds* (ReAu 15) | ReAu 10 and CrAu 15 in the core rules | this edition |
+
 ### Definitive Edition Differences
 
 These are noted only; the text is left as printed.
@@ -1278,11 +1284,11 @@ Encumbrance: 0
 
 Spells Known:
 - Command the Harnessed Beast (ReAn 30/+36), [**ArM5**, page 120](<Ars Magica 5e - Core Rules.md#page-120>) / [Definitive Edition, page 319](<Ars Magica - Definitive Edition (Core Rules).md#cripple-the-howling-wolf>).
-- Ward Against Rain (ReAq 10/+26), [**ArM5**, page 128](<Ars Magica 5e - Core Rules.md#ward-against-rain>) / [Definitive Edition, page 330](<Ars Magica - Definitive Edition (Core Rules).md#ward-against-rain>).
+- Ward Against Rain (ReAu 10/+26), [**ArM5**, page 128](<Ars Magica 5e - Core Rules.md#ward-against-rain>) / [Definitive Edition, page 330](<Ars Magica - Definitive Edition (Core Rules).md#ward-against-rain>).
 - Circling Winds of Protection (CrAu 20/+31), Mastery 1 (fast casting), [**ArM5**, page 125](<Ars Magica 5e - Core Rules.md#circling-winds-of-protection>) / [Definitive Edition, page 326](<Ars Magica - Definitive Edition (Core Rules).md#circling-winds-of-protection>).
 - Incantation of Lightning (CrAu 35/+32), Mastery 1 (fast casting), [**ArM5**, page 126](<Ars Magica 5e - Core Rules.md#fast-casting>) / [Definitive Edition, page 217](<Ars Magica - Definitive Edition (Core Rules).md#fast-casting>).
 - Whispering Winds (InAu 15/+18), [**ArM5**, page 127](<Ars Magica 5e - Core Rules.md#whispering-winds>) / [Definitive Edition, page 327](<Ars Magica - Definitive Edition (Core Rules).md#whispering-winds>).
-- Broom of the Winds (ReAu 15/+42), [**ArM5**, page 125](<Ars Magica 5e - Core Rules.md#broom-of-the-winds>) / [Definitive Edition, page 326](<Ars Magica - Definitive Edition (Core Rules).md#broom-of-the-winds>).
+- Broom of the Winds (CrAu 15/+42), [**ArM5**, page 125](<Ars Magica 5e - Core Rules.md#broom-of-the-winds>) / [Definitive Edition, page 326](<Ars Magica - Definitive Edition (Core Rules).md#broom-of-the-winds>).
 - Gathering the Stormy Might (ReAu 40/+42), [**ArM5**, page 129](<Ars Magica 5e - Core Rules.md#gathering-of-the-stormy-might>) / [Definitive Edition, page 330](<Ars Magica - Definitive Edition (Core Rules).md#gathering-of-the-stormy-might>). Useful to follow *Sudden Well.*
 - Chirurgeon’s Healing Touch (CrCo 20/+14), [**ArM5**, page 129](<Ars Magica 5e - Core Rules.md#the-chirurgeons-healing-touch>) / [Definitive Edition, page 332](<Ars Magica - Definitive Edition (Core Rules).md#the-chirurgeons-healing-touch>).
 - Restoration of the Defiled Body (CrCo 25/+20), [**ArM5**, page 156](<Ars Magica 5e - Core Rules.md#restoration-of-the-defiled-body>) / [Definitive Edition, page 332](<Ars Magica - Definitive Edition (Core Rules).md#restoration-of-the-defiled-body>).

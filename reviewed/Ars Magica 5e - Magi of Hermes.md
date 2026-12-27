@@ -108,6 +108,14 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 104, 137, 138 | Herbem | Herbam |
 | 123 | Pe,r | Per, |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 9 | Alexander: *Sailor’s Foretaste of the Morrow* (InAn 20) and *Opening the Tome of the Animal’s Mind* (MuAn 25) | The Arts are InAu and InAn | this edition |
+| 47 | Bathild: Wound Penalties –5 (16–21) (15 is skipped) | –5 (15–21) | this edition |
+| 63, 64 | Lambert: *Confusion of the Numbed Will* (PeMe 15) | ReMe 15, as for Persephone (p. 88) | this edition |
+
 ### Noted, Not Changed
 
 These are printed as listed: rules or calculation questions with no official ruling.
@@ -588,10 +596,10 @@ Encumbrance: 0
 
 Spells Known:
 - Recruiting A Tiny Phalanx (Cr(Re)An 35/+24)
-- Sailor’s Foretaste of the Morrow (InAn20/+21)
+- Sailor’s Foretaste of the Morrow (InAu20/+21)
 - Voice of the Bjornaer Magus (MuAn15/+38)
 - Beast of Minuscule Proportions (MuAn 20/+38)
-- Opening the Tome of the Animal’s Mind (MuAn25/+38)
+- Opening the Tome of the Animal’s Mind (InAn25/+38)
 - Scales of the Scorpions (MuAn 40/+38)
 - Circle of Beast Warding (ReAn 5/+29)
 - The Gentle Beast (ReAn 25/+29)
@@ -663,10 +671,10 @@ Encumbrance: 0
 
 Spells Known:
 - Recruiting A Tiny Phalanx (Cr(Re)An 35/+24)
-- Sailor’s Foretaste of the Morrow (InAn20/+21)
+- Sailor’s Foretaste of the Morrow (InAu20/+21)
 - Voice of the Bjornaer Magus (MuAn15/+39)
 - Beast of Minuscule Proportions (MuAn 20/+39)
-- Opening the Tome of the Animal’s Mind (MuAn 25/+39)
+- Opening the Tome of the Animal’s Mind (InAn 25/+39)
 - Scales of the Scorpions (MuAn 40/+39)
 - Circle of Beast Warding (ReAn 5/+29)
 - The Gentle Beast (ReAn 25/+29)
@@ -4144,7 +4152,7 @@ Combat:
 
 Soak: +5
 
-Wound Penalties: –1 (1–7), –3 (8–14), –5 (16–21), Incapacitated (22–28), Dead (29+)
+Wound Penalties: –1 (1–7), –3 (8–14), –5 (15–21), Incapacitated (22–28), Dead (29+)
 
 Fatigue Levels: OK, 0/0, –1/–1, –3, –5, Unconscious
 
@@ -5355,7 +5363,7 @@ Spells Known:
 - Opinions of the Masses (InMe 35/+38)
 - Oath Breaker’s Confession (InMe 40 /+38)
 - Blissful Messenger (MuMe 30/+31)
-- Confusion of the Numbed Will (PeMe 15/+32)
+- Confusion of the Numbed Will (ReMe 15/+32)
 - Loss of But a Moment’s Memory (PeMe 15/+32)
 - Calm Mind of Resolute Behavior (PeMe 20 /+32)
 - Mind Cleansed of Treachery (PeMe 45/+32)
@@ -5435,7 +5443,7 @@ Spells Known:
 - Opinions of the Masses (InMe 35/+41)
 - Oath Breaker’s Confession (InMe 40 /+41)
 - Blissful Messenger (MuMe 30/+41)
-- Confusion of the Numbed Will (PeMe 15/+39)
+- Confusion of the Numbed Will (ReMe 15/+39)
 - Loss of But a Moment’s Memory (PeMe 15/+39)
 - Calm Mind of Resolute Behavior (PeMe 20 /+39)
 - Blindness of Involuntary Obstinacy (PeMe 40/+39)

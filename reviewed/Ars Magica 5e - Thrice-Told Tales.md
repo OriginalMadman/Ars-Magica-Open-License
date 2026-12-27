@@ -64,9 +64,25 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 126 | terms ; the best | terms; the best |
 | 127 | stalking him.This | stalking him. This |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 42 | The Red Knights (horseman form): Wound Penalties Incapacitated (15–32) | Incapacitated (25–32) | this edition |
+| 78 | Fabianus: *Confusion of the Numbed Will* (InMe 15) | ReMe 15 | this edition |
+| 98 | The Faerie Host: Wound Penalties –5 (13) | –5 (3) | this edition |
+| 105 | Valentin, aged seven: Wound Penalties –3 (4–7), –5 (8–11), Incapacitated (12–15), Dead (16+) | –3 (4–6), –5 (7–9), Incapacitated (10–12), Dead (13+), to fit –1 (1–3) | this edition |
+
 ### Layout
 
 - The running head "Between Sand & Sea" (from another Ars Magica book) is printed on several pages of the PDF (pp. 31, 32, 58, 83, 108, 135); it has been removed.
+
+### Noted, Not Changed
+
+These are printed as listed: slips whose correction is not certain.
+
+- **p. 8:** Dium Manesica Penater: *Intuition of the Forest* (InHe 5). InHe 10 in the core rules.
+- **p. 79:** Zurfiel is Size 0, but his Wound Penalties (–1 (1–7) … Incapacitated (22–28)) are those of Size +2.
 
 <!-- p. 1 --><a id="page-1"></a>
 
@@ -2167,7 +2183,7 @@ Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
 Man Form Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
 
-Horseman Form Wound Penalties: –1 (1–8), –3 (9–16), –5 (17–24), Incapacitated (15–32), Dead (33+)
+Horseman Form Wound Penalties: –1 (1–8), –3 (9–16), –5 (17–24), Incapacitated (25–32), Dead (33+)
 
 Abilities: Athletics 3 (running), Awareness 4 (searching), Brawl 5 (gauntlet), Infernal Lore 3 (rankings), Leadership 4 (demonic legions), Penetration 5 (Obsession power), Profession: Torturer 5 (ugly wounds), Single Weapon 7 (longsword), Ride 3 (charging)
 
@@ -3627,7 +3643,7 @@ Spells Known:
 - Rising Piety (CrMe 25/+25FH)
 - Perception of the Conflicting Motives (InMe 15/+17H)
 - Posing the Silent Question (InMe 20/+17H)
-- Confusion of the Numbed Will (InMe 15/+15H)
+- Confusion of the Numbed Will (ReMe 15/+15H)
 
 F: Spell is covered by the magical focus
 
@@ -4349,7 +4365,7 @@ Soak: +1
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1), –3 (2), –5 (13), Incapacitated (4), Dead (5)
+Wound Penalties: –1 (1), –3 (2), –5 (3), Incapacitated (4), Dead (5)
 
 Pretenses: Brawl 7 (dodge), French 3 (threats), Latin 3 (ecclesiastical), Music 1 (creepy singing), Occitan 3 (insults), Penetration 1 (Terram)
 
@@ -4604,7 +4620,7 @@ Soak: –3
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–3), –3 (4–7), –5 (8–11), Incapacitated (12–15), Dead 16+
+Wound Penalties: –1 (1–3), –3 (4–6), –5 (7–9), Incapacitated (10–12), Dead 13+
 
 Abilities: Area Lore: Montcuq 2 (castle), Artes Liberales 1 (lessons), Athletics 2 (climbing), Etiquette 1 (at court), Folk Ken 2 (servants), Intrigue 1 (getting what he wants), Leadership 2 (local children), Occitan 5 (poetry), Stealth 1 (in castle)
 

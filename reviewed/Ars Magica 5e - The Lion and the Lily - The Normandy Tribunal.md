@@ -90,6 +90,12 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 140 | by it representatives | by its representatives |
 | 141, 142 | Fing of the Franks | King of the Franks |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 84 | *Circle of Beast Warding* (ReCo 5) | ReAn | this edition |
+
 ### Definitive Edition Differences
 
 These are noted only; the text is left as printed.
@@ -105,6 +111,12 @@ These are noted only; the text is left as printed.
 - Stat boxes are placed in the Definitive Edition layout, after the entity they describe; the Korrigan and Salvirius boxes are moved from their printed positions.
 - Magi Personality Traits lists are written on one line.
 - “Conventio Florum” is kept as printed.
+
+### Noted, Not Changed
+
+These are printed as listed: slips whose correction is not certain.
+
+- **p. 60:** Rotgiers: *The Wizard’s Mount* (CrAn 20) and *The Leap of Homecoming* (ReCo 30). CrAn 35 and ReCo 35 in the core rules.
 
 <!-- p. 1 --><a id="page-1"></a>
 
@@ -3081,7 +3093,7 @@ Spells Known:
 - Arm of the Infant (MuCo 20/+24)
 - Aura of Rightful Authority (ReMe 20/+31)
 - Bane of the Decrepit Body (PeCo 25/+40)
-- Circle of Beast Warding (ReCo 5/+28)
+- Circle of Beast Warding (ReAn 5/+28)
 - Cripple the Howling Wolf (PeAn 25/+23)
 - Disguise of the New Visage (MuCo 15/+24)
 - Gift of Frog’s Legs (ReCo 15/+32)

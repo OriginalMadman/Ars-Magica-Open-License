@@ -786,7 +786,7 @@ For over half of the Houses, it takes 10 seasons of one-to-one interactions with
 
 This rule pertains to seven of the twelve Houses: all four True Lineages, and three of the Societates. The fourth Societas, House Ex Miscellanea, is a special case because an apprentice of a House Ex Miscellanea magus receives a package of House Virtues and Flaws: one Minor Hermetic Virtue, one Major non-Hermetic Virtue, and one Major Hermetic Flaw. Because there are several types of Ex Miscellanea magi, the troupe should decide if an apprentice of a specific tradition learns the House Virtues and Flaws through one-on-one association or through a process similar to a Mystery Initiation like the Mystery Cult Houses.
 
-An apprentice of a magus of a Mystery Cult gains the free House Virtue by undergoing an Initiation to learn the House's Outer Mystery. House Verditius Initiates an apprentice immediately following the opening of an apprentice's Arts. House Bjornaer Initiates an apprentice's Heartbeast at some point during apprenticeship, at the Ritual of Twelve Years (see *Houses of Hermes: Mystery Cults*, [page 16](<Ars Magica DE - 02. The Order of Hermes.md#page-16>)). Houses Criamon and Merinita Initiate apprentices at various times, usually dependent on the master. Initiation into a House's Outer Mystery takes a season.
+An apprentice of a magus of a Mystery Cult gains the free House Virtue by undergoing an Initiation to learn the House's Outer Mystery. House Verditius Initiates an apprentice immediately following the opening of an apprentice's Arts. House Bjornaer Initiates an apprentice's Heartbeast at some point during apprenticeship, at the Ritual of Twelve Years (see *Houses of Hermes: Mystery Cults*, [page 16](<../Ars Magica 5e - Houses of Hermes - Mystery Cults.md#page-16>)). Houses Criamon and Merinita Initiate apprentices at various times, usually dependent on the master. Initiation into a House's Outer Mystery takes a season.
 
 The apprentice must learn the same free House Virtue that his parens knows. In a House where there is a choice of House Virtues, the parens can decide which House Virtue is acquired, if he has both. House Flambeau, for example, has the choice of Puissant Perdo or Puissant Ignem. If the master has both Virtues, he can choose either as the apprentice's House Virtue.
 
@@ -878,7 +878,7 @@ When investigating an enchanted item by experimenting on it, you take risks not 
 > | 11    | Modified effect |
 > | 12+   | Roll twice more on this chart. |
 
-**Disaster:** You fail miserably. Consult the following table for the result, depending on the number of zeroes rolled on the botch dice. Suffer the effect for the number you roll and for all lower numbers, unless explicitly told otherwise. For example, an explosion (3) also destroys the creation and inflicts Warping Points on the magus.
+**Disaster:** You fail miserably. Consult the following table for the result, depending on the number of zeroes rolled on the botch dice. Suffer the effect for the number you roll and for all lower numbers, unless explicitly told otherwise. For example, an explosion (4) also destroys the creation and inflicts Warping Points on the magus.
 
 | Zeroes | Result                                  |
 | ------ | --------------------------------------- |
@@ -1635,7 +1635,7 @@ These Virtues and Flaws are due to the quality and quantity of the mundane mater
 
 #### Flaws (Free)
 
-**Basic:** The lab setup is incomplete, and not all the necessary equipment has been installed. This Flaw is acquired after the first season of lab construction (see The Standard Hermetic Laboratory, earlier). It is removed after the second season of work completes the lab. –3 General Quality.
+**Basic:** The lab setup is incomplete, and not all the necessary equipment has been installed. This Flaw is acquired after the first season of lab construction (see Creating a Laboratory, [page 250](#creating-a-laboratory)). It is removed after the second season of work completes the lab. –3 General Quality.
 
 **Damaged:** The lab is partially damaged, for example as the result of a lab accident. It takes one season to repair the damage and lose this Flaw. –2 General Quality, –1 Safety, –1 Aesthetics.
 

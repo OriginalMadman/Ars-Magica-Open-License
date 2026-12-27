@@ -60,6 +60,12 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 133 | or a the strength | or the strength |
 | 138 | play careful attention | pay careful attention |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 60 | All Souls’ Day given as November 1 | November 2 | this edition |
+
 ### Definitive Edition Differences
 
 These are noted only; the text is left as printed.
@@ -77,7 +83,7 @@ Carried over from the v1 markdown (by KelpTheShark, Tugdual & OriginalMadman) an
 - **Careless with (Ability) (p. 77)** and **Pagan (p. 83)** are Flaws; the text said “Virtue”, now “Flaw”.
 - **Master of Kennels** and **Turb Trained (p. 76):** the type line was printed in parentheses, “(Minor, Social Status)”; now set in italics like the other Virtues.
 - **Starting Characteristics insert (p. 65):** the (+12/–5) row had only seven Characteristics; an extra 0 added.
-- Left as printed: All Souls’ Day is given as November 1 (p. 60; it falls on November 2); Craft Poppets (pp. 103–106) is an Arcane Ability but is not asterisked; *Magic Items* (p. 126) and *Offensive Fighter* (p. 98) are cited as asterisked but are not in Chapter 6 (*Magic Items* may refer to the Virtue of that name).
+- Left as printed: Craft Poppets (pp. 103–106) is an Arcane Ability but is not asterisked; *Magic Items* (p. 126) and *Offensive Fighter* (p. 98) are cited as asterisked but are not in Chapter 6 (*Magic Items* may refer to the Virtue of that name).
 
 Layout notes:
 
@@ -1872,7 +1878,7 @@ Grogs usually show a strong desire to carry their fallen comrade home. Tradition
 
 #### Remembrance
 
-Grogs often institute some communal ritual to revere their deceased comrades. The *liber gregis* suggests that this is permitted, even encouraged by the magi. A roll of the fallen, displayed in a prominent place and ceremonially inscribed with the names of deceased grogs, is a good way to achieve this. Even if the grogs cannot actually read the honor roll, they know which names correspond to their particular friends, and know that they will not be themselves forgotten when death comes for them. The *liber gregis* also suggests that, once a year, on All Souls’ Day (November 1), the magi lead a ceremony remembering the fallen, and pleads that covenants find the money to add the grog’s name to the obituary of a local monastery, so that prayers will be said to speed his time in purgatory.
+Grogs often institute some communal ritual to revere their deceased comrades. The *liber gregis* suggests that this is permitted, even encouraged by the magi. A roll of the fallen, displayed in a prominent place and ceremonially inscribed with the names of deceased grogs, is a good way to achieve this. Even if the grogs cannot actually read the honor roll, they know which names correspond to their particular friends, and know that they will not be themselves forgotten when death comes for them. The *liber gregis* also suggests that, once a year, on All Souls’ Day (November 2), the magi lead a ceremony remembering the fallen, and pleads that covenants find the money to add the grog’s name to the obituary of a local monastery, so that prayers will be said to speed his time in purgatory.
 
 If a grog has left behind a wife or family, they will often be cared for by the troop. Any pension owed to the deceased individual devolves to them, and the other grogs often contribute what aid they can afford. It is not unusual for a close friend of the deceased grog to offer to marry the widow, so that she will be well-cared for and her children protected from poverty.
 

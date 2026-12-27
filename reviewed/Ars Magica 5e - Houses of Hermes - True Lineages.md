@@ -102,6 +102,12 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 138 | Weaking Total | Weakening Total |
 | 144 | Decenial | Decennial |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 14 | Glaucon: *Trust of Childlike Faith* (ReMe 10) | PeMe 10 | this edition |
+
 ### Definitive Edition Differences
 
 These are noted only; the text is left as printed.
@@ -505,7 +511,7 @@ Spells Known:
 - Rise of the Feathery Body (ReCo 10/+10)
 - Palm of Flame (CrIg 5/+2)
 - Reveal the Lingering Spirit (InMe 30/+20)
-- Trust of Childlike Faith (ReMe 10/+14)
+- Trust of Childlike Faith (PeMe 10/+14)
 - Lay to Rest the Haunting Spirit (PeMe 15/+19)
 - Lay to Rest the Haunting Spirit (PeMe 25/+19)
 - Pierce the Faerie Veil (InVi 20/+17)

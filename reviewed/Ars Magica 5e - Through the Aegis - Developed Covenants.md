@@ -76,10 +76,21 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 157 | Twillight | Twilight |
 | 157 | relationships. the hall | relationships, the hall |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 47 | Beatriz’s Talisman, *The Ever Changing Guise* (MuIm 14): "As per the spell Disguise Of The New Visage" | "As per the spell Disguise Of The Transformed Image" (*Disguise of the New Visage* is a Muto Corpus spell on **ArM5** page 131; the printed reference to page 146, the MuIm Arts, and the Base 4 all fit *Disguise of the Transformed Image*, which Beatriz also knows) | Atlas forum (YR7) |
+| 74, 84 | The Oracles of Didyma: eleven stat blocks (Aoede, Alexander, Nikola, Herakles, Ariane, William, Callista, Philip, Ella, Magarethe, Marcel) have Wound Penalties –1, –2, –3 | –1, –3, –5 | this edition |
+| 78 | Herakles: *Jupiter’s Resounding Blow* (CrAq 10) | CrAu 10, as on pp. 45 and 64 | this edition |
+| 139 | Tiberius: *Doublet of Impenetrable Silk* (MuAn 14) | MuAn 15 | this edition |
+
 ### Noted, Not Changed
 
 - **The Invisible Predator (p. 43):** the calculation "(Base 4, Sun +2, Spectacle +4, +1 requisite)" includes a +1 requisite that is not counted in the level of 30 (with it the spell would be level 35), and the description names no requisite Form. Reported on the Ars Magica Discord by Arkhaic.
 - **Julia of Tremere (p. 141):** *Gossip of the Marketplace* is listed at level 25 in her Spells Known but at level 20 in her New Spells; left as printed.
+- **p. 14:** Hilde Oddfish: *The Wound that Weeps* (PeCo 20). PeCo 15 in the core rules.
+- **p. 49:** Ahenobarbus: *The Shrouded Glen* (ReMe 45). ReMe 40 in the core rules.
 
 <!-- p. 1 --><a id="page-1"></a>
 
@@ -3519,7 +3530,7 @@ Total Pawns Invested: 7; Total Effect Levels: 54;
 MuIm 14<br>
 Pen +0, 12/day<br>
 R: Personal, D: Sun, T: Individual<br>
-As per the spell Disguise Of The New Visage [**ArM5**, page 146](<Ars Magica 5e - Core Rules.md#disguise-of-the-new-visage>) / [Definitive Edition, page 334](<Ars Magica - Definitive Edition (Core Rules).md#disguise-of-the-new-visage>). Beatriz tends to change her physical appearance at whim, with often minor alterations in hairstyle or complexion throughout the day. Outside the covenant she never appears as Beatriz, always adopting a different appearance as a form of disguise. She almost never uses the effect at night, and does not use it when she is alone in her sanctum, so she is not constantly under the effect, and does not gain Warping from it. She does her best to use the effect whenever she is with other people, however.
+As per the spell Disguise Of The Transformed Image [**ArM5**, page 146](<Ars Magica 5e - Core Rules.md#disguise-of-the-transformed-image>) / [Definitive Edition, page 350](<Ars Magica - Definitive Edition (Core Rules).md#disguise-of-the-transformed-image>). Beatriz tends to change her physical appearance at whim, with often minor alterations in hairstyle or complexion throughout the day. Outside the covenant she never appears as Beatriz, always adopting a different appearance as a form of disguise. She almost never uses the effect at night, and does not use it when she is alone in her sanctum, so she is not constantly under the effect, and does not gain Warping from it. She does her best to use the effect whenever she is with other people, however.
 
 (Effect: Base 4, +2 Sun, 4 Levels 12 Uses a day)
 
@@ -5179,7 +5190,7 @@ Soak: –3
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–3), –2 (4–6), –3 (7–9), Incapacitated (10–12), Dead (13+)
+Wound Penalties: –1 (1–3), –3 (4–6), –5 (7–9), Incapacitated (10–12), Dead (13+)
 
 Abilities: Artes Liberales 1 (astronomy), Athletics 1 (climbing), Brawl 2 (fist), Dead Language: Classical Greek 1 (Hermetic usage), Guile 2 (covenfolk), Leadership 1 (Branchidae family), Living Language: Romanic Greek 5 (Hermetic usage), Magic Theory 2 (inventing spells), Organization Lore: Didyma 1 (secrets), Stealth 2 (Didyma)
 
@@ -5242,7 +5253,7 @@ Soak: +3 (Sta + Bronze Cord)
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–6), –2 (7–12), –3 (13–18), Incapacitated (19–24), Dead (25+)
+Wound Penalties: –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (19–24), Dead (25+)
 
 Abilities: Area Lore: Miletos 6 (history), Artes Liberales 2 (astronomy), Awareness 3 (details), Bargain 3 (mundanes), Brawl 2 (fist), Civil and Canon Law 3 (ancient rights), Code of Hermes 3 (apprentices), Concentration 3 (spells), Dead Language: Classical Greek 5 (Hermetic usage), Dead Language: Latin 3 (Hermetic usage), Finesse 3 (Creo), Folk Ken 3 (clergy), Guile 3 (pilgrims), Intrigue 6 (church), Leadership 4 (Branchidae), Living Language: Romaic Greek 5 (poetry), Magic Theory 9 (inventing spells), Organization Lore: Byzantine church 3 (Miletos), Organization Lore: Didyma 8 (history), Organization Lore: Order of Hermes 4 (Theban Tribunal), Pagan Theology 6 (Anatolia), Parma Magica 6 (Mentem), Penetration 4 (Intellego), Teaching 4 (Hermetic)
 
@@ -5469,7 +5480,7 @@ Soak: +1
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–5), –2 (6–10), –3 (11–15), Incapacitated (16–20), Dead (21+)
+Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
 
 Abilities: Area Lore: Miletos 2 (personalities), Artes Liberales 2 (logic), Awareness 4 (military), Bargain 2 (pilgrims), Brawl 2 (fist), Civil and Canon Law 2 (ancient rights), Code of Hermes 3 (procedures), Concentration 3 (spells), Dead Language: Classical Greek 5 (Hermetic usage), Dead Language: Latin 4 (Hermetic usage), Finesse 3 (items), Folk Ken 2 (Branchidae), Guile 4 (Alexander), Intrigue 4 (Branchidae), Leadership 5 (Branchidae), Living Language: Romaic Greek 5 (dialects), Magic Theory 6 (lab refinement), Organization Lore: Didyma 5 (turb), Organization Lore: Order of Hermes 6 (Theban Tribunal), Pagan Theology 3 (Anatolia), Parma Magica 6 (vim), Penetration 4 (Intellego), Single Weapon 6 (sword), Stealth 2 (temples), Teaching 2 (Hermetic)
 
@@ -5611,7 +5622,7 @@ Soak: +7
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–7), –2 (8–14), –3 (15–21), Incapacitated (22–28), Dead (29+)
+Wound Penalties: –1 (1–7), –3 (8–14), –5 (15–21), Incapacitated (22–28), Dead (29+)
 
 Abilities: Area Lore: Miletos 3 (Didyma), Artes Liberales 2 (astronomy), Athletics 3 (jumping), Awareness 3 (ambush), Bargain 4 (spells), Brawl 6 (fist), Carouse 1 (drinking), Code of Hermes 1 (faeries), Concentration 2 (spells), Dead Language: Classical Greek 3 (Hermetic usage), Etiquette 1 (Hermetic), Faerie Lore 4 (monsters), Faerie Magic 2 (vis use), Finesse 1 (terram), Folk Ken 1 (coven folk), Guile 2 (faeries), Hunt 3 (monsters), Intrigue 2 (Hermetic), Leadership 1 (faeries), Living Language: Romaic Greek 5 (Hermetic usage), Magic Theory 4 (inventing spells), Organization Lore: Didyma 2 (Merinita), Organization Lore: House Merinita 3 (pagan gods), Organization Lore: Order of Hermes 2 (Thebes tribunal), Parma Magica 4 (Vim), Penetration 4 (Vim), Second Sight 5 (faeries), Single Weapon 5 (club), Swim 2 (sea)
 
@@ -5629,7 +5640,7 @@ Encumbrance: 0 (1)
 
 Spells Known:
 - Blunt the Viper’s Fangs (PeAn 15/+18)
-- Jupiter’s Resounding Blow (CrAq 10/+19)
+- Jupiter’s Resounding Blow (CrAu 10/+19)
 - Bind Wound (variant with +1 Size mod.) (CrCo 15/+20)
 - Footsteps on the Sacred Way (InCo 15/+21)
 - Whispers Through the Black Gate (InCo(Me) 15/+18)
@@ -5731,7 +5742,7 @@ Soak: +4 (Sta + Bronze Cord)
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–5), –2 (6–10), –3 (11–15), Incapacitated (16–20), Dead (21+)
+Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
 
 Abilities: Area Lore: Constantinople 2 (scholars), Area Lore: Miletos 2 (Didyma), Artes Liberales 2 (astronomy), Awareness 3 (being watched), Charm 2 (scholars), Civil and Canon Lore 1 (imperial), Code of Hermes 2 (mundane interference), Concentration 2 (spells), Dead Language: Classical Greek 5 (Hermetic usage), Dead Language: Latin 4 (Hermetic usage), Etiquette 2 (Byzantium court), Finesse 2 (spells), Folk Ken 2 (pagans), Guile 2 (magi), Intrigue 3 (Byzantium/Nicaean court), Living Language: Romaic Greek 5 (rituals), Magic Theory 5 (vis use), Medicine 2 (diseases), Organization Lore: Didyma 3 (vis sources), Organization Lore: Order of Hermes 2 (Theban Tribunal), Pagan Theology 2 (Apollo), Parma Magica 3 (vim), Penetration 4 (vim), Philosophiae 2 (pagan), Stealth 2 (urban)
 
@@ -5936,7 +5947,7 @@ Soak: +13 (Sta + Armour + Bronze Cord)
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–5), –2 (6–10), –3 (11–15), Incapacitated (16–20), Dead (21+)
+Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
 
 Abilities: Animal Handling 1 (horse), Area Lore: Constantinople 1 (crusaders), Area Lore: Miletus 2 (creatures), Area Lore: Normandy 3 (nobles), Artes Liberales 1 (astronomy), Athletics 2 (running), Awareness 4 (creatures), Bow 3 (short bow), Brawl 2 (fist), Code of Hermes 1 (vis rights), Concentration 3 (spells), Dead Language: Latin 4 (Hermetic usage), Etiquette 1 (nobles), Finesse 2 (items), Folk Ken 2 (nobles), Great Weapon 4 (pole axe), Guile 1 (fast talk), Hunt 4 (mythic creatures), Leadership 5 (combat), Living Language: Low German 2 (military usage), Living Language: French 5 (Norman), Living Language: Romaic Greek 2 (Hermetic usage), Magic Lore 3 (creature weaknesses), Magic Theory 4 (items), Organisation Lore: Order of Hermes 2 (monster hunters), Parma Magica 6 (Corpus), Penetration 3 (Vim), Ride 3 (horse), Single Weapon 5 (long sword), Stealth 2 (sneaking), Swim 2 (river)
 
@@ -6161,7 +6172,7 @@ Soak: 0
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–5), –2 (6–10), –3 (11–15), Incapacitated (16–20), Dead (21+)
+Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
 
 Abilities: Area Lore: Miletos 5 (merchants), Artes Liberales 1 (mathematics), Awareness 2 (quality), Bargain 4 (merchants), Charm 3 (merchants), Dead Language: Classic Greek 3 (Hermetic usage), Dead Language: Latin 2 (Hermetic usage), Etiquette 3 (Miletos), Folk Ken 4 (merchants), Guile 3 (merchants), Intrigue 2 (merchants), Leadership 5 (covenfolk), Living Language: Romaic Greek 5 (trade), Magic Theory 1 (items), Organization Lore: Didyma 4 (business dealings), Organization Lore: Order of Hermes 2 (Theban tribunal), Profession: Merchant 4 (logistics)
 
@@ -6206,7 +6217,7 @@ Soak: +11
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–6), –2 (7–12), –3 (13–18), Incapacitated (19–24), Dead (25+)
+Wound Penalties: –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (19–24), Dead (25+)
 
 Abilities: Area Lore: Miletos 3 (Didyma), Athletics 2 (jumping), Awareness 3 (weakness), Bow 5 (short bow), Brawl 2 (fist), Carouse 2 (legends), Faerie Lore 2 (goblins), Leadership 4+2 (combat), Living Language: Romaic Greek 5 (slang), Organization Lore: Didyma 2 (defenses), Single Weapon 7 (sword), Stealth 4+1 (ambush), Swim 2 (sea), Teaching 2 (martial)
 
@@ -6275,7 +6286,7 @@ Soak: +3
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–5), –2 (6–10), –3 (11–15), Incapacitated (16–20), Dead (21+)
+Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
 
 Abilities: Area Lore: Miletos 3 (Didyma), Athletics 2 (running), Awareness 3 (movement), Brawl 4 (dodge), Charm 3 (pagans), Etiquette 2 (Didyma), Faerie Lore 3 (Olympians), Folk Ken 4 (covenfolk), Guile 4 (covenfolk), Intrigue 4 (Didyma), Leadership 2 (covenfolk), Living Language: Romaic Greek 5 (archaic), Organization Lore: Didyma 4 (history), Organization Lore: Order of Hermes 1 (future), Premonitions 7 (Didyma), Second Sight 7 (faeries)
 
@@ -6330,7 +6341,7 @@ Soak: –1
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–5), –2 (6–10), –3 (11–15), Incapacitated (16–20), Dead (21+)
+Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
 
 Abilities: Area Lore: Constantinople 4 (secrets), Area Lore: Miletos 3 (Didyma), Awareness 6 (hearing), Charm 4 (men), Dead Language: Latin 2 (Hermetic usage), Etiquette 3 (Hermetic), Folk Ken 5 (magi), Guile 4 (magi), Intrigue 6 (covenant), Leadership 4 (covenfolk), Living Language: French 1 (Norman), Living Language: Romaic Greek 5 (cursing), Music 3 (singing), Organization Lore: Didyma 4 (relationships), Premonitions 7 (Ariane), Profession: Servant 5 (Ariane), Stealth 3 (urban), Teaching 2 (covenfolk)
 
@@ -6386,7 +6397,7 @@ Soak: +11
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–5), –2 (6–10), –3 (11–15), Incapacitated (16–20), Dead (21+)
+Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
 
 Abilities: Animal Handling 3 (horse), Area Lore: Constantinople 1 (crusaders), Area Lore: Miletos 3 (prostitutes), Area Lore: Normandy 3 (bandits), Athletics 3 (running), Awareness 4 (battlefield), Bow 3 (short bow), Brawl 5 (fist), Carouse 2 (“debates”), Charm 2 (women), Chirurgy 2 (battlefield wounds), Etiquette 1 (military), Folk Ken 3 (soldiers), Guile 3 (superiors), Hunt 4 (tracking), Leadership 2 (combat), Living Language: Low German 2 (military usage), Living Language: French 5 (Norman), Living Language: Romaic Greek 1 (slang), Magic Lore 2 (monsters), Ride 4 (horse), Single Weapon 6 (long sword), Stealth 2 (sneaking), Survival 3 (foraging), Swim 2 (river)
 
@@ -10656,7 +10667,7 @@ Encumbrance: 2 (3)
 
 Spells Known:
 
-- Doublet of Impenetrable Silk (MuAn 14/+14), Mastery 2 (quiet casting, still casting)
+- Doublet of Impenetrable Silk (MuAn 15/+14), Mastery 2 (quiet casting, still casting)
 - Circle of Beast Warding (ReAn 5/+12)
 - Ward Against the Beasts of Legend (ReAn 5/+13), Mastery 1 (lab mastery)
 - Air’s Ghostly Form (CrAu 5/+12)

@@ -35,9 +35,21 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 20 | Deccrepitude | Decrepitude |
 | 36 | Cuernicus | Guernicus |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 31 | Darius: *Grip of the Choking Hand* (PeCo 15) and *Seven-League Stride* (ReCo 35) | PeCo 25 and ReCo 30, as in this book’s own list on p. 3 | this edition |
+
 ### Layout
 
 - PDF [page 11](#page-11) repeats [page 10](#page-10) (Amelle) word for word, so the duplicate was omitted.
+
+### Noted, Not Changed
+
+These are printed as listed: slips whose correction is not certain.
+
+- **p. 34:** Mari Amwithig: *Palm of Flame* (CrIg 10). CrIg 5 in the core rules.
 
 <!-- p. 1 --><a id="page-1"></a>
 
@@ -1147,7 +1159,7 @@ Spells Known:
 - The Chirurgeon’s Healing Touch (CrCo 20/+26), Mastery 1 (Penetration)
 - Whispers through the Black Gate (InCo (Me) 15/+13), Mastery 1 (Quiet Casting)
 - The Inexorable Search (InCo 20/+22), Mastery 1 (Penetration)
-- Grip of the Choking Hand (PeCo 15/+37\*), Mastery 1 (Penetration)
+- Grip of the Choking Hand (PeCo 25/+37\*), Mastery 1 (Penetration)
 - The Wound that Weeps (PeCo 15/+37\*), Mastery 1 (Penetration)
 - Incantation of the Milky Eyes (PeCo 30/+37\*), Mastery 1 (Penetration)
 - Twist of the Tongue (PeCo 30/+37), Mastery 1 (Fast Casting)
@@ -1155,7 +1167,7 @@ Spells Known:
 - Gift of the Bear’s Fortitude (MuCo 25/+20), Mastery 1 (Fast Casting)
 - Endurance of the Berserkers (ReCo 15/+25), Mastery 1 (Fast Casting)
 - Lifting the Dangling Puppet (ReCo 15/+25), Mastery 1 (Penetration)
-- Seven-League Stride (ReCo 35/+25), Mastery 1 (Fast Casting)
+- Seven-League Stride (ReCo 30/+25), Mastery 1 (Fast Casting)
 - The Leap of Homecoming (ReCo 35/+25), Mastery 1 (Fast Casting)
 - The Great Rot (PeHe 25/+28\*), Mastery 1 (Fast Casting)
 - Soothe the Raging Flames (PeIg 20/+28), Mastery 1 (Fast Casting)

@@ -55,6 +55,22 @@ Source: [Ars Magica Fifth Edition Errata, Atlas Games](https://atlas-games.com/a
 | 102 | psedupod | pseudopod |
 | 108 | Abhorent | Abhorrent |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 91, 92, 94, 98, 100 | Eustace the Monk, Human Pirates, Briny Dead, Succubae and Incubi, and Fruitio: Wound Penalties –5 (11–50) | –5 (11–15) | this edition |
+| 97 | Mockery Demons (ape form): Wound Penalties –5 (13–19), Incapacitated (20–26), Dead (27+) | –5 (13–18), Incapacitated (19–24), Dead (25+) | this edition |
+| 97, 101 | Mockery Demons (mockery form) and Ossa the Adulatrix: Wound Penalties –1, –2, –3 | –1, –3, –5 | this edition |
+| 118 | The swarm of the Mutationis Patronus: Wound Penalties Incapacitated (19–24), Dead (21+) | Dead (25+) | this edition |
+
+### Noted, Not Changed
+
+These are printed as listed: slips whose correction is not certain.
+
+- **p. 12:** Alyates: *The Call to Slumber* (ReMe 20). ReMe 10 in the core rules and on p. 76.
+- **p. 55:** Da’ud is Size +1, but the Wound Penalties of his material form are those of Size 0.
+
 <!-- p. 1 --><a id="page-1"></a>
 
 <!-- p. 2 --><a id="page-2"></a>
@@ -3483,7 +3499,7 @@ Soak: +5, lightly armored.
 
 Fatigue Levels: OK, 0, –1, –3, –5. Unconscious
 
-Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–50), Incapacitated (16–20), Dead (21+)
+Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
 
 Abilities: Area Lore: Breton Forest 5\* (guerilla warfare), Athletics 1 (in forests), Awareness 2 (ambushes), Brawl 4 (with drunkards), Civil and Canon Law 3 (as relating to Bretons), Etiquette 3 (Breton court), French 5 (nobles), Hunt 1 (forest), Infernal Lore 4+2 (servile demons)\*, Intrigue 4 (Breton court), Leadership 6\* (pirates), Music 1 (monastic singing), Organization Lore: Fleet 4 (governance), Profession: Piracy 7+3\*\*\* (planning raids), Ride 3 (in battle), Single Weapon 8 (short sword)\*, Survival 4 (forest)\*, Carouse 5 (pirates), Charm 3 (people he hates), (False) Second Sight 3 (demons)\*\*, Swim 3 (sea), Theology (monastic duties) 2
 
@@ -3547,7 +3563,7 @@ Soak: +2 (heavy clothing)
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–50), Incapacitated (16–20), Dead (21+)
+Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
 
 Abilities: Area Lore: Sark 2 (places of vice), Athletics 2 (while pillaging), Awareness 2 (ships), Brawl 4 (other pirates), Carouse 2 (drunken sin), Craft or Profession 4 (varies), French 5 (pirate slang), Single Weapon 5 (axe) or Single Weapon 3 (axe) and Bow 3 (shipboard)., Swim 2 (sea)
 
@@ -3649,7 +3665,7 @@ The attacks of reveners are considered supernatural, and are opposed by Magic Re
 
 Soak: +5: Leathery skin and thick clothes
 
-Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–50), Incapacitated (16–20), Dead (21+)
+Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
 
 Abilities: Depend on reanimated person. If they reanimate the pirates, Single Weapon 5 (axe) or Single Weapon 3 (axe) and Bow 3 (shipboard)
 
@@ -3874,8 +3890,8 @@ Fatigue Levels:
 - Dead ape form: Tireless.
 
 Wound Penalties:
-- Ape form: –1 (1–6), –3 (7–12), –5 (13–19), Incapacitated (20–26), Dead (27+)
-- Mockery form: –1 (1–3), –2 (4–6), –3 (7–9), Incapacitated (10–12), Dead (13+)
+- Ape form: –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (19–24), Dead (25+)
+- Mockery form: –1 (1–3), –3 (4–6), –5 (7–9), Incapacitated (10–12), Dead (13+)
 
 Abilities:
 - Ape Form: Area Lore: Sark 2 (La Moinerie), Athletics 4 (climbing), Animal Handling 3 (apes), Awareness 3 (predators), Brawl 7 (fists), Hunt 2 (things apes eat), Infernal Lore 4 (demon worshippers), Single Weapon 3 (axe), Survival 5 (ape), Thrown Weapon 7 (degrading things).
@@ -3931,7 +3947,7 @@ Combat:
 
 Soak: +1 Clothes
 
-Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–50), Incapacitated (16–20), Dead (21+)
+Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
 
 Abilities: Brawl 5 (knife), Charm 3 (sexual partners), Folk Ken 3 (pirates), Intrigue 3 (pirates), Profession: varies, but in this case pirate and sex worker are common 3, Single Weapon 5 (axe)
 
@@ -4077,7 +4093,7 @@ Soak: +7, raiment of golden plates
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–50), Incapacitated (16–20), Dead (21+)
+Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
 
 Abilities: Many Abilities, with Lores supplemented by its Serpent’s Oracle power. Its Single Weapon skill is 7 (longsword).
 
@@ -4138,7 +4154,7 @@ Soak: +1
 
 Fatigue Levels: OK, 0, –1, –3, –5, Unconscious
 
-Wound Penalties: –1 (1–5), –2 (6–10), –3 (11–15), Incapacitated (16–20), Dead (21+)
+Wound Penalties: –1 (1–5), –3 (6–10), –5 (11–15), Incapacitated (16–20), Dead (21+)
 
 Abilities: Area Lore: London 3 (stores), Artes Liberales 2 (oversimplifications), Athletics 3 (with children), Awareness 3 (clothes), Bargain 5 (shoes), Charm 5 (children), Craft (seamstress) 7 (new fashions), English 5 (peasants), Etiquette 3 (nobles), French 5 (nobles), Folk Ken 5 (London), Guile 7 (nobles), Intrigue 6 (servants), Infernal Lore 2 (vanities), Music 3 (harp), Teaching 5 (children), Theology 2 (heresies).
 
@@ -5434,7 +5450,7 @@ Appearance: Since the rites of Becoming he has appeared as a juvenile boy. He is
 >
 > Wound Penalties: Dead (1+)
 >
-> Wound Penalties (swarm): –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (19–24), Dead (21+)
+> Wound Penalties (swarm): –1 (1–6), –3 (7–12), –5 (13–18), Incapacitated (19–24), Dead (25+)
 >
 > Pretenses: Athletics (running) 3, Awareness (in combat) 3, Brawl (bite) 5, Hunt (fleeing combatants) 5
 >
