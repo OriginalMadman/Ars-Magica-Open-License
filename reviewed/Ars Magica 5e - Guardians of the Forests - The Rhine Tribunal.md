@@ -135,6 +135,13 @@ These are noted only; the text is left as printed.
 - The Timeline (p. 142) prints the 1189 entry before the 1182–1192 entry; left in printed order.
 - Falke’s Virtues (p. 96) print “Heartbeast\*” with an asterisk that has no footnote; left as printed.
 
+### Noted, Not Changed
+
+These are printed as listed: rules or calculation questions with no official ruling.
+
+- **The Heathen Witch Reborn (p. 60):** the official erratum, applied in the text, raises new questions. It has no stress die, unlike the Perdo Vim guideline (ArM5 p. 160, Definitive Edition p. 370) and the version in *Houses of Hermes: Societates* (p. 129) (reported on the Ars Magica Discord by callen). It no longer reverses shapechanging spells, as the printed spell and the *Societates* version do (reported by ErikT). It uses "the Ability x 5" for Skinchanger, which is a Virtue without an Ability (*Faith & Flame* p. 94).
+- *Arguable:* **The Heathen Witch Reborn (p. 60):** A Shapeshifter’s change is a magical effect only at the moment of transformation (*Houses of Hermes: Mystery Cults* p. 22, Definitive Edition p. 235), so afterwards there is no active effect to cancel; Skinchanger stays active. Reported on the Ars Magica Discord by Ptitboul.
+
 <!-- p. 1 --><a id="page-1"></a>
 
 <!-- p. 2 --><a id="page-2"></a>

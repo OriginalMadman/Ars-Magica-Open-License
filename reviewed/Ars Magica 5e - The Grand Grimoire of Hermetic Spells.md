@@ -55,6 +55,12 @@ This is a fan compilation of spells from official Ars Magica Fifth Edition books
 | 241 | Circular Ward Against Faerie Spirits | `R Touch, D Ring, T Circle` | `R: Touch, D: Ring, T: Circle` |
 | 246 | A Day's Grace | `R: Touch D: Hours T: Ind` | `R: Touch, D: Hours, T: Ind` |
 
+### Printed Errors Corrected
+
+| Page | Original | Corrected | Source |
+| --- | --- | --- | --- |
+| 236 | *The Heathen Witch Reborn* (*Guardians of the Forests* version): "if the spell level is +10 greater than or equal to" | "if the spell level +10 is greater than or equal to", as in the official errata | this edition |
+
 <!-- p. 2 --><a id="page-2"></a>
 
 <!-- p. 3 --><a id="page-3"></a>
@@ -12927,7 +12933,7 @@ Source: *Houses of Hermes – Societates*, 137
 ##### The Heathen Witch Reborn
 PeVi Gen<br>
 R: Voice, D: Mom, T: Ind<br>
-Reverses the effects of the Shapeshifter and Skinchanger Supernatural Abilities, if the spell level is +10 greater than or equal to the Ability x 5.
+Reverses the effects of the Shapeshifter and Skinchanger Supernatural Abilities, if the spell level +10 is greater than or equal to the Ability x 5.
 
 (Base effect, +2 Voice)<br>
 *Note:* The description was originally, "Reverses any shapechanging spell or supernatural Ability, if the spell level +10 beats the level of the shapechange spell (or the shapechange Ability x 5)."<br>

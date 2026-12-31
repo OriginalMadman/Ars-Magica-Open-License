@@ -198,6 +198,9 @@ Book: [Ars Magica 5e - Guardians of the Forests - The Rhine Tribunal](<Ars Magic
 
 | Page | Error | Correction or Note | Source | Status |
 | --- | --- | --- | --- | --- |
+| [60](<Ars Magica 5e - Guardians of the Forests - The Rhine Tribunal.md#page-60>) | *The Heathen Witch Reborn*: the official erratum has no stress die and no longer reverses shapechanging spells | The guideline (ArM5 p. 160) and the *Societates* version (p. 129) have the stress die; the latter also covers spells | Ars Magica Discord (callen, ErikT) | Noted |
+| [60](<Ars Magica 5e - Guardians of the Forests - The Rhine Tribunal.md#page-60>) | *The Heathen Witch Reborn*: the official erratum uses "the Ability x 5" for Skinchanger | Skinchanger is a Virtue without an Ability (*Faith & Flame* p. 94) | this edition | Noted |
+| [60](<Ars Magica 5e - Guardians of the Forests - The Rhine Tribunal.md#page-60>) | *Arguable:* *The Heathen Witch Reborn* reverses Shapeshifter | A Shapeshifter’s change is not an active effect after the transformation (*Mystery Cults* p. 22, Definitive Edition p. 235) | Ars Magica Discord (Ptitboul) | Noted |
 | [106](<Ars Magica 5e - Guardians of the Forests - The Rhine Tribunal.md#page-106>) | Virtue called "Deft Art (Herbam)" | Deft Form | this edition | Corrected |
 
 ## Hooks
@@ -226,6 +229,7 @@ Book: [Ars Magica 5e - Houses of Hermes - Societates](<Ars Magica 5e - Houses of
 | Page | Error | Correction or Note | Source | Status |
 | --- | --- | --- | --- | --- |
 | [70](<Ars Magica 5e - Houses of Hermes - Societates.md#page-70>) | *Arguable:* *The Unbidden Task* "creates a simple prospective memory" but is MuMe 25 | Creating a memory suggests Creo Mentem | Ars Magica Discord (Arkhaic) | Noted |
+| [129](<Ars Magica 5e - Houses of Hermes - Societates.md#page-129>) | *Arguable:* *The Heathen Witch Reborn* cancels Shapeshifter | A Shapeshifter’s change is not an active effect after the transformation (*Mystery Cults* p. 22, Definitive Edition p. 235) | Ars Magica Discord (Ptitboul) | Noted |
 
 ## Houses of Hermes: True Lineages
 
@@ -301,6 +305,7 @@ Book: [Ars Magica 5e - Magic - Ancient Magic](<Ars Magica 5e - Magic - Ancient M
 | --- | --- | --- | --- | --- |
 | [15](<Ars Magica 5e - Magic - Ancient Magic.md#page-15>), [16](<Ars Magica 5e - Magic - Ancient Magic.md#page-16>), [17](<Ars Magica 5e - Magic - Ancient Magic.md#page-17>), [19](<Ars Magica 5e - Magic - Ancient Magic.md#page-19>), [26](<Ars Magica 5e - Magic - Ancient Magic.md#page-26>) | Wound Penalties “Incapacitated (20+)” after –5 (11–15) skip 16–19: Mongol Trooper, Orlock, Mongol Spirit Shaman, Guardians of Eden, Cain | Incapacitated (16–20) in the core rules; the Guardians are also Size +2 with the ranges of Size 0 | this edition | Noted |
 | [15](<Ars Magica 5e - Magic - Ancient Magic.md#page-15>), [16](<Ars Magica 5e - Magic - Ancient Magic.md#page-16>), [17](<Ars Magica 5e - Magic - Ancient Magic.md#page-17>) | *Arguable:* Mongol Trooper, Orlock and Mongol Spirit Shaman add the mounted +3 to the Attack of their bows (+16, +14, +12) | *Lords of Men* (pp. 126–127) gives the mounted Attack bonus to melee attacks only; the core rules make no distinction. By *Lords of Men*: +13, +11, +9 | Ars Magica Discord (ErikT) | Noted |
+| [110](<Ars Magica 5e - Magic - Ancient Magic.md#page-110>) | *Arguable:* *Sovereignty of Phoebus Apollo* is T: Ind, but its description affects "all spiritual beings" | A larger Target, or one being per use; Level Cost 34 is right for Individual | Ars Magica Discord (Arkhaic) | Noted |
 | [129](<Ars Magica 5e - Magic - Ancient Magic.md#page-129>) | Queen Brimo Trimorphos: Wound Penalties –3 (2–10) | –3 (6–10) | this edition | Corrected |
 
 ## Apprentices

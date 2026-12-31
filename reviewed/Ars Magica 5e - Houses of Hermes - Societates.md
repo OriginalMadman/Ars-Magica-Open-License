@@ -114,6 +114,7 @@ Noted only; the text is left as printed.
 These are printed as listed: rules or calculation questions with no official ruling.
 
 - *Arguable:* **The Unbidden Task (p. 70):** the spell "creates a simple prospective memory", which suggests Creo Mentem, but it is MuMe 25. Reported on the Ars Magica Discord by Arkhaic.
+- *Arguable:* **The Heathen Witch Reborn (p. 129):** the spell cancels Shapeshifter by comparing with the Ability x 5. A Shapeshifter’s change is a magical effect only at the moment of transformation (*Houses of Hermes: Mystery Cults* p. 22, Definitive Edition p. 235), so afterwards there is no active effect to cancel; Skinchanger stays active. Reported on the Ars Magica Discord by Ptitboul.
 
 <!-- p. 1 --><a id="page-1"></a>
 

@@ -153,6 +153,7 @@ These are printed as listed: slips whose correction is not certain.
 
 - **pp. 15, 16, 17, 19, 26:** Wound Penalties “Incapacitated (20+)” after –5 (11–15) skip 16–19: Mongol Trooper, Orlock, Mongol Spirit Shaman, Guardians of Eden, Cain. Incapacitated (16–20) in the core rules; the Guardians are also Size +2 with the ranges of Size 0.
 - *Arguable:* **Mounted bows (pp. 15–17):** the Mongol Trooper, Orlock and Mongol Spirit Shaman add the +3 for being mounted to the Attack of their composite bows (+16, +14, +12). *Lords of Men* ([p. 126](<Ars Magica 5e - Lords of Men.md#page-126>), [p. 127](<Ars Magica 5e - Lords of Men.md#page-127>)) says the mounted Attack bonus applies to melee attacks only; the Defense bonus still applies. The core rules (ArM5 p. 174, Definitive Edition p. 397) make no such distinction. By *Lords of Men* the mounted bow Attacks would be +13, +11 and +9, as on foot. Reported on the Ars Magica Discord by ErikT.
+- *Arguable:* **Sovereignty of Phoebus Apollo (p. 110):** T: Ind, but the description gives the character the respect of "all spiritual beings". The Level Cost of 34 is right for Target Individual, so either the Target should be larger or the description should say that each use affects one being. Reported on the Ars Magica Discord by Arkhaic.
 
 <!-- p. 1 --><a id="page-1"></a>
 
