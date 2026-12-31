@@ -118,6 +118,7 @@ These come from the earlier v1 markdown and were checked against the PDF.
 | Page | Original | Corrected | Source |
 | --- | --- | --- | --- |
 | 13 | The Initiation succeeds if the total "is higher than the required target level" | Page 18 says “equals or exceeds”, as does the Definitive Edition | this edition |
+| 95 | Line range formula: Intelligence + Artes Liberales (Arithmetic) | Artes Liberales (Geometry), as in the rule on p. 94 | GitHub (H2NCH2COOH) |
 | 138, 139 | Lasa Vegoia and Honos: Wound Penalties –5 (11–20), Incapacitated (21–25) | –5 (11–15), Incapacitated (16+) (the Definitive Edition has been corrected in the same way for Honos) | this edition |
 
 ### Definitive Edition Differences

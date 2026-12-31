@@ -12,7 +12,7 @@ Only real errors are listed: wrong numbers, wrong rules references, wrong Virtue
 
 Rows marked *Arguable* are rules interpretations rather than clear misprints.
 
-**Sources:** *Atlas forum* = the Atlas Games forum (for the Definitive Edition, the thread "Errata for ArM5DE"), with the finder’s name where known; *Ars Magica Discord* = the errata thread on the Ars Magica Discord, with the finder’s name; *earlier community markdown* = the issues lists of the previous markdown versions; *Swedish translation* = found while translating the Definitive Edition into Swedish; *this edition* = found when this version was checked against the PDF.
+**Sources:** *Atlas forum* = the Atlas Games forum (for the Definitive Edition, the thread "Errata for ArM5DE"), with the finder’s name where known; *Ars Magica Discord* = the errata thread on the Ars Magica Discord, with the finder’s name; *GitHub* = pull requests to the GitHub repository, with the finder’s name; *earlier community markdown* = the issues lists of the previous markdown versions; *Swedish translation* = found while translating the Definitive Edition into Swedish; *this edition* = found when this version was checked against the PDF.
 
 ## Ars Magica Definitive Edition (Core Rules)
 
@@ -496,6 +496,7 @@ Book: [Ars Magica 5e - The Mysteries (Revised)](<Ars Magica 5e - The Mysteries (
 | [38](<Ars Magica 5e - The Mysteries (Revised).md#page-38>) | Mutable Virtue or Flaw example: Effica gains her bonus during the "three" mutable signs | Four | earlier community markdown | Corrected |
 | [44](<Ars Magica 5e - The Mysteries (Revised).md#page-44>) | Hermetic Alchemy: "Roger of Chester" | Robert of Chester, as on p. 39 | earlier community markdown | Corrected |
 | [75](<Ars Magica 5e - The Mysteries (Revised).md#page-75>) | Daimon references (pp. 75, 80) point to "Appendix E: Mysterious Beings" | "Appendix C: Daimons" | earlier community markdown | Corrected |
+| [95](<Ars Magica 5e - The Mysteries (Revised).md#page-95>) | Line range formula: Intelligence + Artes Liberales (Arithmetic) | Artes Liberales (Geometry), as in the rule on p. 94 | GitHub (H2NCH2COOH) | Corrected |
 | [97](<Ars Magica 5e - The Mysteries (Revised).md#page-97>) | Hermetic Architecture tower example: "(material 4) = 28 points" | "(material 4 x Size 7) = 28 points" | earlier community markdown | Corrected |
 | [116](<Ars Magica 5e - The Mysteries (Revised).md#page-116>) | Neo-Mercurians: "Withstand Magic" | Withstand Casting | earlier community markdown | Corrected |
 | [138](<Ars Magica 5e - The Mysteries (Revised).md#page-138>) | Chnoubis: "*Discorporation*, varies, 1 point" gives two costs |  | this edition | Noted |
